@@ -1,0 +1,1052 @@
+{
+ "slug": "extract-warning-letters",
+ "built": "2026-12-02T21:56:07Z",
+ "seconds": 8.6,
+ "recipe_sha": "ee0de733ef4bafc7",
+ "data_sha": "7473949bdc165d41",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 28,
+ "prompt_tokens": 45412,
+ "completion_tokens": 1189,
+ "seconds_per_request": 0.291,
+ "checks": [
+  {
+   "what": "the first letter's record is FDA's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "check it prints 'right' for every field",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the three records are FDA's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the two website letters: the model's addressee is not FDA's, the rule's is, the other fields are right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "measure it: the numbers printed are the replies' (8 of 22 complete; {'recipient_company': 9, 'issuing_office': 21, 'letter_date': 22, 'fei_number': 21})",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "measure it: the count with the rule is the replies' (21)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "the data": "- recipient_company (string): Name of the company the letter is addressed to\n- issuing_office (string): FDA office or center that issued the letter\n- letter_date (string): Date the letter was issued, YYYY-MM-DD\n- fei_number (string): FDA Establishment Identifier (FEI number) of the facility",
+  "the request": "March 31, 2026  WARNING LETTER  To Whom It May Concern:  The Center for Tobacco Products of the U.S.\nFood and Drug Administration (FDA) recently reviewed our inspection records and determined that\nGlobal Tobacco, LLC imports, sells and/or distributes nicotine pouch products to customers in the\nUnited States.  Under section 201(rr) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (21\nU.S.C. § 321(rr)), these products are tobacco products because they are made or derived from tobacco\nor contain nicotine from any source and intended for human consumpt\n[... 6,251 more characters]\n\n{\n  \"recipient_company\": \"Global Tobacco, LLC\",\n  \"issuing_office\": \"Center for Tobacco Products\",\n  \"letter_date\": \"2026-03-31\",\n  \"fei_number\": null\n}",
+  "check it": "recipient_company  'Global Tobacco, LLC'          right\nissuing_office     'Center for Tobacco Products'  right\nletter_date        '2026-03-31'                   right\nfei_number         None                           right",
+  "three letters": "2026-03-31  Center for Tobacco Products              Global Tobacco, LLC    FEI None\n2026-06-17  Center for Drug Evaluation and Research  Texinkart Inc.         FEI None\n2026-05-22  Center for Tobacco Products              UPROAR WELLNESS LLC    FEI None",
+  "a letter about a website": "The Center for Tobacco Products of the U.S. Food and Drug Administration (FDA) recently reviewed the\nwebsite https://www.matesbrand.com and determined that nicotine pouch products listed there are\noffered  [...]\n   the model:     Center for Tobacco Products\n   with the rule: matesbrand.com\n   FDA lists it under: matesbrand.com\nThe Center for Tobacco Products of the U.S. Food and Drug Administration (FDA) recently reviewed the\nwebsite https://www.vapetrinity.com and determined that a dissolvable tobacco product listed there\nis of [...]\n   the model:     Center for Tobacco Products\n   with the rule: vapetrinity.com\n   FDA lists it under: vapetrinity.com",
+  "measure it": "recipient_company                  9 of 22\nissuing_office                     21 of 22\nletter_date                        22 of 22\nfei_number                         21 of 22\nrecipient_company, with the rule   21 of 22"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.477,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Global Tobacco, LLC\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-31\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1680,
+    "total_tokens": 1721
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"recipient_company\": \"Global Tobacco, LLC\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-31\", \"fei_number\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 41,
+     "prompt_tokens": 1680,
+     "total_tokens": 1721
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from FDA warning letters. For each document the user sends, give these fields.\n\nFields:\n- recipient_company (string): Name of the company the letter is addressed to\n- issuing_office (string): FDA office or center that issued the letter\n- letter_date (string): Date the letter was issued, YYYY-MM-DD\n- fei_number (string): FDA Establishment Identifier (FEI number) of the facility\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "March 31, 2026\n\nWARNING LETTER\n\nTo Whom It May Concern:\n\nThe Center for Tobacco Products of the U.S. Food and Drug Administration (FDA) recently reviewed our inspection records and determined that Global Tobacco, LLC imports, sells and/or distributes nicotine pouch products to customers in the United States.\n\nUnder section 201(rr) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (21 U.S.C. § 321(rr)), these products are tobacco products because they are made or derived from tobacco or contain nicotine from any source and intended for human consumption. Certain tobacco products, including nicotine pouch products, are subject to FDA jurisdiction under section 901(b) of the FD&C Act (21 U.S.C. § 387a(b)) and 21 C.F.R. § 1100.1, and are required to be in compliance with the requirements in the FD&C Act.\n\nPlease be aware that, on March 15, 2022, the President signed legislation to amend the FD&C Act to extend FDA’s jurisdiction to products “containing nicotine from any source,” not just nicotine derived from tobacco. See Consolidated Appropriations Act, 2022, Public Law 117-103, Division P, Title I, Subtitle B. Specifically, this legislation expanded the definition of “tobacco product” under section 201(rr) of the FD&C Act (21 U.S.C. § 321(rr)) to include products containing nicotine from any source. Tobacco products, including nicotine pouch products, containing nicotine from any source, must be in compliance with the FD&C Act and its implementing regulations. For more information, please see https://www.fda.gov/tobacco-products/ctp-newsroom/requirements-products-made-non-tobacco-nicotine-take-effect-april-14.\n\nGenerally, to be legally marketed in the United States, the FD&C Act requires “new tobacco products” to have a premarket authorization order in effect. A “new tobacco product” is any tobacco product that was not commercially marketed in the United States as of February 15, 2007, or any modified tobacco product that was commercially marketed after February 15, 2007 (section 910(a) of the FD&C Act; 21 U.S.C. § 387j(a)). Generally, a marketing authorization order under section 910(c)(1)(A)(i) of the FD&C Act (21 U.S.C. § 387j(c)(1)(A)(i)) is required for a new tobacco product unless (1) the manufacturer of the product submitted a report under section 905(j) of the FD&C Act (21 U.S.C. § 387e(j)) and FDA issues an order finding the product substantially equivalent to a predicate tobacco product (section 910(a)(2)(A) of the FD&C Act) or (2) the manufacturer submitted a report under section 905(j)(1)(A)(ii) of the FD&C Act (21 U.S.C. § 387e(j)(1)(A)(ii)) and all modifications are covered by exemptions from the requirements of substantial equivalence granted by FDA under section 905(j)(3) of the FD&C Act (21 U.S.C. § 387e(j)(3)).\n\nNew Tobacco Products Without Required Marketing Authorization Are Adulterated and Misbranded\n\nFDA has determined that you import and offer for sale or distribution to customers in the United States the following nicotine pouch products that lack a marketing authorization order: RUSH Mango Freeze 12MG.\n\nThe tobacco product listed above is a new tobacco product because it was not commercially marketed in the United States as of February 15, 2007. This product does not have an FDA marketing authorization order in effect under section 910(c)(1)(A)(i) of the FD&C Act and is not otherwise exempt from the marketing authorization requirement. Therefore, this product is adulterated under section 902(6)(A) of the FD&C Act (21 U.S.C. § 387b(6)(A)). In addition, it is misbranded under section 903(a)(6) of the FD&C Act (21 U.S.C. § 387c(a)(6)) because a notice or other information respecting this product was not provided as required by section 905(j) of the FD&C Act.\n\nConclusion and Requested Actions\n\nFDA has determined that your firm markets new tobacco products in the United States that lack premarket authorization. All new tobacco products on the market without the statutorily required premarket authorization are marketed unlawfully and are subject to enforcement action at FDA’s discretion.\n\nFor a list of products that received marketing granted orders, please visit our website: https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/tobacco-products-marketing-orders#PMTAView%20all%20marketing%20granted.\n\nIt is your responsibility to ensure that all tobacco products you sell and/or distribute in the United States and all related labeling and/or advertising on any websites or other media (such as e-commerce, social networking, or search engine websites), and in any retail establishments in which you advertise, comply with each applicable provision of the FD&C Act and FDA’s implementing regulations. Failure to address any violations of the FD&C Act, 21 U.S.C. § 301 et seq. or its implementing regulations relating to tobacco products including the tobacco regulations in 21 C.F.R. Parts 1140, 1141, or 1143, may lead to regulatory action, including, but not limited to, civil money penalties, seizure, and/or injunction. However, this Warning Letter does not constitute “written notice” for purposes of section 303(f)(9)(B)(i)(II) of the FD&C Act. Please note that tobacco products offered for import into the United States that appear to be adulterated and/or misbranded may be detained or refused admission.\n\nThe violations discussed in this letter do not necessarily constitute an exhaustive list. You should take prompt action to address any violations that are referenced above and take any necessary actions to bring these tobacco products into compliance with the FD&C Act.\n\nPlease submit a written response to this letter within 15 working days from the date of receipt describing your actions to address any violations and bring these products into compliance, including the dates on which you discontinued the violative sale, and/or distribution of these tobacco products and your plan for maintaining compliance with the FD&C Act. If you believe that these products are not in violation of the FD&C Act, include your reasoning and any supporting information for our consideration. This letter notifies you of our findings and provides you with an opportunity to address them. You can find the FD&C Act through links on FDA’s homepage at http://www.fda.gov.\n\nPlease note your reference number, ER2601437, in your response and direct your response to the following address:\n\nDEM-WL Response, Office of Compliance and Enforcement\nFDA Center for Tobacco Products\nc/o Document Control Center\nBuilding 71, Room G335\n10903 New Hampshire Avenue\nSilver Spring, MD 20993-0002\n\nIf you have any questions about the content of this letter, please contact CTPCompliance@fda.hhs.gov.\n\nSincerely,\n/S/\n\nJohn E. Verbeten\nDirector\nOffice of Compliance and Enforcement\nCenter for Tobacco Products"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "recipient_company": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "issuing_office": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "letter_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "fei_number": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "recipient_company",
+        "issuing_office",
+        "letter_date",
+        "fei_number"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "61a92fca12a4dcdd",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three letters",
+   "seconds": 0.285,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Global Tobacco, LLC\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-31\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1680,
+    "total_tokens": 1721
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"recipient_company\": \"Global Tobacco, LLC\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-31\", \"fei_number\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 41,
+     "prompt_tokens": 1680,
+     "total_tokens": 1721
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from FDA warning letters. For each document the user sends, give these fields.\n\nFields:\n- recipient_company (string): Name of the company the letter is addressed to\n- issuing_office (string): FDA office or center that issued the letter\n- letter_date (string): Date the letter was issued, YYYY-MM-DD\n- fei_number (string): FDA Establishment Identifier (FEI number) of the facility\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "March 31, 2026\n\nWARNING LETTER\n\nTo Whom It May Concern:\n\nThe Center for Tobacco Products of the U.S. Food and Drug Administration (FDA) recently reviewed our inspection records and determined that Global Tobacco, LLC imports, sells and/or distributes nicotine pouch products to customers in the United States.\n\nUnder section 201(rr) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (21 U.S.C. § 321(rr)), these products are tobacco products because they are made or derived from tobacco or contain nicotine from any source and intended for human consumption. Certain tobacco products, including nicotine pouch products, are subject to FDA jurisdiction under section 901(b) of the FD&C Act (21 U.S.C. § 387a(b)) and 21 C.F.R. § 1100.1, and are required to be in compliance with the requirements in the FD&C Act.\n\nPlease be aware that, on March 15, 2022, the President signed legislation to amend the FD&C Act to extend FDA’s jurisdiction to products “containing nicotine from any source,” not just nicotine derived from tobacco. See Consolidated Appropriations Act, 2022, Public Law 117-103, Division P, Title I, Subtitle B. Specifically, this legislation expanded the definition of “tobacco product” under section 201(rr) of the FD&C Act (21 U.S.C. § 321(rr)) to include products containing nicotine from any source. Tobacco products, including nicotine pouch products, containing nicotine from any source, must be in compliance with the FD&C Act and its implementing regulations. For more information, please see https://www.fda.gov/tobacco-products/ctp-newsroom/requirements-products-made-non-tobacco-nicotine-take-effect-april-14.\n\nGenerally, to be legally marketed in the United States, the FD&C Act requires “new tobacco products” to have a premarket authorization order in effect. A “new tobacco product” is any tobacco product that was not commercially marketed in the United States as of February 15, 2007, or any modified tobacco product that was commercially marketed after February 15, 2007 (section 910(a) of the FD&C Act; 21 U.S.C. § 387j(a)). Generally, a marketing authorization order under section 910(c)(1)(A)(i) of the FD&C Act (21 U.S.C. § 387j(c)(1)(A)(i)) is required for a new tobacco product unless (1) the manufacturer of the product submitted a report under section 905(j) of the FD&C Act (21 U.S.C. § 387e(j)) and FDA issues an order finding the product substantially equivalent to a predicate tobacco product (section 910(a)(2)(A) of the FD&C Act) or (2) the manufacturer submitted a report under section 905(j)(1)(A)(ii) of the FD&C Act (21 U.S.C. § 387e(j)(1)(A)(ii)) and all modifications are covered by exemptions from the requirements of substantial equivalence granted by FDA under section 905(j)(3) of the FD&C Act (21 U.S.C. § 387e(j)(3)).\n\nNew Tobacco Products Without Required Marketing Authorization Are Adulterated and Misbranded\n\nFDA has determined that you import and offer for sale or distribution to customers in the United States the following nicotine pouch products that lack a marketing authorization order: RUSH Mango Freeze 12MG.\n\nThe tobacco product listed above is a new tobacco product because it was not commercially marketed in the United States as of February 15, 2007. This product does not have an FDA marketing authorization order in effect under section 910(c)(1)(A)(i) of the FD&C Act and is not otherwise exempt from the marketing authorization requirement. Therefore, this product is adulterated under section 902(6)(A) of the FD&C Act (21 U.S.C. § 387b(6)(A)). In addition, it is misbranded under section 903(a)(6) of the FD&C Act (21 U.S.C. § 387c(a)(6)) because a notice or other information respecting this product was not provided as required by section 905(j) of the FD&C Act.\n\nConclusion and Requested Actions\n\nFDA has determined that your firm markets new tobacco products in the United States that lack premarket authorization. All new tobacco products on the market without the statutorily required premarket authorization are marketed unlawfully and are subject to enforcement action at FDA’s discretion.\n\nFor a list of products that received marketing granted orders, please visit our website: https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/tobacco-products-marketing-orders#PMTAView%20all%20marketing%20granted.\n\nIt is your responsibility to ensure that all tobacco products you sell and/or distribute in the United States and all related labeling and/or advertising on any websites or other media (such as e-commerce, social networking, or search engine websites), and in any retail establishments in which you advertise, comply with each applicable provision of the FD&C Act and FDA’s implementing regulations. Failure to address any violations of the FD&C Act, 21 U.S.C. § 301 et seq. or its implementing regulations relating to tobacco products including the tobacco regulations in 21 C.F.R. Parts 1140, 1141, or 1143, may lead to regulatory action, including, but not limited to, civil money penalties, seizure, and/or injunction. However, this Warning Letter does not constitute “written notice” for purposes of section 303(f)(9)(B)(i)(II) of the FD&C Act. Please note that tobacco products offered for import into the United States that appear to be adulterated and/or misbranded may be detained or refused admission.\n\nThe violations discussed in this letter do not necessarily constitute an exhaustive list. You should take prompt action to address any violations that are referenced above and take any necessary actions to bring these tobacco products into compliance with the FD&C Act.\n\nPlease submit a written response to this letter within 15 working days from the date of receipt describing your actions to address any violations and bring these products into compliance, including the dates on which you discontinued the violative sale, and/or distribution of these tobacco products and your plan for maintaining compliance with the FD&C Act. If you believe that these products are not in violation of the FD&C Act, include your reasoning and any supporting information for our consideration. This letter notifies you of our findings and provides you with an opportunity to address them. You can find the FD&C Act through links on FDA’s homepage at http://www.fda.gov.\n\nPlease note your reference number, ER2601437, in your response and direct your response to the following address:\n\nDEM-WL Response, Office of Compliance and Enforcement\nFDA Center for Tobacco Products\nc/o Document Control Center\nBuilding 71, Room G335\n10903 New Hampshire Avenue\nSilver Spring, MD 20993-0002\n\nIf you have any questions about the content of this letter, please contact CTPCompliance@fda.hhs.gov.\n\nSincerely,\n/S/\n\nJohn E. Verbeten\nDirector\nOffice of Compliance and Enforcement\nCenter for Tobacco Products"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "recipient_company": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "issuing_office": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "letter_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "fei_number": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "recipient_company",
+        "issuing_office",
+        "letter_date",
+        "fei_number"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "61a92fca12a4dcdd",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three letters",
+   "seconds": 0.266,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Texinkart Inc.\", \"issuing_office\": \"Center for Drug Evaluation and Research\", \"letter_date\": \"2026-06-17\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 1373,
+    "total_tokens": 1416
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "87b8c2127b9bb3a5",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three letters",
+   "seconds": 0.278,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"UPROAR WELLNESS LLC\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-22\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 1531,
+    "total_tokens": 1574
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "cfd35008bdc51afc",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "a letter about a website",
+   "seconds": 0.27,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-20\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1661,
+    "total_tokens": 1702
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-20\", \"fei_number\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 41,
+     "prompt_tokens": 1661,
+     "total_tokens": 1702
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from FDA warning letters. For each document the user sends, give these fields.\n\nFields:\n- recipient_company (string): Name of the company the letter is addressed to\n- issuing_office (string): FDA office or center that issued the letter\n- letter_date (string): Date the letter was issued, YYYY-MM-DD\n- fei_number (string): FDA Establishment Identifier (FEI number) of the facility\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "March 20, 2026\n\nWARNING LETTER\n\nTo Whom It May Concern:\n\nThe Center for Tobacco Products of the U.S. Food and Drug Administration (FDA) recently reviewed the website https://www.matesbrand.com and determined that nicotine pouch products listed there are offered for sale or distribution to customers in the United States.\n\nUnder section 201(rr) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (21 U.S.C. § 321(rr)), these products are tobacco products because they are made or derived from tobacco or contain nicotine from any source and intended for human consumption. Certain tobacco products, including nicotine pouch products, are subject to FDA jurisdiction under section 901(b) of the FD&C Act (21 U.S.C. § 387a(b)) and 21 C.F.R. § 1100.1 and are required to be in compliance with the requirements in the FD&C Act.\n\nGenerally, to be legally marketed in the United States, the FD&C Act requires “new tobacco products” to have a premarket authorization order in effect. A “new tobacco product” is any tobacco product that was not commercially marketed in the United States as of February 15, 2007, or any modified tobacco product that was commercially marketed after February 15, 2007 (section 910(a) of the FD&C Act; 21 U.S.C. § 387j(a)). Generally, a marketing authorization order under section 910(c)(1)(A)(i) of the FD&C Act (21 U.S.C. § 387j(c)(1)(A)(i)) is required for a new tobacco product unless (1) the manufacturer of the product submitted a report under section 905(j) of the FD&C Act (21 U.S.C. § 387e(j)) and FDA issues an order finding the product substantially equivalent to a predicate tobacco product (section 910(a)(2)(A) of the FD&C Act) or (2) the manufacturer submitted a report under section 905(j)(1)(A)(ii) of the FD&C Act (21 U.S.C. § 387e(j)(1)(A)(ii)) and all modifications are covered by exemptions from the requirements of substantial equivalence granted by FDA under section 905(j)(3) of the FD&C Act (21 U.S.C. § 387e(j)(3)).\n\nNew Tobacco Products Without Required Marketing Authorization Are Adulterated and Misbranded\n\nFDA has determined that you offer for sale or distribution to customers in the United States nicotine pouch products that lack a marketing authorization order, including: Pouchmates Nicotine Pouches – Peach Smoothie and Pouchmates Nicotine Pouches – Strawberry Raspberry.\n\nThe tobacco products listed above are new tobacco products because they were not commercially marketed in the United States as of February 15, 2007. These products do not have FDA marketing authorization orders in effect under section 910(c)(1)(A)(i) of the FD&C Act and are not otherwise exempt from the marketing authorization requirement. Therefore, these products are adulterated under section 902(6)(A) of the FD&C Act (21 U.S.C. § 387b(6)(A)). In addition, they are misbranded under section 903(a)(6) of the FD&C Act (21 U.S.C. § 387c(a)(6)) because a notice or other information respecting these products was not provided as required by section 905(j) of the FD&C Act (21 U.S.C. § 387e(j)).\n\nConclusion and Requested Actions\n\nFDA has determined that your firm markets new tobacco products in the United States that lack premarket authorization. All new tobacco products on the market without the statutorily required premarket authorization are marketed unlawfully and are subject to enforcement action at FDA’s discretion.\n\nFor a list of all products that have been authorized by the FDA and certain others that may be legally marketed, please visit the Searchable Tobacco Products Database: https://www.fda.gov/searchtobacco.\n\nIt is your responsibility to ensure that all tobacco products you sell and/or distribute in the United States and all related labeling and/or advertising on any websites or other media (such as e-commerce, social networking, or search engine websites), and in any retail establishments in which you advertise, comply with each applicable provision of the FD&C Act and FDA’s implementing regulations. Failure to address any violations of the FD&C Act, 21 U.S.C. § 301 et seq., or its implementing regulations relating to tobacco products including the tobacco regulations in 21 C.F.R. Parts 1140, 1141, and 1143, may lead to regulatory action, including, but not limited to, civil money penalties, seizure, and/or injunction. However, this Warning Letter does not constitute “written notice” for purposes of section 303(f)(9)(B)(i)(II) of the FD&C Act. Please note that tobacco products offered for import into the United States that appear to be adulterated and/or misbranded may be detained or refused admission.\n\nThe violations discussed in this letter do not necessarily constitute an exhaustive list. You should take prompt action to address any violations that are referenced above, as well as violations that are the same as or similar to the ones stated above, and take any necessary actions to bring these tobacco products into compliance with the FD&C Act.\n\nPlease submit a written response to this letter within 15 working days from the date of receipt describing your actions to address any violations and bring these products into compliance, including the dates on which you discontinued the violative sale and/or distribution of these tobacco products and your plan for maintaining compliance with the FD&C Act. If you believe that these products are not in violation of the FD&C Act, include your reasoning and any supporting information for our consideration. This letter notifies you of our findings and provides you with an opportunity to address them. You can find the FD&C Act through links on FDA’s homepage at https://www.fda.gov.\n\nPlease note your reference number, RW2602398, in your response and direct your response via email at CTPCompliance@fda.hhs.gov and to the following address:\n\nDPAL-WL Response, Office of Compliance and Enforcement\nFDA Center for Tobacco Products\nc/o Document Control Center\nBuilding 71, Room G335\n10903 New Hampshire Avenue\nSilver Spring, MD 20993-0002\n\nIf you have any questions about the content of this letter, please contact CTPCompliance@fda.hhs.gov.\n\nSincerely,\n/S/\n\nJohn E. Verbeten\nDirector\nOffice of Compliance and Enforcement\nCenter for Tobacco Products\n\nVIA UPS and Electronic Mail\n\ncc:\n\n7D Holdings, LLC\n7 Daze LLC\nAttn: John Lau\n1425 South Vineyard Avenue\nOntario, CA 91761\n\n7D Holdings, LLC\n8 The Green, Suite R\nDover, DE 19901\n\n7 Daze LLC\nAttn: John Lau\n13170 Spring Street\nBaldwin Park, CA 91706\ninfo@7dazemfg.com\n\nGoDaddy.com, LLC\nabuse@godaddy.com\n\nShopify, Inc.\nabuse@shopify.com"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "recipient_company": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "issuing_office": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "letter_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "fei_number": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "recipient_company",
+        "issuing_office",
+        "letter_date",
+        "fei_number"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "1655d21ea8bc8660",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "a letter about a website",
+   "seconds": 0.306,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-19\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1904,
+    "total_tokens": 1945
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "6887c6aaeea740c2",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.286,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-20\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1661,
+    "total_tokens": 1702
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-20\", \"fei_number\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 41,
+     "prompt_tokens": 1661,
+     "total_tokens": 1702
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from FDA warning letters. For each document the user sends, give these fields.\n\nFields:\n- recipient_company (string): Name of the company the letter is addressed to\n- issuing_office (string): FDA office or center that issued the letter\n- letter_date (string): Date the letter was issued, YYYY-MM-DD\n- fei_number (string): FDA Establishment Identifier (FEI number) of the facility\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "March 20, 2026\n\nWARNING LETTER\n\nTo Whom It May Concern:\n\nThe Center for Tobacco Products of the U.S. Food and Drug Administration (FDA) recently reviewed the website https://www.matesbrand.com and determined that nicotine pouch products listed there are offered for sale or distribution to customers in the United States.\n\nUnder section 201(rr) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (21 U.S.C. § 321(rr)), these products are tobacco products because they are made or derived from tobacco or contain nicotine from any source and intended for human consumption. Certain tobacco products, including nicotine pouch products, are subject to FDA jurisdiction under section 901(b) of the FD&C Act (21 U.S.C. § 387a(b)) and 21 C.F.R. § 1100.1 and are required to be in compliance with the requirements in the FD&C Act.\n\nGenerally, to be legally marketed in the United States, the FD&C Act requires “new tobacco products” to have a premarket authorization order in effect. A “new tobacco product” is any tobacco product that was not commercially marketed in the United States as of February 15, 2007, or any modified tobacco product that was commercially marketed after February 15, 2007 (section 910(a) of the FD&C Act; 21 U.S.C. § 387j(a)). Generally, a marketing authorization order under section 910(c)(1)(A)(i) of the FD&C Act (21 U.S.C. § 387j(c)(1)(A)(i)) is required for a new tobacco product unless (1) the manufacturer of the product submitted a report under section 905(j) of the FD&C Act (21 U.S.C. § 387e(j)) and FDA issues an order finding the product substantially equivalent to a predicate tobacco product (section 910(a)(2)(A) of the FD&C Act) or (2) the manufacturer submitted a report under section 905(j)(1)(A)(ii) of the FD&C Act (21 U.S.C. § 387e(j)(1)(A)(ii)) and all modifications are covered by exemptions from the requirements of substantial equivalence granted by FDA under section 905(j)(3) of the FD&C Act (21 U.S.C. § 387e(j)(3)).\n\nNew Tobacco Products Without Required Marketing Authorization Are Adulterated and Misbranded\n\nFDA has determined that you offer for sale or distribution to customers in the United States nicotine pouch products that lack a marketing authorization order, including: Pouchmates Nicotine Pouches – Peach Smoothie and Pouchmates Nicotine Pouches – Strawberry Raspberry.\n\nThe tobacco products listed above are new tobacco products because they were not commercially marketed in the United States as of February 15, 2007. These products do not have FDA marketing authorization orders in effect under section 910(c)(1)(A)(i) of the FD&C Act and are not otherwise exempt from the marketing authorization requirement. Therefore, these products are adulterated under section 902(6)(A) of the FD&C Act (21 U.S.C. § 387b(6)(A)). In addition, they are misbranded under section 903(a)(6) of the FD&C Act (21 U.S.C. § 387c(a)(6)) because a notice or other information respecting these products was not provided as required by section 905(j) of the FD&C Act (21 U.S.C. § 387e(j)).\n\nConclusion and Requested Actions\n\nFDA has determined that your firm markets new tobacco products in the United States that lack premarket authorization. All new tobacco products on the market without the statutorily required premarket authorization are marketed unlawfully and are subject to enforcement action at FDA’s discretion.\n\nFor a list of all products that have been authorized by the FDA and certain others that may be legally marketed, please visit the Searchable Tobacco Products Database: https://www.fda.gov/searchtobacco.\n\nIt is your responsibility to ensure that all tobacco products you sell and/or distribute in the United States and all related labeling and/or advertising on any websites or other media (such as e-commerce, social networking, or search engine websites), and in any retail establishments in which you advertise, comply with each applicable provision of the FD&C Act and FDA’s implementing regulations. Failure to address any violations of the FD&C Act, 21 U.S.C. § 301 et seq., or its implementing regulations relating to tobacco products including the tobacco regulations in 21 C.F.R. Parts 1140, 1141, and 1143, may lead to regulatory action, including, but not limited to, civil money penalties, seizure, and/or injunction. However, this Warning Letter does not constitute “written notice” for purposes of section 303(f)(9)(B)(i)(II) of the FD&C Act. Please note that tobacco products offered for import into the United States that appear to be adulterated and/or misbranded may be detained or refused admission.\n\nThe violations discussed in this letter do not necessarily constitute an exhaustive list. You should take prompt action to address any violations that are referenced above, as well as violations that are the same as or similar to the ones stated above, and take any necessary actions to bring these tobacco products into compliance with the FD&C Act.\n\nPlease submit a written response to this letter within 15 working days from the date of receipt describing your actions to address any violations and bring these products into compliance, including the dates on which you discontinued the violative sale and/or distribution of these tobacco products and your plan for maintaining compliance with the FD&C Act. If you believe that these products are not in violation of the FD&C Act, include your reasoning and any supporting information for our consideration. This letter notifies you of our findings and provides you with an opportunity to address them. You can find the FD&C Act through links on FDA’s homepage at https://www.fda.gov.\n\nPlease note your reference number, RW2602398, in your response and direct your response via email at CTPCompliance@fda.hhs.gov and to the following address:\n\nDPAL-WL Response, Office of Compliance and Enforcement\nFDA Center for Tobacco Products\nc/o Document Control Center\nBuilding 71, Room G335\n10903 New Hampshire Avenue\nSilver Spring, MD 20993-0002\n\nIf you have any questions about the content of this letter, please contact CTPCompliance@fda.hhs.gov.\n\nSincerely,\n/S/\n\nJohn E. Verbeten\nDirector\nOffice of Compliance and Enforcement\nCenter for Tobacco Products\n\nVIA UPS and Electronic Mail\n\ncc:\n\n7D Holdings, LLC\n7 Daze LLC\nAttn: John Lau\n1425 South Vineyard Avenue\nOntario, CA 91761\n\n7D Holdings, LLC\n8 The Green, Suite R\nDover, DE 19901\n\n7 Daze LLC\nAttn: John Lau\n13170 Spring Street\nBaldwin Park, CA 91706\ninfo@7dazemfg.com\n\nGoDaddy.com, LLC\nabuse@godaddy.com\n\nShopify, Inc.\nabuse@shopify.com"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "recipient_company": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "issuing_office": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "letter_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "fei_number": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "recipient_company",
+        "issuing_office",
+        "letter_date",
+        "fei_number"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "1655d21ea8bc8660",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.279,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Global Tobacco, LLC\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-31\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1680,
+    "total_tokens": 1721
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "61a92fca12a4dcdd",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.272,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Texinkart Inc.\", \"issuing_office\": \"Center for Drug Evaluation and Research\", \"letter_date\": \"2026-06-17\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 1373,
+    "total_tokens": 1416
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "87b8c2127b9bb3a5",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.302,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-19\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1904,
+    "total_tokens": 1945
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "6887c6aaeea740c2",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.28,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-07-02\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1509,
+    "total_tokens": 1550
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "9ecabac5acba0d4b",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.267,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"UPROAR WELLNESS LLC\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-22\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 1531,
+    "total_tokens": 1574
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "cfd35008bdc51afc",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.324,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Waterbeds 'n' Stuff, Inc.\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-08\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 1870,
+    "total_tokens": 1916
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "d73ee86170059846",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.263,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-07-02\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1522,
+    "total_tokens": 1563
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "6fcfc8cc77c30cbd",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.296,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-01\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1754,
+    "total_tokens": 1795
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "a27f0f1f47d58d47",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.317,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Spaceship, Inc.\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-19\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1888,
+    "total_tokens": 1929
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "f633ec7c66add991",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.312,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-19\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1884,
+    "total_tokens": 1925
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "5f152b8d66fd382a",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.272,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Nicotinos World Distribution AB\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-01-30\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 1766,
+    "total_tokens": 1809
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "ebca9680147f3310",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.286,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Unetixs Vascular, Inc.\", \"issuing_office\": \"Center for Devices and Radiological Health\", \"letter_date\": \"2026-04-15\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 1675,
+    "total_tokens": 1723
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "d2a73ec3bca9e287",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.314,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Wild Arabic Herbs\", \"issuing_office\": \"Center for Drug Evaluation and Research\", \"letter_date\": \"2026-06-17\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 1254,
+    "total_tokens": 1297
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "694450affc511ea8",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.265,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-05-15\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1584,
+    "total_tokens": 1625
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "13d3e800eef168a4",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.269,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"4U Health\", \"issuing_office\": \"CBER\", \"letter_date\": \"2026-03-17\", \"fei_number\": \"26-720527\"}",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 1538,
+    "total_tokens": 1580
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "25fd83bbaa5bdd0d",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.272,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Ascio Technologies, Inc\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-02-13\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 1755,
+    "total_tokens": 1797
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "a2cac338f788e505",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.265,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Natuzem\", \"issuing_office\": \"Center for Drug Evaluation and Research\", \"letter_date\": \"2026-10-26\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 1619,
+    "total_tokens": 1661
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "685e4d0619d087bd",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.263,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Center for Tobacco Products\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-07-17\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1504,
+    "total_tokens": 1545
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "b20dbe09fe98de5d",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.264,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"NoWonder, Inc.\", \"issuing_office\": \"Center for Drug Evaluation and Research\", \"letter_date\": \"2026-04-17\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 1427,
+    "total_tokens": 1470
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "69154646bba0ecbf",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.278,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"SSS AUSTAR LLC\", \"issuing_office\": \"Center for Tobacco Products\", \"letter_date\": \"2026-03-05\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 1677,
+    "total_tokens": 1720
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "ba023ebd9005f404",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.333,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"recipient_company\": \"Herbal Dermals LLC FZ dba Gotucream\", \"issuing_office\": \"Center for Drug Evaluation and Research\", \"letter_date\": \"2026-06-17\", \"fei_number\": null}",
+   "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 1208,
+    "total_tokens": 1259
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "6b721bda499c4c8f",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

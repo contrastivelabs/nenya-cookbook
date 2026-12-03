@@ -1,0 +1,641 @@
+{
+ "what": "Real rows of the test set benchmarks/data/classification_real/stackexchange_site.jsonl (sha256 754024c57f1dbaae), copied unchanged.",
+ "source": "Stack Exchange API 2.3 (/questions, filter withbody), 10 everyday (non-programming) sites with the most 2026 questions among those checked",
+ "licence": "CC BY-SA 4.0 (user contributions; each row keeps its link and author for attribution)",
+ "label_source": "the site the question was asked on (by construction)",
+ "window": "questions created 2026-01-01 .. 2026-11-29",
+ "question": "Which of these Q&A communities was this question asked in?",
+ "heading": "Title",
+ "second_heading": "Question",
+ "labels": [
+  "Bicycles",
+  "Cooking",
+  "English language and usage",
+  "Gardening and landscaping",
+  "Home improvement",
+  "Law",
+  "Motor vehicle maintenance and repair",
+  "Personal finance and money",
+  "Photography",
+  "Travel"
+ ],
+ "descriptions": null,
+ "examples": [
+  {
+   "id": "diy:330183",
+   "title": "How can I disable one of two doorbells if the transformer is with it?",
+   "text": "I have a second doorbell in the basement and the transformer is in the same location. I'd like to remove this doorbell but also not sure if this will affect the upstairs doorbell. (Is the transformer in question for both the upstairs and basement doorbells?)\n\nThis basement doorbell is not needed. In the interest of future homeowners, I am OK with leaving everything in place, I just want it disconnected.\n\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/330183/how-can-i-disable-one-of-two-doorbells-if-the-transformer-is-with-it",
+   "date": "2026-04-21",
+   "author": "Christian"
+  },
+  {
+   "id": "english:640594",
+   "title": "How should -dom words be capitalized?",
+   "text": "For a writing assignment I created a word \"otakudom\", which is used to refer to the entire community of otakus without regard to borders but can also refer to the general grouping of multiple specific otaku communities. I find that the most similar word to this that already exists, in my usage, is christendom.\n\nI was wondering how to capitalize otakudom since it can refer to the specific global community of which all other communities make up or to a general grouping of arbitrary yet specific communities.\nIn general can this be extended to other words with a -dom ending?",
+   "label": "English language and usage",
+   "url": "https://english.stackexchange.com/questions/640594/how-should-dom-words-be-capitalized",
+   "date": "2026-09-23",
+   "author": "DumbNerd"
+  },
+  {
+   "id": "money:169563",
+   "title": "How can a European invest in Swiss stocks using Swiss Francs?",
+   "text": "I am based in Europe but I also have some amount in Swiss Francs. I am thinking about investing in Swiss stocks. Currently I am using Trade Republic for trading but here I only see the price of Swiss shares in Euros. I am concerned that the strong Swiss Franc will affect the investment. Is there a way to directly invest in CHF?",
+   "label": "Personal finance and money",
+   "url": "https://money.stackexchange.com/questions/169563/how-can-a-european-invest-in-swiss-stocks-using-swiss-francs",
+   "date": "2026-05-05",
+   "author": "user1868607"
+  },
+  {
+   "id": "law:115749",
+   "title": "Bankruptcy & Show Dogs II: no-breeding clause",
+   "text": "I recently asked a question about the disposition in bankruptcy proceedings of partially-owned assets with contractual limitations on sale: Bankruptcy vs. partially-owned assets\n\nContinuing that scenario, another common clause in show dog sales contracts is a requirement that only the dog's breeder may breed the dog or allow it to be bred (or at the very least, that breeding may not occur without the breeder's explicit permission.) Does this transfer to whoever buys the partial interest in the dog, or is it nullified along with the no-resale clause?",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/115749/bankruptcy-show-dogs-ii-no-breeding-clause",
+   "date": "2026-10-14",
+   "author": "In Hoc Signo"
+  },
+  {
+   "id": "cooking:136929",
+   "title": "Fried Tofu with Silk Tofu?",
+   "text": "I had tried to order some firm (cotton) tofu to make myself some Aghuraage, but my supermarket messed up and sent me silk tofu instead. Sure, I could make a lovely miso soup with that, but I wanted to make myself fried tofu cubes.\n\nSo, trying it out in my pan with plenty of rapeseed oil, I encountered a hurdle: it did neither brown nor develop a crust nor become a little more stiff and textured...\n\nIs there a way to fry silk tofu to give it at least a slight resemblence of the staple fried tofu bags?",
+   "label": "Cooking",
+   "url": "https://cooking.stackexchange.com/questions/136929/fried-tofu-with-silk-tofu",
+   "date": "2026-05-08",
+   "author": "Trish"
+  },
+  {
+   "id": "mechanics:101897",
+   "title": "2004 Honda Accord without preset bottons: How do I put the radio code in?",
+   "text": "My 2004 Honda Accord doesn't have preset buttons. How do I put the code in the radio?",
+   "label": "Motor vehicle maintenance and repair",
+   "url": "https://mechanics.stackexchange.com/questions/101897/2004-honda-accord-without-preset-bottons-how-do-i-put-the-radio-code-in",
+   "date": "2026-01-25",
+   "author": "Donald Williams"
+  }
+ ],
+ "review": [
+  {
+   "id": "law:114178",
+   "title": "Is it illegal in China to take pictures of North Korea?",
+   "text": "Is it illegal in China to take pictures of North Korea?\n\nI ask because I saw a picture posted by AddressPotential7381 on Reddit of a sign on the border between China and North Korea. It says, in English text:\n\nPlease do not take pictures or videos on the background of the North Korea.\n\nThe picture was taken from the Chinese side.",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/114178/is-it-illegal-in-china-to-take-pictures-of-north-korea",
+   "date": "2026-02-17",
+   "author": "Franck Dernoncourt"
+  },
+  {
+   "id": "bicycles:100076",
+   "title": "Does this carbon fork need to be replaced?",
+   "text": "[ [image] ][ [image] [image] 1\n\nRecently Bought a used Caad12 and somehow missed these scratches on the carbon fork. Part of me feels like this is mostly (or entirely) cosmetic damage but the location has me a bit paranoid of becoming quadriplegic from a fork failure.\n\nShould I be concerned about this or does it look cosmetic?",
+   "label": "Bicycles",
+   "url": "https://bicycles.stackexchange.com/questions/100076/does-this-carbon-fork-need-to-be-replaced",
+   "date": "2026-03-11",
+   "author": "Mike"
+  }
+ ],
+ "sample": [
+  {
+   "id": "law:114157",
+   "title": "Does Indian law recognize or protect the educational autonomy of adult students against parental or familial coercion?",
+   "text": "Does Indian law provides any legal protection for the educational autonomy of adults (i.e., individuals who have reached the age of 18)?\n\nIn some situations, adult students may face strong parental or familial pressure to pursue a particular degree program, stream, or college. This pressure may include:\n\n- Threats of financial withdrawal (e.g., refusal to pay tuition or living expenses),\n\n- Emotional pressure or sustained intimidation,\n\n- Restrictions on mobility or communication,\n\n- Social or familial consequences tied to non-compliance.\n\nWhile this may not involve physical violence, it can raise questions about voluntariness and meaningful consent in choosing one’s educational path.\n\nDoes Indian law provide any enforceable right or legal remedy that protects an adult’s independent choice of educational program or institution in such circumstances—whether under statutory law, doctrines such as coercion or undue influence, or constitutional protections of personal liberty under the Constitution of India?\n\nThis question is not about whether there is a right to unconditional support for adult children, but about when (if ever) conditions on such support would amount to improper coercion, undue influence, or other improper influences that can be remedied in law.\n\nI am asking specifically about legally enforceable rights and remedies under Indian law, not institutional policies or ethical norms.",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/114157/does-indian-law-recognize-or-protect-the-educational-autonomy-of-adult-students",
+   "date": "2026-02-15",
+   "author": "user102162"
+  },
+  {
+   "id": "money:169576",
+   "title": "How to figure the basis for this redemption?",
+   "text": "I've been maintaining an small life insurance policy (from Uncle Sam on leaving the military), making payments every quarter for close to 60 years. The original insurance amount was $5000. The value has been going up slowly through re-investment of dividends to additional paid-up insurance, to where the face value is now some $23000, for a redemption value of ~$19000.\n\nWhen I surrender the policy, the company will withhold 10% of the payout for federal taxes, which sounds as if they consider 100% of the redemption value taxable. But surely I have some basis by which I can reduce the actual taxable amount? Any way to figure that?\n\nFollowing up: the insurer says my basis is about $5600, which seems low, as I've been taxed on the dividends for years. I think this company switched away from a 'mutual' model some time ago, so that probably muddles the question.",
+   "label": "Personal finance and money",
+   "url": "https://money.stackexchange.com/questions/169576/how-to-figure-the-basis-for-this-redemption",
+   "date": "2026-05-12",
+   "author": "Jim Mack"
+  },
+  {
+   "id": "english:640429",
+   "title": "Accurately using whatever/what ever. multiple/singular",
+   "text": "Web search lead me here. Though not to a definitive answer as the question asked was poorly worded. Q:Should \"WHATEVER\", be used for situations involving multiple options, while, \"WHAT EVER\", should be used for situations with a fixed/singular subject/response in mind?",
+   "label": "English language and usage",
+   "url": "https://english.stackexchange.com/questions/640429/accurately-using-whatever-what-ever-multiple-singular",
+   "date": "2026-08-22",
+   "author": "Nate Groff"
+  },
+  {
+   "id": "diy:330183",
+   "title": "How can I disable one of two doorbells if the transformer is with it?",
+   "text": "I have a second doorbell in the basement and the transformer is in the same location. I'd like to remove this doorbell but also not sure if this will affect the upstairs doorbell. (Is the transformer in question for both the upstairs and basement doorbells?)\n\nThis basement doorbell is not needed. In the interest of future homeowners, I am OK with leaving everything in place, I just want it disconnected.\n\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/330183/how-can-i-disable-one-of-two-doorbells-if-the-transformer-is-with-it",
+   "date": "2026-04-21",
+   "author": "Christian"
+  },
+  {
+   "id": "english:640273",
+   "title": "the body, and especially the fingers, is/are also seen to be exotic",
+   "text": "Should the verb be \"is\" or \"are\"?:\n\n- “I would argue that the body, and especially the fingers, are also seen to be exotic”.\n\nPossible solution:\n\n- \"I would argue that the body and, especially, the fingers are also seen to be exotic.”\n\nThis re-wording has been suggested to me as the best solution. But putting \"especially\" between commas like that sounds strange to me. I especially feel the comma that comes after \"especially\" cuts it off from what it is referring to and so is especially incorrect.\n\nThe previously linked duplicate and other associated questions do not address the question raised here: ‘and especially...' is not specifically addressed in questions about 'including...' or 'as well as...'. And if there is an argument to be made that it is equivalent in this context, that argument is not made at any of the other linked answers.",
+   "label": "English language and usage",
+   "url": "https://english.stackexchange.com/questions/640273/the-body-and-especially-the-fingers-is-are-also-seen-to-be-exotic",
+   "date": "2026-08-03",
+   "author": "Beatle"
+  },
+  {
+   "id": "english:639086",
+   "title": "About English speaking linking",
+   "text": "Reopen rationale: The linked-to question deals with prevocalic word-final consonants in general, and the examples given in both the question and answers there naturally deal exclusively with obstruents. However, the Original Poster's question here uses an example with a prevocalic lateral approximant. The behaviour of word-final prevocalic approximants, and prevocalic laterals in prticular, is to say the least idiosyncratic in English, especially British vareties such as Southern Standard British English (or \"RP\"). For this reason the issue here deserves and requires its own treatment.\n\nWhy is it that when a word ends with a consonant sound and is followed by a word starting with a vowel sound, we re-pronounce that final consonant at the start of the next word—so the consonant appears both at the end of the first word and the beginning of the second? Why is this done?\n\nTake a classic line from Yes, Prime Minister (at 0:05):\n\n“They can't even control Afghanistan.”\n\nIn the original show, the final /l/ of control is clearly linked to the initial /æ/ of Afghanistan, so it sounds like control-lAfghanistan.\nDoes this /l/ sound have to be present both at the end of control and when linking to the next vowel? Wouldn’t that sound redundant?",
+   "label": "English language and usage",
+   "url": "https://english.stackexchange.com/questions/639086/about-english-speaking-linking",
+   "date": "2026-02-27",
+   "author": "Samoyed"
+  },
+  {
+   "id": "law:114178",
+   "title": "Is it illegal in China to take pictures of North Korea?",
+   "text": "Is it illegal in China to take pictures of North Korea?\n\nI ask because I saw a picture posted by AddressPotential7381 on Reddit of a sign on the border between China and North Korea. It says, in English text:\n\nPlease do not take pictures or videos on the background of the North Korea.\n\nThe picture was taken from the Chinese side.",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/114178/is-it-illegal-in-china-to-take-pictures-of-north-korea",
+   "date": "2026-02-17",
+   "author": "Franck Dernoncourt"
+  },
+  {
+   "id": "english:640594",
+   "title": "How should -dom words be capitalized?",
+   "text": "For a writing assignment I created a word \"otakudom\", which is used to refer to the entire community of otakus without regard to borders but can also refer to the general grouping of multiple specific otaku communities. I find that the most similar word to this that already exists, in my usage, is christendom.\n\nI was wondering how to capitalize otakudom since it can refer to the specific global community of which all other communities make up or to a general grouping of arbitrary yet specific communities.\nIn general can this be extended to other words with a -dom ending?",
+   "label": "English language and usage",
+   "url": "https://english.stackexchange.com/questions/640594/how-should-dom-words-be-capitalized",
+   "date": "2026-09-23",
+   "author": "DumbNerd"
+  },
+  {
+   "id": "cooking:137192",
+   "title": "How can you restore damp spices and are they safe to use?",
+   "text": "Somehow, moisture has got into my large containers of paprika and garlic granules, turning them into a solid lump. I always avoid using damp spoons etc. so I can only assume I got a bit too close to a steaming hot pan when adding them. Banging the container on the work surface returns them to powder, but they go hard again.\n\nApart from breaking the products up with a fork and adding food-safe silica gel desiccant sachets, is there another way of restoring them to their former free-flowing glory? I was thinking of spreading them out on a sheet tray and baking at 40C (104F) for an hour or two, but I'm concerned that might degrade the quality even further.\n\nI can't see any mould growing, and they taste and smell fine, but would a professional chef try and recover them or just bin them?",
+   "label": "Cooking",
+   "url": "https://cooking.stackexchange.com/questions/137192/how-can-you-restore-damp-spices-and-are-they-safe-to-use",
+   "date": "2026-08-27",
+   "author": "Greybeard"
+  },
+  {
+   "id": "bicycles:100487",
+   "title": "Can I put a 700cc x28 tire on a 700c rim with a 27 3/8 tube",
+   "text": "Is it possible to put 700c x 28tire on a700c rim and able to put a 27 3/8 tube on it",
+   "label": "Bicycles",
+   "url": "https://bicycles.stackexchange.com/questions/100487/can-i-put-a-700cc-x28-tire-on-a-700c-rim-with-a-27-3-8-tube",
+   "date": "2026-07-09",
+   "author": "Ronnie"
+  },
+  {
+   "id": "bicycles:100913",
+   "title": "New gear wire frayed also in pinch bolt segment, will it work fine in the longer run?",
+   "text": "Does it matter if my new RD cable frayed when cutting to length? I think the mistake was cutting the cable while holding it in a curve causing internal tension. I released the pinch bolt, half-hearted unfrayed it back to a wire but I think the whole process caused the fraying to increase momentarily and probably passed the pinch bolt-section.\n\nThe wire is now on, capped and it shifts fine, just curious if people have done this with no issue or if it should just be replaced to avoid a quick expected failure or poor performance. Since it for once is an affordable part I might join the paranoid replacement crowd if they suggest imideate replacement. (I could probably also save it for the FD in case it needs a new cable).",
+   "label": "Bicycles",
+   "url": "https://bicycles.stackexchange.com/questions/100913/new-gear-wire-frayed-also-in-pinch-bolt-segment-will-it-work-fine-in-the-longer",
+   "date": "2026-11-23",
+   "author": "WornChain"
+  },
+  {
+   "id": "money:169563",
+   "title": "How can a European invest in Swiss stocks using Swiss Francs?",
+   "text": "I am based in Europe but I also have some amount in Swiss Francs. I am thinking about investing in Swiss stocks. Currently I am using Trade Republic for trading but here I only see the price of Swiss shares in Euros. I am concerned that the strong Swiss Franc will affect the investment. Is there a way to directly invest in CHF?",
+   "label": "Personal finance and money",
+   "url": "https://money.stackexchange.com/questions/169563/how-can-a-european-invest-in-swiss-stocks-using-swiss-francs",
+   "date": "2026-05-05",
+   "author": "user1868607"
+  },
+  {
+   "id": "photo:138602",
+   "title": "Dial Calculator/Guides and Film Era Auto Thyristor Flashes",
+   "text": "I pulled an old Vivitar 273 flash out of storage and I have a question about its flash calculator dial.\n\nThe short version of the question: Do the distances on this dial have anything to do with the flash's auto thyristor mode, or are they only for calculating exposure using manual mode.\n\nThe longer version of this question: I understand guide numbers for fully manual flashes. According to this camera's manual the (ASA) guide number is 100(ft). When I plug this number into the Guide number formula and solve for distance,\n\n$$\\begin{align}\n\\text{Guide Number} &= \\text{F-number} \\times \\text{Distance}; \\\\\n\\text{Distance} &= \\text{Guide Number} \\div \\text{F-number} \\\\\n&= 100 \\div 4 \\\\\n&= 25\\,\\text{(ft)}\n\\end{align}$$\nI get a result that lines up with what the calculator reports.\n\n[image]\n\nThat is, f/4 on the dial corresponds to 25 ft.\n\nI also understand that, when operating the camera in auto thyristor mode, each color section is (correctly) pointing to the f-stop required for each of the three different auto thyristor mode. The dial's current settings line up with what's reported in the camera's manual\n\n[image]\n\nThat is – yellow is f/4, red is f/5.6, and blue is f/8 on both the dial and the table from the manual.\n\nHowever, where I'm confused is the distance settings. I'd been taught that the distances on the calculator dial refer to the range of distance for auto thyristor mode. However, the manual indicates the following distance ranges for the auto thyristor mode\n\n[image]\n\nThese do not line up with the distances on the dial.\n\nMode\nThe Manual\nThe Calculator/Dial\n\nYellow\n3ft – 25ft\n20ft – 30ft\n\nRed\n2ft – 18ft\n15ft – 20ft\n\nBue\n2ft – 13ft\n10ft – 15ft\n\nAm I correct in my reasoning that the distance number of the calculator dial of the Vivitar 273 are only of use for manual operations and don't indicate anything regarding auto thyristor mode? Or is my logic faulty? Or is my logic sounds but there's some other thing the distance numbers indicate for auto thyristor mode?",
+   "label": "Photography",
+   "url": "https://photo.stackexchange.com/questions/138602/dial-calculator-guides-and-film-era-auto-thyristor-flashes",
+   "date": "2026-08-12",
+   "author": "Alana Storm"
+  },
+  {
+   "id": "law:115749",
+   "title": "Bankruptcy & Show Dogs II: no-breeding clause",
+   "text": "I recently asked a question about the disposition in bankruptcy proceedings of partially-owned assets with contractual limitations on sale: Bankruptcy vs. partially-owned assets\n\nContinuing that scenario, another common clause in show dog sales contracts is a requirement that only the dog's breeder may breed the dog or allow it to be bred (or at the very least, that breeding may not occur without the breeder's explicit permission.) Does this transfer to whoever buys the partial interest in the dog, or is it nullified along with the no-resale clause?",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/115749/bankruptcy-show-dogs-ii-no-breeding-clause",
+   "date": "2026-10-14",
+   "author": "In Hoc Signo"
+  },
+  {
+   "id": "diy:329898",
+   "title": "Removing a mirrored medicine cabinet",
+   "text": "I am replacing an original surface mounted mirrored medicine cabinet/vanity light all in one. This is an integrated one piece cabinet with attached vanity lights above.\n\nThe only type of connections I can find are two Phillips head screws at the inside bottom of cabinet. The vanity lights have no apparent anchors showing. It's completely enclosed.\n\nNot sure how to open the vanity light enclosure to get to the wiring. So it appears I can't remove the cabinet separate from the vanity lights.\n\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/329898/removing-a-mirrored-medicine-cabinet",
+   "date": "2026-04-07",
+   "author": "Larry O&#39;Connor"
+  },
+  {
+   "id": "cooking:136929",
+   "title": "Fried Tofu with Silk Tofu?",
+   "text": "I had tried to order some firm (cotton) tofu to make myself some Aghuraage, but my supermarket messed up and sent me silk tofu instead. Sure, I could make a lovely miso soup with that, but I wanted to make myself fried tofu cubes.\n\nSo, trying it out in my pan with plenty of rapeseed oil, I encountered a hurdle: it did neither brown nor develop a crust nor become a little more stiff and textured...\n\nIs there a way to fry silk tofu to give it at least a slight resemblence of the staple fried tofu bags?",
+   "label": "Cooking",
+   "url": "https://cooking.stackexchange.com/questions/136929/fried-tofu-with-silk-tofu",
+   "date": "2026-05-08",
+   "author": "Trish"
+  },
+  {
+   "id": "photo:138394",
+   "title": "I want to print 8x8 & 10x10 prints on my xp-970 can it be done?",
+   "text": "I have an Epson XDP-970\nI want to print other sizes not stated in the default settings. I have an a3 feed in this one as well as A4, but can’t work out how to do the different sizes",
+   "label": "Photography",
+   "url": "https://photo.stackexchange.com/questions/138394/i-want-to-print-8x8-10x10-prints-on-my-xp-970-can-it-be-done",
+   "date": "2026-03-15",
+   "author": "Rachael Perkins"
+  },
+  {
+   "id": "bicycles:100076",
+   "title": "Does this carbon fork need to be replaced?",
+   "text": "[ [image] ][ [image] [image] 1\n\nRecently Bought a used Caad12 and somehow missed these scratches on the carbon fork. Part of me feels like this is mostly (or entirely) cosmetic damage but the location has me a bit paranoid of becoming quadriplegic from a fork failure.\n\nShould I be concerned about this or does it look cosmetic?",
+   "label": "Bicycles",
+   "url": "https://bicycles.stackexchange.com/questions/100076/does-this-carbon-fork-need-to-be-replaced",
+   "date": "2026-03-11",
+   "author": "Mike"
+  },
+  {
+   "id": "mechanics:101897",
+   "title": "2004 Honda Accord without preset bottons: How do I put the radio code in?",
+   "text": "My 2004 Honda Accord doesn't have preset buttons. How do I put the code in the radio?",
+   "label": "Motor vehicle maintenance and repair",
+   "url": "https://mechanics.stackexchange.com/questions/101897/2004-honda-accord-without-preset-bottons-how-do-i-put-the-radio-code-in",
+   "date": "2026-01-25",
+   "author": "Donald Williams"
+  },
+  {
+   "id": "cooking:137117",
+   "title": "Cornstarch as a thickener — what ratio?",
+   "text": "How much cornstarch should I use to thicken something, as a percentage of the weight of the food to be thickened?\n\nI've seen guidance like \"For thickening with xanthan gum, use 0.02 to 1.0% of the weight of your sauce, depending on your desired thickness. Much above this range, it starts to resemble mucus, and much below this range, its thickening is barely perceptible\". Is there similar advice for cornstarch?\n\nThis sort of advice usually ignores any specific details about whether you make it into a slurry with water first, whether you use a blender while mixing it in, or how you gelatinize it.",
+   "label": "Cooking",
+   "url": "https://cooking.stackexchange.com/questions/137117/cornstarch-as-a-thickener-what-ratio",
+   "date": "2026-07-24",
+   "author": "Dee Newcum"
+  },
+  {
+   "id": "photo:138662",
+   "title": "What could be causing the black line and fuzziness on that top of all my pictures? using a Nikon D3100",
+   "text": "I have changed lens and speeds on the camera and am getting this line and fuzzy spot on all pictures. Is this an issue with the camera itself or speed I have set?",
+   "label": "Photography",
+   "url": "https://photo.stackexchange.com/questions/138662/what-could-be-causing-the-black-line-and-fuzziness-on-that-top-of-all-my-picture",
+   "date": "2026-10-17",
+   "author": "Shannon"
+  },
+  {
+   "id": "cooking:137096",
+   "title": "How to make air fryer chicken in a simplified and hassle-free way?",
+   "text": "I asked the AI ​​assistant if it's okay to coat raw chicken with breadcrumbs and egg wash, but it said it's possible but not recommended to put wet meat directly in. The steps it described were a bit complicated. Is there a simpler method?\n\nThe following steps are given by the AI ​​assistant:\n\nSimply haphazardly applying egg wash and breadcrumbs to raw chicken will result in the breadcrumbs easily falling off or becoming soggy. The most classic and secure coating order is:\n\n-\nStep 1 (Dry Flour Coating): Pat the raw chicken dry and coat it evenly with a thin layer of flour (or cornstarch), patting off any excess. This locks in the juices and helps the egg wash adhere better.\n\n-\nStep 2 (Egg Wash Coating): Dip the flour-coated chicken into beaten egg, ensuring it's fully coated.\n\n-\nStep 3 (Breadcrumbs Coating): Finally, dip the chicken into the breadcrumbs and gently press it in to ensure the breadcrumbs adhere firmly.\n\n🍳 Air Fryer Baking Secrets\n\nAlways Spray with Oil: Breadcrumbs themselves don't contain oil. If you dry-fry them directly, they will become dry, hard, and whitish like breadcrumbs. Before frying, evenly spray the surface with cooking oil (on both sides) using an oil spray bottle. This will ensure they turn golden and crispy! Temperature and Time: * Chicken popcorn/boneless chicken strips: Recommended baking temperature 180°C for 12-15 minutes.\n\nBone-in chicken thighs/wings: Recommended baking temperature 180°C for 20-25 minutes (remember to flip halfway through to ensure even heating).\n\nDo not overlap: The chicken should be laid out in a single layer in the fryer basket, leaving a little space between each layer. Good hot air circulation is essential for a crispy texture.",
+   "label": "Cooking",
+   "url": "https://cooking.stackexchange.com/questions/137096/how-to-make-air-fryer-chicken-in-a-simplified-and-hassle-free-way",
+   "date": "2026-07-17",
+   "author": "mathrm alpha"
+  },
+  {
+   "id": "diy:330790",
+   "title": "Installing Ring Floodlight Cam on cinder block wall — old electrical box only held by one screw",
+   "text": "[image] [image] I’m replacing an old exterior light fixture with a Ring Floodlight Cam Wired. After removing the old fixture, I found a rectangular electrical box set into a painted cinder block wall.\n\nThe problem is that the existing rectangular box is only really secured by one screw. The cinder block/masonry around the other mounting points is broken or missing, so there isn’t solid material for the other screws to bite into. I could replace the rectangular box, but that does not solve the real issue: there’s not enough solid cinder block immediately around the opening to anchor it properly.\n\nThe Ring floodlight has a circular mounting base, and I’m concerned about mounting it to a loose box, especially because it’s outside, heavier than the old light, and needs to be weather-sealed.\n\nMy current thought is that I may need to install a larger surface-mount weatherproof exterior box or mounting plate over the existing opening, anchored into solid cinder block farther away from the damaged area. Then I’d feed the existing house wiring through the back of that box and mount the Ring to it.\n\nQuestions:\n\nIs a surface-mount weatherproof box/adapter plate the right approach here?\n\nWhat type of box or mounting block would you recommend for a Ring floodlight on cinder block?\n\nShould I patch the damaged masonry first with hydraulic cement or mortar, or just span over it with a larger exterior-rated box/plate?\n\nAny tips for sealing this properly while still avoiding trapping water?\n\nIs this a reasonable DIY job, or is this electrician territory because of the damaged box/masonry?\n\nPower will be off at the breaker before I touch any wiring. I’m mainly trying to figure out the safest and cleanest way to create a secure mounting point for the new floodlight.",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/330790/installing-ring-floodlight-cam-on-cinder-block-wall-old-electrical-box-only-he",
+   "date": "2026-06-03",
+   "author": "Michael"
+  },
+  {
+   "id": "diy:331405",
+   "title": "How best to extend and drywall this wall?",
+   "text": "We are going to renovate our shower and build a pony wall across the front. The pony wall will need to intersect the wall beyond the current bumpout. I only want that bumpout to be extended by 3” to be flush. My plan was to take down the drywall on narrow 4” side and sandwich two 2x4 to extend the framing out by 3”. The toilet is moving so no issue with this.\n\nFirst question, is this an appropriate method? Second question, once I put drywall back up on this bumpout what is the proper way to make the corner transition into the larger back wall’s drywall?\n\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/331405/how-best-to-extend-and-drywall-this-wall",
+   "date": "2026-07-17",
+   "author": "junta"
+  },
+  {
+   "id": "law:114735",
+   "title": "Can South Korea extradite a US-Korean dual citizen who deserted the Korean military and fled to the US?",
+   "text": "The following question is based on a real case happening in South Korea.\n\nA soldier in the South Korean Army who holds dual citizenship (both South Korean and American) went on leave to the United States and deserted. He has been missing for over a year and the South Korean authorities have been unable to locate or apprehend him. From South Korea's perspective, he is a deserter and a criminal under Korean military law. However, from the United States' perspective, he is simply an American citizen living in the US, and the act of deserting the South Korean military is not a crime under US law. Would military desertion from the South Korean Army meet the same standard, given that it is not a crime under US law. Specifically:\n\n-\nIs Korean military desertion even eligible as an extraditable offense under the US-Korea extradition treaty, given that it is not a crime under US law (the dual criminality principle)?\n\n-\nEven if South Korea formally requests extradition, would the US have any legal obligation to comply, given that the treaty allows the US to refuse extradition of its own citizens?\n\n-\nRealistically, is there any legal mechanism by which South Korea could compel the US to hand over this individual, short of the person voluntarily returning to South Korea?\n\nFor context, there is a precedent case in South Korea, the Itaewon Murder Case (1997). An American citizen named Arthur Patterson murdered a Korean university student in Seoul, fled to the US, and it took 16 years of legal proceedings before the US finally agreed to extradite him back to South Korea in 2015. That case involved murder — an unambiguously serious crime recognized under both US and Korean law — which likely satisfied the dual criminality requirement under the US-Korea extradition treaty.",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/114735/can-south-korea-extradite-a-us-korean-dual-citizen-who-deserted-the-korean-milit",
+   "date": "2026-05-09",
+   "author": "Snowade Snowade"
+  },
+  {
+   "id": "mechanics:101927",
+   "title": "Replacing a pre-programmed ECM on my 2010 Chevy Equinox I did the first step after installing but now won't start",
+   "text": "I installed a pre programmed ECM in my 2010 Chevy Equinox I did the first step the anti-theift programming and it no longer wants to start. What should I do or what did I did wrong? And should I put the scanner on first or have the scanner on the whole time while I do everything?",
+   "label": "Motor vehicle maintenance and repair",
+   "url": "https://mechanics.stackexchange.com/questions/101927/replacing-a-pre-programmed-ecm-on-my-2010-chevy-equinox-i-did-the-first-step-aft",
+   "date": "2026-02-09",
+   "author": "Sylvia Garcia"
+  },
+  {
+   "id": "cooking:136642",
+   "title": "Achieving Maillard reaction when cooking with wrapped aluminum foil",
+   "text": "I usually cook salmon filet in the oven, and I like the brown layer it develops with the Maillard reaction.\n\nHowever, since the grease sputtered by the salmon during the cooking makes a mess in the oven, I have tried wrapping the filet in aluminum foil, rather than just laying it on baking paper. The wrapping was not tight, I made sort of a bag with the foil, leaving room around the filet, with a slight roll on top just to limit the sputtering.\n\nAfter the same cooking time at the same temperature I normally use, rather than a brown and slightly crispy surface I have achieved a pink and tender filet.\n\nIs the wrapping unsuited for developing the Maillard reaction?",
+   "label": "Cooking",
+   "url": "https://cooking.stackexchange.com/questions/136642/achieving-maillard-reaction-when-cooking-with-wrapped-aluminum-foil",
+   "date": "2026-01-21",
+   "author": "L.Dutch"
+  },
+  {
+   "id": "law:117021",
+   "title": "How does copyright work with YouTube thumbnails?",
+   "text": "I'm confused about how copyright works on YouTube. Even screenshots from movies and TV shows are copyrighted, so how do thousands of creators freely use them in their thumbnails?\n\nChannels discussing franchises like Star Wars or Jurassic Park often use unedited movie screenshots or official renders without permission from studios like Disney.\n\nIs this considered fair use because their videos involve commentary or criticism, or is there another reason they get away with it?",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/117021/how-does-copyright-work-with-youtube-thumbnails",
+   "date": "2026-11-18",
+   "author": "Joey Cloutier"
+  },
+  {
+   "id": "english:639777",
+   "title": "Is \"near on\" informal in British English?",
+   "text": "Is \"near on\" informal in British English?\n\nIt was flagged as such by Claude.ai - whose grammar leans more toward US English in general.\n\nExample:\n\nthe Lords Spiritual's rôle is purely ceremonial nowadays, and has been for near on a century.",
+   "label": "English language and usage",
+   "url": "https://english.stackexchange.com/questions/639777/is-near-on-informal-in-british-english",
+   "date": "2026-05-19",
+   "author": "Guillaume"
+  },
+  {
+   "id": "law:115498",
+   "title": "Bifurcation of murder trials involving questions of sanity",
+   "text": "Several decades ago, John Hinckley fired four shots with intent to kill President Ronald Reagan, acting on a deluded belief that that would impress the then-teenaged actress Jodie Foster, who would then move into the White House with Hinckley. Responding to a comment that the jury had found that Hinckley was insane, a lawyer on TV said they had only found reasonable doubt about his sanity. (Reagan suffered wounds from which he recovered and his press secretary was then crippled for the rest of his life.)\n\nMy understanding was that in response to that, some states and DC adopted the practice of \"bifurcating\" some murder trials, i.e. splitting them into two distinct phases. In the first phase, the only issue was whether there was proof beyond a reasonable doubt that the defendant had done what the prosecutor accused them of. No issues of sanity or insanity could be raised in the first phase. If a claim of non-guilt by reason of insanity was made, then the second phase of the trial took place. In the second phase sanity was the issue, and the standard of proof was maybe something other than reasonable doubt.\n\nNow in the Lindsay Clancy case, we see no such bifurcation. Is it just that Massachusetts was not one of the states that do that, or is my understanding that came only from various journalistic reports I heard without at that time intending to study the legalities just confused and wrong?",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/115498/bifurcation-of-murder-trials-involving-questions-of-sanity",
+   "date": "2026-09-09",
+   "author": "Michael Hardy"
+  },
+  {
+   "id": "diy:332416",
+   "title": "Wooden door sticks in humid weather but closes normally when it's dry",
+   "text": "I have an interior wooden door that starts rubbing against the top of the frame on the latch side whenever the weather gets humid. When things dry out, it closes normally again. I've checked the hinges, and the screws seem tight. I'd rather not plane the door down and end up with a noticeable gap during dry weather.\n\nIs there a way to tell whether I should adjust the hinges or leave the door alone and account for the seasonal expansion?",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/332416/wooden-door-sticks-in-humid-weather-but-closes-normally-when-its-dry",
+   "date": "2026-10-14",
+   "author": "Henry Holden"
+  },
+  {
+   "id": "diy:333884",
+   "title": "How can I encapsulate layers of flooring that may contain asbestos?",
+   "text": "I didn’t know about asbestos being a thing in vinyl flooring when we demoed kitchen a couple of months ago (thought it was like industrial tiling and things like ducts or insulation. Only learned about it when I was reading about installing RCV vinyl flooring.\n\n[image]\n\nNecessary info:\n\n-\nKitchen was done in 1980s, but once we pulled up the sheet vinyl this summer, we realized there was another layer under it. Original house was built in 1950s. Not sure if the layer under the one from the 1980s was original construction from the '50s.\n\n-\nWe pulled up everything when we demoed kitchen. As you can see, some vinyl remnants did not pull up (the shiny decorated part did, but not the rest--that’s the white remnants; None of the layers were individual tiles- everything would come up as sheets or ripped parts of sheets). You can see some imprints of the design on the white remnants. At this point everything is pulled up (can’t pull up anything else without really cutting in or disturbing what’s left).\n\n-\nI wasn’t sure if the darker spots on the plywood sub flooring was mastic remnants or just regular discoloration due to age.\n\n-\nWe are getting two areas tested (the partially ripped tile and an area also with partially ripped tile but had some small water damage- yes the cause of water damage has been fixed). Results from Lab should be available in 2-3 days. Couldn’t get the possible mastic tested though because it was too hard to get a sample of.\n\nNext questions are:\n\n- How do we encapsulate at this point since it’s after the fact? I’m guessing the best thing to do is just treat it like it had/has asbestos?\n\n- What products would you recommend with the wooden subfloor? We already have material to patch the floor but I’m guessing we should seal it before patching?\n\n[image]\n\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/333884/how-can-i-encapsulate-layers-of-flooring-that-may-contain-asbestos",
+   "date": "2026-11-21",
+   "author": "S B"
+  },
+  {
+   "id": "diy:328890",
+   "title": "Number of metal roofing sheets required to cover a round carport",
+   "text": "How many 34.58-inch (87.833 cm) wide metal roofing sheets would I need to cover this round portable garage/carport?\n\nOutsunny 10 x 16-ft White Carport Storage Tent\n\n[image]\n\nVicwest corrugated galvalume - 7/8\" Corrugated - 34.58\"\nCOR78\n\n[image]\n\nI can order the sheets at any length, so length isn't a concern, only width (the number of sheets).\n\nIt would look like this:\n\n[image]\n\n[image]\n\nSource: YouTube - shelterlogic tent to metal shed conversion - By H.R.I. services llc Ricky Hembel",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/328890/number-of-metal-roofing-sheets-required-to-cover-a-round-carport",
+   "date": "2026-01-25",
+   "author": "User1974"
+  },
+  {
+   "id": "travel:203641",
+   "title": "Pay as you go cap not applied in London - How to find more info and ask refund",
+   "text": "To give context both last Saturday and Sunday I went to visit London.\nIn both days I've travelled from relatively \"early\" morning (before 10am) to late evening (8:00pm), which I think falls under \"off-peak\" (from Staines-upon-Thames to say Westminster).\n\nAccording to TFL from Zone 9 to Zone 1 for pay as you go the cap is £16.30 per day but I ended up paying £22.40 per day.\n\nI cannot quite work out how this happened, also how to ask a refund and further info on the calculation is a bit of a mystery.\n\nIn one of the two days mentioned from 9:44 to 20:46 the journey was\n\nStaines -> Waterloo (National Rail)\n\nWaterloo -> Baker Street (Underground)\n\nGreenPark -> London Bridge (Underground)\n\nLondon Bridge -> Waterloo (Underground)\n\nWaterloo -> Staines (National Rail)\n\nEverything tapped, there's no indication of missed station.",
+   "label": "Travel",
+   "url": "https://travel.stackexchange.com/questions/203641/pay-as-you-go-cap-not-applied-in-london-how-to-find-more-info-and-ask-refund",
+   "date": "2026-04-28",
+   "author": "user8469759"
+  },
+  {
+   "id": "cooking:137063",
+   "title": "Rock Hard Marmalade",
+   "text": "This was my first attempt at orange marmalade and it is rock hard, unspreadable (if that is a word). My ingredients were:\n\n- 877g Navel oranges - peel and pith of two oranges\n\n- 877ml water\n\n- 877g sugar\n\n- 1 x juice of med lemon - 60ml\n\n- 100ml Chardonnay\n\n- 1 TBS dry pectin - I added this as I did the pectin test and it did\nnot solidfy\n\nI cooked the mixture to temp of 107 Celsius and then bottled. Two days later, ended up with cement.\n\nWas there too much dry pectin?\nAny assistance would be most welcome\ntks",
+   "label": "Cooking",
+   "url": "https://cooking.stackexchange.com/questions/137063/rock-hard-marmalade",
+   "date": "2026-07-03",
+   "author": "TD Confectionery"
+  },
+  {
+   "id": "travel:203999",
+   "title": "Canada-Netherlands Dual Citizen Traveling to Slovenia with Canadian Group - Mandatory to use EU Passport?",
+   "text": "Background:\n\n- 17 year old dual citizen of Canada & Netherlands\n\n- Travelling to Slovenia (via Vienna) with a Canadian group, parents not present\n\n- Group is predominately or exclusively single-passport Canadians\n\nWhich passport (Can vs. NL) should be used for entry to non-NL EU countries?\n\nEdit: Thanks! Some great comments which helped clarify that my underlying question really was - is it mandatory to travel on the EU passport whenever possible? I appreciate the points that it may be desirable to forgo some of the EU benefits (including fees, as hard as it is for a Dutchman to say that) in favour of overall group logistics. That really was what I was looking to discern: if that choice is made, is it out of line with any EU / Schengen regulations?",
+   "label": "Travel",
+   "url": "https://travel.stackexchange.com/questions/203999/canada-netherlands-dual-citizen-traveling-to-slovenia-with-canadian-group-mand",
+   "date": "2026-07-02",
+   "author": "Jacob Zwiers"
+  },
+  {
+   "id": "english:640204",
+   "title": "Adjective for something beyond one's control?",
+   "text": "I'm looking for an adjective which describes something as being outside of the subject's locus of control. I specifically want a connotation of lack of choice rather than unavoidability; this rules out, e.g., \"inevitable\". A single adjective rather than a phrase would also be very desirable. I checked to see whether \"extravolitional\" had been used already--just a wild neologistic guess on my end--and it has had some rare usage, but only in very abstruse medical contexts, which means it might not be easily understood if I used it.\n\nSo that I can give an example of usage, let's say that my proposal of \"extravolitional\" were valid:\n\n- \"The onus doesn't fall on her; this was completely extravolitional on\nher end.\"\n\n- \"The problem with victim-blaming is that it shifts\nresponsibility to someone whose suffering is extravolitional.\"\n\nI've already tried Wiktionary and Merriam Webster as thesauri and dictionaries to help out.",
+   "label": "English language and usage",
+   "url": "https://english.stackexchange.com/questions/640204/adjective-for-something-beyond-ones-control",
+   "date": "2026-07-25",
+   "author": "chalbrak"
+  },
+  {
+   "id": "diy:330080",
+   "title": "Legitimate reason to pair conductors on switch or bad work?",
+   "text": "I'm tracing some wiring this week to help me plan out some wiring/lighting additions for the garage. I pulled the light switch in the garage and noticed two conductor wires \"paired\" together on the switch via the stab and loop connections. Was this just some kind of shortcut to avoid putting on a wire nut or is there another specific reason to pair them on the switch? There's also no ground wire from the switch but from other work I've seen this is fairly normal for older homes.\n\n[image]\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/330080/legitimate-reason-to-pair-conductors-on-switch-or-bad-work",
+   "date": "2026-04-16",
+   "author": "MaidenOregon"
+  },
+  {
+   "id": "diy:330849",
+   "title": "What to do after toilet overflow and water leak through the floor to ceiling downstairs?",
+   "text": "So my tenants clogged and overflowed the toilet (just water, not the brown stuff). They captured good amount of water with bunch of towels but quite a bit of it did leak through the subfloor and make it to the ceiling in the room below, as shown in picture. My question is, what do I do next? Just let it dry and keep an eye on it, or do I need some intervention like cut out the ceiling to clean and dry it manually? My biggest concern is mold. They are nice tenants but ultimately it is my property and I will be left to deal with the problems later. What is your expert opinion?\n\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/330849/what-to-do-after-toilet-overflow-and-water-leak-through-the-floor-to-ceiling-dow",
+   "date": "2026-06-08",
+   "author": "nsinghphd"
+  },
+  {
+   "id": "travel:203607",
+   "title": "Age 23, US SUV Rental",
+   "text": "I'm looking to do a two week US road trip. I'm only 23. I'm happy to pay for the additional young driver charge. The problem is that I'm traveling with a large group, so we need a large vehicle. I've been calling, but every company seems to have a specific policy that they don't rent out cars with more than 5 seats to those under 25. I've rented big cars before, have a perfect record, AAA insurance etc. Does anyone know a company that will rent a large SUV to under 25? (Suburban, tahoe, gmc etc). This is not about under 25, but specifically the type of car that an under 25 year old can drive.",
+   "label": "Travel",
+   "url": "https://travel.stackexchange.com/questions/203607/age-23-us-suv-rental",
+   "date": "2026-04-18",
+   "author": "rudinable"
+  },
+  {
+   "id": "diy:329370",
+   "title": "Is there any code complaint way to remove this light switch and conduit, and add a junction box tight to the concrete ceiling?",
+   "text": "(Ignore the dangling wires, they're just leftovers from the demolition phase.)\n\nI am redoing a space and knocked out some walls permanently. One of them had a light switch in it, and this switch is posing a conundrum. I'm trying to figure out what I can do to remove that switch completely, while still keeping the wiring.\n\nAs the photo shows, the conduit (not sure what type) is cast into concrete and comes out at a bit of an angle. (Originally the light switch was much lower but I took out the extra conduit so I wouldn't walk into the dangling assembly when I was moving around the room.)\n\n[image]\n\nQ: Is there a code compliant way to mount a junction box tight to the ceiling?\n\nI know I could do it several inches down-- the light switch box is already there-- but the aesthetics aren't great. There's plenty of space to drill holes in the back of a metal junction box, but I don't know how the conduit could be terminated since it would have to be done inside the box.\n\nOr something silly like grind the conduit flush and run Romex through it (indoors and low amperage ceiling light circuit)?",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/329370/is-there-any-code-complaint-way-to-remove-this-light-switch-and-conduit-and-add",
+   "date": "2026-02-23",
+   "author": "Kenn Sebesta"
+  },
+  {
+   "id": "law:115214",
+   "title": "Can foreign armed civilians be legitimate targets in armed conflict?",
+   "text": "Consider a territory B under illegal¹ military occupation by foreign power A. Consider civilians settlers from country A living in territory B, in illegal¹ settlements under the jurisdiction of country A. Organised group of civilian settlers commit violence against residents of territory B. Although this is against the law of country A, neither law enforcement nor the military occupation act sufficiently to protect residents of territory B from this violence (unwilling or unable or a combination of both, although they are certainly willing to protect settlers from country A). Law enforcement of territory B is powerless and unable to offer such protection either.\n\nUnder those circumstances, is it legitimate for groups of residents of territory B take up arms against violent settlers from country A, to defend their territory?\n\nAre the violent settlers enemy combatants, or are they just criminals?\n\nCan violent resistance against foreign criminals be legitimate if foreign law enforcement fails to provide adequate protection?\n\nThis question is different from Do armed residents engaging in self-defense count as civilians during armed conflict?, because in that question, the armed residents are fighting against a foreign military occupation. In my question, the armed residents are fighting against armed foreign civilians.\n\n¹Considered illegal by almost everyone, except by country A. If it matters, for the sake of the question, assume it is illegal under international law.",
+   "label": "Law",
+   "url": "https://law.stackexchange.com/questions/115214/can-foreign-armed-civilians-be-legitimate-targets-in-armed-conflict",
+   "date": "2026-08-04",
+   "author": "gerrit"
+  },
+  {
+   "id": "cooking:136670",
+   "title": "Lentils and Beans Not Fully Cooking in Slow Cooker",
+   "text": "I use my slow cooker for a lot of recipes that involve beans and lentils and notice on occasion that they do not cook through and are still hard when cooking has finished. I'm following the recipe directions in terms of time and temp setting and pre-soaking when the recipe calls for it. Are there other things I can do to avoid undercooked beans and lentils?",
+   "label": "Cooking",
+   "url": "https://cooking.stackexchange.com/questions/136670/lentils-and-beans-not-fully-cooking-in-slow-cooker",
+   "date": "2026-01-29",
+   "author": "Rosey"
+  },
+  {
+   "id": "photo:138526",
+   "title": "If my lens adaptor is the same length as a macro extension tube, why doesn't it have the same effect?",
+   "text": "This question has been put before but I think that the example used caused confusion and the answers were reflective of this and didn't satisfy me, as my real-world experience differs. In my simple example, I am connecting a 55mm screw mount lens from a 35mm film SLR to my Sony A7 using a Neewer M42 adaptor. This adaptor is 27mm long, and there is no optical element involved. I also have a pair of Meike macro extension tubes with a combined length of 26mm. Again, no optical elements. When I use the 55mm lens with just the adaptor, it behaves as it would on a 35mm film camera - focus through to infinity and no macro focussing. How is this arrangement different to fitting a 55mm lens to my A7 with the 2 macro extension tubes totalling 26mm in length, and why is the effect completely different?",
+   "label": "Photography",
+   "url": "https://photo.stackexchange.com/questions/138526/if-my-lens-adaptor-is-the-same-length-as-a-macro-extension-tube-why-doesnt-it",
+   "date": "2026-05-27",
+   "author": "Steve Smith"
+  },
+  {
+   "id": "gardening:70728",
+   "title": "Potted peonies damaged by nearby construction last year - how to help them recover?",
+   "text": "[image] I live in New York and my potted peonies on our fire escape have been growing for 5 years and flowering consistently for the last 3. Last year a nearby construction site blocked out their access to sunlight and covered them in Styrofoam and other detritus after they had bloomed and the flowers had wilted. With the construction, the leaves turned black and I cut them down to leave about 2 inches of stem above the soil. Once the construction was over and the scaffolding taken down, I scooped out as much Styrofoam and crud from the pot as possible and then left them alone for the rest of the year, hoping that leaving them alone to rest would help.\n\nThis year it put out shoots at the same time of year as usual so I was hopeful, but the shoots have been struggling and they've mostly fallen over without growing stronger or forming buds. Some have already wilted and detached from the soil.\n\nI've put some new soil into the pot, trying to mound it in a way to support the few stronger shoots. But they don't seem to be improving and I don't know how to troubleshoot more potential fixes. What else should I looking for and how else might I help them?",
+   "label": "Gardening and landscaping",
+   "url": "https://gardening.stackexchange.com/questions/70728/potted-peonies-damaged-by-nearby-construction-last-year-how-to-help-them-recov",
+   "date": "2026-04-24",
+   "author": "Annie W"
+  },
+  {
+   "id": "diy:331590",
+   "title": "ceiling fan suddenly stopped working",
+   "text": "While in another room my wife and I heard a loud pop and the ceiling fan lights in the kitchen stopped working. Fan still worked. No remote. I pulled the wall switch and noticed red wire not hooked up to anything. Wall switch never worked so we always used pull chains to turn on/off lights and fan. I unhooked all wires and then rewired red and black on one side of switch and the white on other side. A voltage tester indicates power at each wire at the ceiling fan and to power distributer for lights and at motor. Lights and fan do not work. Also, breaker had flipped when pop happened.",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/331590/ceiling-fan-suddenly-stopped-working",
+   "date": "2026-08-02",
+   "author": "Dan Hale"
+  },
+  {
+   "id": "diy:329988",
+   "title": "On a 20 amp circuit why are 15 amp switches allowed, but not 14awg switch loops?",
+   "text": "According this 2017 thread it is NEC-permissible to install a 15amp switch on a 20amp circuit as long as total load [on the switch] is less than 15 amps.\n\nUsing a 15 Amp Switch on 20 Amp Circuit\n\nAlso, according to selected answer in this 2012 thread it is NEC-permissible to install a 15amp duplex receptacle on a 20amp circuit.\n\nIs using 15 amp components on a 20 amp breaker against code?\n\nSo it would seem to me to be safe for a switch loop to be wired with 14 AWG, which is consistent with the comment \"If only lights on the circuit, can go easy\" in this thread ...\n\n1987 Home Build: Multiple 14ga Switch Loops on 20 AMP Circuit\n\nThe answers and comments on that thread unanimously state that on 20 amp circuits, wiring switch loops with 14AWG has never been permissible.\n\nIf I were doing an install or rewiring, I'd ignore the cost and run 12awg ... at least to avoid having to pull the 14 and run 12 for unforeseen needs in some unforeseen remod scenario.\n\nBut I'm wondering why seemingly safe 14 AWG switch loops not allowed if 15 amp switches are allowed?",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/329988/on-a-20-amp-circuit-why-are-15-amp-switches-allowed-but-not-14awg-switch-loops",
+   "date": "2026-04-11",
+   "author": "Jerry"
+  },
+  {
+   "id": "diy:328848",
+   "title": "How to move a sink with four copper lines?",
+   "text": "We're trying to remodel our kitchen in this house built in the 70s. After the cabinet board under the sink fell apart after a leak, we found that four copper water lines supply our sink, and they were set into the concrete slab. The sink is in the middle of the room.\n\nGenuinely can't figure out why there would be four, and how one would even begin to go about moving them from the middle of the room.\n\nAre we going to have to chisel into the slab and pray we cap them off properly?\n\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/328848/how-to-move-a-sink-with-four-copper-lines",
+   "date": "2026-01-24",
+   "author": "RaccoonDog"
+  },
+  {
+   "id": "bicycles:100675",
+   "title": "Which kinds of metal are suitable for bike frames, and which are not, and why?",
+   "text": "Apart from carbon fiber, the most common material to make bike frames out of appears to be metal.\n\nApparently, there is a good definition from physics of what \"metals\" are, which has to do with being an atom with electrons \"available at the Fermi level\".\n\nLet's say there are about 90 elements that are considered metals (plus many alloys).\n\nWhat properties do we want to consider in choosing a metal for a bike frame?\n\nSome really obvious thoughts are:\n\n-\nWe do not want it to be so soft and malleable that it bends while we ride the bike\n\n-\nWe want it to be strong and not snap / crack from any impact of riding\n\n-\nWe want to be able to get that amount of strength without the bike being uncomfortably heavy\n\nSome common metals bikes are made out of are chromoly, aluminum, and stainless steel. What about these metals makes them good for bike frames; what are the properties they have?",
+   "label": "Bicycles",
+   "url": "https://bicycles.stackexchange.com/questions/100675/which-kinds-of-metal-are-suitable-for-bike-frames-and-which-are-not-and-why",
+   "date": "2026-09-06",
+   "author": "Julius Karl Hamilton"
+  },
+  {
+   "id": "english:639730",
+   "title": "Idempotent Synonym with a Specific Condition?",
+   "text": "I'm looking for a word that is a close synonym to both idempotent and redundant, but conveys two important differences from those words:\n\n- It is different from idempotent because it is not idempotent forever. After a period of time, a repeated application would have the same effect.\n\n- It is different from redundant because redundant carries a negative connotation of \"not worth doing\". The word I am looking for would carry the connotation of \"worth doing once\".\n\nFor example, you would describe the act of putting on sunscreen as this word. It's worth doing once, but you don't need to do it again until the sunscreen you've already put on has become ineffective.\nOther examples:\n\n- Watering a houseplant in a pot with good drainage.\n\n- Cleaning a room.\n\n- Getting a haircut, or perhaps even a massage.",
+   "label": "English language and usage",
+   "url": "https://english.stackexchange.com/questions/639730/idempotent-synonym-with-a-specific-condition",
+   "date": "2026-05-12",
+   "author": "ConnorDouglasMoen"
+  },
+  {
+   "id": "gardening:70857",
+   "title": "At what age is it optimal to repot plants?",
+   "text": "This spring I seeded radish, pepper and tomatoes. As I feel it a waste to just thin them out, after they've grown their first pair of true leaves(i.e. not cotyledon) I repot them more sparsely. I use store-bought soil+compost mix. I water before repotting to help the soil hold together and after planting to help the roots bind to the soil. I attempt to not damage the roots ... but apparently incompetently as most have withered. The peppers in a weird way - from the top down. I attempt to allow them get as mature as possible ... but then the roots twist together, making the procedure even more damaging.\n\nWhat are some tips for successful repottig of seedling? Keeping the soil far too damp is a possible cause but what others can there be? What amount of sunlight are they supposed to receive in the initial couple of weeks?",
+   "label": "Gardening and landscaping",
+   "url": "https://gardening.stackexchange.com/questions/70857/at-what-age-is-it-optimal-to-repot-plants",
+   "date": "2026-06-26",
+   "author": "Vorac"
+  },
+  {
+   "id": "bicycles:100204",
+   "title": "How to insert this bearing in wheel with axle inside?",
+   "text": "[image]\n\nUpdate 2: Some people suggest hammering the bearing using a socket or brass drift but the last answer said hammering could damage the bearing and instead \"I would use a vise (or a threaded rod with washers or sockets) to slowly pull the bearing in while holding the hub.\" I can't imagine it, can someone draw what was meant. The above is another angle of the wheel, bearing and axle that must be inserted inside prior to putting the bearing. Also is 22.2mm bearing common so it if got damaged, I can order easily?\n\nUpdate: what size of brass drift or socket must I get? See measurement below of the bearing:\n\n[image]\n\nOriginal message:\n\nI have a kiddie 12\" wheel with the bearing knocked out during shipping. But you can't use a normal bearing press tool because the axle must be inserted prior to bearing insertion because the axle is fixed inside the hub (or axle can't be removed after bearing put in).\n\n[image]\n\nHow do I insert the bearing? I tried to use hammer on the side of the bearing, but it won't get in. The axle has to be inserted together with the bearing because unlike bike hub where you can insert axle later after all bearings put in, this one is not like that.",
+   "label": "Bicycles",
+   "url": "https://bicycles.stackexchange.com/questions/100204/how-to-insert-this-bearing-in-wheel-with-axle-inside",
+   "date": "2026-04-18",
+   "author": "Jtl"
+  },
+  {
+   "id": "travel:205825",
+   "title": "Does Sweden immigration need to see my hotel booking?",
+   "text": "I am a British passport holder and wanting to visit my nephew who is a international student in Sweden. Typically when one visits another country, the immigration asks for where one will stay. In my case should I tell them the address of my nephew or should I book a hotel because they might ask 'He is a student living with other roommates, where would you live?'",
+   "label": "Travel",
+   "url": "https://travel.stackexchange.com/questions/205825/does-sweden-immigration-need-to-see-my-hotel-booking",
+   "date": "2026-11-07",
+   "author": "localhost"
+  },
+  {
+   "id": "photo:138546",
+   "title": "How can I tell what the resolution of this scan is in ppi?",
+   "text": "I hope this is the right site for posing this question... I have the below image example that was provided to me via USB and I dropped it on my laptop. It's identical to the original on the USB. The vendor says all his files are at 360dpi - but I think he means ppi. The image, when I look at the file detail reads 96ppi. So, which is it, 360ppi or 96ppi? I have a very basic understanding of photograph / scanning and imagery. I am not a power user at all and have had at least 2 people on different forums - Adobe and another site, tell me thats it my computer monitor that is causing the image to be 96ppi and not 360ppi. I absolutely do not think that is right - ive never heard of a monitor changing the file size. I think the vendor has scanned the image in at the incorrect ppi - but I keep getting told the image is at 360ppi too.\n\nSo, which is it - 360ppi or 96ppi?\n\n[image]\n\nEdit: add image & information\n\nHere is an image that is suppose to be 360ppi and its file details for instance:\n\n[image]\n\n[image]\n\nThis image is a straight select, copy and make new file from source montage from a sheet as above. Details are from Finder on Mac. Resolution in file info shows resolution of 96.",
+   "label": "Photography",
+   "url": "https://photo.stackexchange.com/questions/138546/how-can-i-tell-what-the-resolution-of-this-scan-is-in-ppi",
+   "date": "2026-06-13",
+   "author": "Stumped"
+  },
+  {
+   "id": "bicycles:100052",
+   "title": "Correct new chain sizing",
+   "text": "I was advised, on a cycling forum, that the chain length as shown in these photos was just fine and I should leave it be. I was of the opinion that I ought to remove at least one link because the derailleur body was sitting much higher with the new chain that it was with the old chain and I would value a second opinion. BTW, the large/large setting is fine with a long-armed derailleur pointing at roughly the 5 o'clock position.\n\nHere is a photo of the chain in the small/small configuration:\n\n[image]\n\nHere is a close up of the derailleur.\n\n[image]\n\nHere is the derailleur as it was on the old chain and how I think it ought to be on the new chain...which I think would be remedied by the removal of one link\n\n[image]",
+   "label": "Bicycles",
+   "url": "https://bicycles.stackexchange.com/questions/100052/correct-new-chain-sizing",
+   "date": "2026-02-28",
+   "author": "Penny11"
+  },
+  {
+   "id": "diy:331872",
+   "title": "Should there be a cap on this tee split for the AC PVC drain line?",
+   "text": "Brand new HVAC system installed.\n\nTurned the AC on and after about 20 minutes something tripped the power to the whole unit.\n\nThen noticed the AC condenser pump reservoir was full of water and tripped the safety for power.\n\nI covered the open t-Split (circled to the left) and turned only the reservoir pump on.\n\nThe water then got sucked up the PVC and out of the pump.\n\nA few questions as I am not familiar with HVAC:\n\n- Can I assume the t-split before the U-trap should have\nbeen capped and it was an install error?\n\n- Should the cap still be on the second smaller T-split after the U-trap (circled on right)?\n\n- I can't find where the PVC ultimately drains. How do I ensure no sewage air backs up into the house? (in case it is connected to a sewage drain))\n\n- Is it ok to cap both circled, meaning no opening at all after the pump?\n\nIn this image I have written my basic assumptions of how I believe this works, please correct me if wrong.\n\nAny help is appreciated, thank you.\n\nEDIT -\nfyi the order shown in this image is called out as backwards, do not reference as is.\n\n[image]",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/331872/should-there-be-a-cap-on-this-tee-split-for-the-ac-pvc-drain-line",
+   "date": "2026-08-29",
+   "author": "P.S."
+  },
+  {
+   "id": "mechanics:102220",
+   "title": "Misfire or vacuum leak?",
+   "text": "I have a 2014 Ford Explorer with a 3.5L turbocharged EcoBoost engine and 140,000 miles. I have been experiencing what I thought was misfiring (engine jerks / stutters when going uphill or accelerating slowly, does not happen under high acceleration).\n\nI have not experienced any codes related to engine troubles. I did get a Fuel Trim Bank 2 Too Lean code (P2098) but this was fixed by replacing an O2 sensor.\n\nTwo things are leading my diagnostic search:\n\n- Bank 2’s fuel trim is still running leaner than bank 1. Up to 9% idling and 3-4% under load. I wasn’t able to get exact values before the O2 sensor was replaced. I’m thinking this could indicate a vacuum leak?\n\n- Part of one of the ignition coils’ plastic seals is warped. When I bought the car, it was consistently misfiring, so the plugs were replaced, which I’m thinking could have damaged the coils. I haven’t been able to check the other coils.\n\nAny and all tips, guidance, or diagnoses are much appreciated",
+   "label": "Motor vehicle maintenance and repair",
+   "url": "https://mechanics.stackexchange.com/questions/102220/misfire-or-vacuum-leak",
+   "date": "2026-06-03",
+   "author": "user221153"
+  },
+  {
+   "id": "travel:203797",
+   "title": "Scotland rail stations without car access",
+   "text": "The Scotrail website says on their route maps page:\n\nTaking the train is one of the best ways to enjoy our country's stunning landscapes, with some places only accessible by rail.\n\nA random selection of a dozen or so stations from the map didn't turn anything up, so I'm curious if anyone knows which \"places\" they're referring to.",
+   "label": "Travel",
+   "url": "https://travel.stackexchange.com/questions/203797/scotland-rail-stations-without-car-access",
+   "date": "2026-05-25",
+   "author": "miken32"
+  },
+  {
+   "id": "travel:204719",
+   "title": "Can foreign tourists visit Neft Daşları?",
+   "text": "Neft Daşları is a 2000-resident town built on an oil platform in the Caspian Sea, 39 km from the shore. As a Dutch person, I'm used to living at the former sea floor, but an entire town built on a platform is something special. See also this article from lupinetravel or this one from senseatlas.\n\n[image]\n\nSource: senseatlas.com\n\nHow can I visit and set foot on Neft Daşları as a tourist? Is it possible?\n\nTripadvisor lists it as #295 out of 305 things to do in Baku, suggesting it can be visited, although there are no ratings or reviews. Similarly, the Wikivoyage article on Baku claims that It's possible to visit the oil rock complex, but you should get a permit from the State Oil Company of Azerbaijan. On the other hand, this article at dark-tourism.com says that the legendary Neft Dashlari (...) is regrettably not normally accessible for non-oil-business visitors. But Lupine Travel evidently visited, so perhaps it is not impossible after all, or not any more? Or perhaps the tours referred to by Tripadvisor and Wikivoyage are boat tours that bring tourists close to Neft Daşları, without setting foot on the platform?",
+   "label": "Travel",
+   "url": "https://travel.stackexchange.com/questions/204719/can-foreign-tourists-visit-neft-da%c5%9flar%c4%b1",
+   "date": "2026-10-16",
+   "author": "gerrit"
+  },
+  {
+   "id": "diy:330021",
+   "title": "tee on the stubs on the water heater",
+   "text": "Several people have asked if they could tee off of the water lines going in and out of the hot water heater, but I want to know if I can actually tee off of the stubs that are on the hot water heater rather than the lines coming into it. If I did that, I would be hooking the flexible water lines that are hooked to the hot water heater right now to the top of the tee and then I would have a half inch male on the tee part that I would run my pex lines to an outdoor hot and cold shower faucet",
+   "label": "Home improvement",
+   "url": "https://diy.stackexchange.com/questions/330021/tee-on-the-stubs-on-the-water-heater",
+   "date": "2026-04-13",
+   "author": "Priscilla"
+  }
+ ]
+}

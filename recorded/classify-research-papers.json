@@ -1,0 +1,1936 @@
+{
+ "slug": "classify-research-papers",
+ "built": "2026-12-02T20:36:30Z",
+ "seconds": 11.0,
+ "recipe_sha": "7a021c33b315283f",
+ "data_sha": "303ef2daea10581e",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 67,
+ "prompt_tokens": 30667,
+ "completion_tokens": 186,
+ "seconds_per_request": 0.164,
+ "checks": [
+  {
+   "what": "the first paper's area is the authors'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the six areas are the authors'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "check every label: the table printed is the replies'",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "the data": "Which arXiv subject area is this paper's primary one?\n- Computer science: computing, AI and machine learning, software, systems, networks, theory of computation\n- Economics: econometrics, economic theory and general economics\n- Electrical engineering and systems science: signal, audio, image and video processing; systems and control\n- Mathematics: pure and applied mathematics\n- Physics: all of physics, including astrophysics, condensed matter, high-energy, nuclear, quantum and mathematical physics\n- Quantitative biology: biology studied with quantitative, computational or physical methods\n- Quantitative finance: finance studied with quantitative methods: pricing, risk, portfolios, trading\n- Statistics: statistical methodology, theory, computation and applications",
+  "the request": "Pricing Intelligence: Task-Based Learning and Labor Displacement in the AI Economy\nWhat determines the speed of AI-driven labor displacement? I study this question in a microeconomic\nmodel in which users choose between labor and AI to complete tasks of different complexity. Profit-\nmaximizing AI providers set the price of AI, and AI systems improve through task-specific learning\nfrom deployment. In an initial technological state where labor has the comparative advantage at\ncomplex tasks, the provide [...]\n\nmodel:   Economics (93% sure)\nauthors: Economics",
+  "six papers": "Economics                                     93%   Pricing Intelligence: Task-Based Learning and Labo\nQuantitative finance                          94%   Optimal Pricing and Hedging of SOFR Derivatives\nPhysics                                      100%   Collider Detector Observables from Lattice Spin Sy\nMathematics                                  100%   New examples of affine Calabi-Yau 3-folds with max\nComputer science                              96%   The Future of Software Engineering Conferences: A \nElectrical engineering and systems science    94%   Stability Analysis of Grid-Following and Grid-Form",
+  "check every label": "42 of 60 right (70%)\n\nComputer science                             16 of 18\nEconomics                                     4 of  6\nElectrical engineering and systems science    0 of  1\nMathematics                                   3 of  4\nPhysics                                      13 of 13\nQuantitative biology                          0 of  8\nQuantitative finance                          2 of  6\nStatistics                                    4 of  4"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.263,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 378,
+    "total_tokens": 381
+   },
+   "confidence": 0.9294800913467859,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Economics",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "E",
+         "logprob": -0.0729
+        },
+        {
+         "token": "conomics",
+         "logprob": -0.0003
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 378,
+     "total_tokens": 381
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which arXiv subject area is this paper's primary one?\n\nTitle:\nPricing Intelligence: Task-Based Learning and Labor Displacement in the AI Economy\n\nAbstract:\nWhat determines the speed of AI-driven labor displacement? I study this question in a microeconomic model in which users choose between labor and AI to complete tasks of different complexity. Profit-maximizing AI providers set the price of AI, and AI systems improve through task-specific learning from deployment. In an initial technological state where labor has the comparative advantage at complex tasks, the providers' profit maximization incentives suppress AI deployment on complex tasks, even though these are most valuable for frontier learning. I characterize when this tension gives rise to an accelerating path of AI adoption or a learning trap. Competition can accelerate AI adoption relative to monopoly by shifting AI deployment toward more complex tasks, which boosts frontier learning. Asymmetric competition can further accelerate AI adoption by inducing providers to specialize, which concentrates complex-task data.\n\nOptions:\n- Computer science: computing, AI and machine learning, software, systems, networks, theory of computation\n- Economics: econometrics, economic theory and general economics\n- Electrical engineering and systems science: signal, audio, image and video processing; systems and control\n- Mathematics: pure and applied mathematics\n- Physics: all of physics, including astrophysics, condensed matter, high-energy, nuclear, quantum and mathematical physics\n- Quantitative biology: biology studied with quantitative, computational or physical methods\n- Quantitative finance: finance studied with quantitative methods: pricing, risk, portfolios, trading\n- Statistics: statistical methodology, theory, computation and applications\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Computer science",
+      "Economics",
+      "Electrical engineering and systems science",
+      "Mathematics",
+      "Physics",
+      "Quantitative biology",
+      "Quantitative finance",
+      "Statistics"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9ccde7f732164b8b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six papers",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 378,
+    "total_tokens": 381
+   },
+   "confidence": 0.9294800913467859,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Economics",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "E",
+         "logprob": -0.0729
+        },
+        {
+         "token": "conomics",
+         "logprob": -0.0003
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 378,
+     "total_tokens": 381
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which arXiv subject area is this paper's primary one?\n\nTitle:\nPricing Intelligence: Task-Based Learning and Labor Displacement in the AI Economy\n\nAbstract:\nWhat determines the speed of AI-driven labor displacement? I study this question in a microeconomic model in which users choose between labor and AI to complete tasks of different complexity. Profit-maximizing AI providers set the price of AI, and AI systems improve through task-specific learning from deployment. In an initial technological state where labor has the comparative advantage at complex tasks, the providers' profit maximization incentives suppress AI deployment on complex tasks, even though these are most valuable for frontier learning. I characterize when this tension gives rise to an accelerating path of AI adoption or a learning trap. Competition can accelerate AI adoption relative to monopoly by shifting AI deployment toward more complex tasks, which boosts frontier learning. Asymmetric competition can further accelerate AI adoption by inducing providers to specialize, which concentrates complex-task data.\n\nOptions:\n- Computer science: computing, AI and machine learning, software, systems, networks, theory of computation\n- Economics: econometrics, economic theory and general economics\n- Electrical engineering and systems science: signal, audio, image and video processing; systems and control\n- Mathematics: pure and applied mathematics\n- Physics: all of physics, including astrophysics, condensed matter, high-energy, nuclear, quantum and mathematical physics\n- Quantitative biology: biology studied with quantitative, computational or physical methods\n- Quantitative finance: finance studied with quantitative methods: pricing, risk, portfolios, trading\n- Statistics: statistical methodology, theory, computation and applications\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Computer science",
+      "Economics",
+      "Electrical engineering and systems science",
+      "Mathematics",
+      "Physics",
+      "Quantitative biology",
+      "Quantitative finance",
+      "Statistics"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9ccde7f732164b8b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six papers",
+   "seconds": 0.152,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Quantitative finance",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 405,
+    "total_tokens": 409
+   },
+   "confidence": 0.9422002775057925,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6422e789f651f0cb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six papers",
+   "seconds": 0.17,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 357,
+    "total_tokens": 359
+   },
+   "confidence": 0.998666279568734,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "0713b89f59b877e8",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six papers",
+   "seconds": 0.161,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 268,
+    "total_tokens": 271
+   },
+   "confidence": 0.9977506863552023,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "71f4d41d18339198",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six papers",
+   "seconds": 0.166,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 298,
+    "total_tokens": 301
+   },
+   "confidence": 0.961920325941903,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "671efd34cce783f5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six papers",
+   "seconds": 0.168,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical engineering and systems science",
+   "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 408,
+    "total_tokens": 415
+   },
+   "confidence": 0.9430814393923651,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9e0335578953285a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.217,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 538,
+    "total_tokens": 540
+   },
+   "confidence": 0.9921158055111957,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Physics",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "Physics",
+         "logprob": -0.0079
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 2,
+     "prompt_tokens": 538,
+     "total_tokens": 540
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which arXiv subject area is this paper's primary one?\n\nTitle:\nDynamic Behavior of Tandem Perforated Elastic Vortex Generators Using Two-Way Coupled Fluid-Structure Interaction Simulations\n\nAbstract:\nThis study presents high-fidelity, two-way coupled fluid-structure interaction simulations to investigate the dynamic behavior of tandem perforated elastic vortex generators across a wide range of bending rigidity, mass ratio, and porosity, at a fixed Reynolds number and interspacing. Comparative simulations with non-perforated EVGs are also performed. Three response modes, lodging, vortex-induced vibration, and static reconfiguration, are observed in both configurations, while a distinct cavity oscillation mode emerges exclusively in non-perforated tandem EVGs. This mode is entirely suppressed with porosity due to disruption of the low-pressure cavity and increased flow transmission through pores. Frequency analyses reveal that vortex-induced vibration is consistently locked onto the second natural frequency, whereas the cavity oscillation mode is locked onto the first natural frequency and closely aligns with the first Rossiter mode, underscoring its distinct physical origin. Perforation modifies the natural frequency of the EVGs, shifting the lock-in and mode transitions toward lower bending rigidity and higher mass ratio values, and reducing oscillation amplitudes due to motion damping. Drag analysis shows consistently higher upstream drag due to wake shielding, while porosity reduces upstream drag and increases downstream drag by restoring streamwise momentum. Flow visualizations demonstrate that vortex shedding originates at the EVG tips, with perforated configurations producing smaller, more dissipative vortical structures. These results establish that porosity fundamentally alters dynamic regimes, suppresses cavity-driven instabilities, and enables passive modulation of wake dynamics in tandem EVG systems.\n\nOptions:\n- Computer science: computing, AI and machine learning, software, systems, networks, theory of computation\n- Economics: econometrics, economic theory and general economics\n- Electrical engineering and systems science: signal, audio, image and video processing; systems and control\n- Mathematics: pure and applied mathematics\n- Physics: all of physics, including astrophysics, condensed matter, high-energy, nuclear, quantum and mathematical physics\n- Quantitative biology: biology studied with quantitative, computational or physical methods\n- Quantitative finance: finance studied with quantitative methods: pricing, risk, portfolios, trading\n- Statistics: statistical methodology, theory, computation and applications\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Computer science",
+      "Economics",
+      "Electrical engineering and systems science",
+      "Mathematics",
+      "Physics",
+      "Quantitative biology",
+      "Quantitative finance",
+      "Statistics"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a9e9fc591bcdb320",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.15,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 406,
+    "total_tokens": 409
+   },
+   "confidence": 0.3565410887828078,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2cf9fc0700afab2e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.185,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 537,
+    "total_tokens": 540
+   },
+   "confidence": 0.8467044171596851,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "cc1beb5899a09c1f",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.15,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 460,
+    "total_tokens": 463
+   },
+   "confidence": 0.4937446435217404,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "76d0bae3997f2310",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.185,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 617,
+    "total_tokens": 619
+   },
+   "confidence": 0.7249216767204063,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "0603fe686b8ddfe9",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.156,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 446,
+    "total_tokens": 449
+   },
+   "confidence": 0.602957474212088,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "46659247443c4dab",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.209,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Statistics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 522,
+    "total_tokens": 524
+   },
+   "confidence": 0.5393486471721342,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e2372143eb7c5d70",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.146,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 510,
+    "total_tokens": 513
+   },
+   "confidence": 0.8650348515119298,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6b8e5993d9c78432",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.186,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 550,
+    "total_tokens": 553
+   },
+   "confidence": 0.6467396932811363,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ea99617348eb9a9b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.148,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 403,
+    "total_tokens": 405
+   },
+   "confidence": 0.9905873862200261,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6b5f9169d6432415",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.177,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 521,
+    "total_tokens": 524
+   },
+   "confidence": 0.5337925363840107,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "131daaaa86845272",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.179,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 631,
+    "total_tokens": 634
+   },
+   "confidence": 0.7662940489613447,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "06c8f370d341decb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.155,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 492,
+    "total_tokens": 494
+   },
+   "confidence": 0.99965512728654,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "001ea39731b6d1b5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 378,
+    "total_tokens": 381
+   },
+   "confidence": 0.9294800913467859,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9ccde7f732164b8b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.186,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 524,
+    "total_tokens": 527
+   },
+   "confidence": 0.9229475008955366,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "769ac954db4151f5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.188,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 477,
+    "total_tokens": 479
+   },
+   "confidence": 0.9996492900994494,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8f99113d8b940663",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.185,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Quantitative finance",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 565,
+    "total_tokens": 569
+   },
+   "confidence": 0.916864744814079,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "db8bc1ae6916eb96",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 417,
+    "total_tokens": 419
+   },
+   "confidence": 0.9754448277074165,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "46b37f2778bdc29a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.178,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 591,
+    "total_tokens": 593
+   },
+   "confidence": 0.9995345852367465,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "bceee3f37431744c",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.149,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 445,
+    "total_tokens": 448
+   },
+   "confidence": 0.9501441549914473,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "206353c5fb1ddebd",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 407,
+    "total_tokens": 409
+   },
+   "confidence": 0.9250426815975172,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "962467152da212e8",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.147,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 448,
+    "total_tokens": 450
+   },
+   "confidence": 0.9946011111759214,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "574643d701bf84d9",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.182,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 558,
+    "total_tokens": 561
+   },
+   "confidence": 0.8155968650566566,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6314f30a68391dbe",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.145,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Quantitative finance",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 405,
+    "total_tokens": 409
+   },
+   "confidence": 0.9422002775057925,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6422e789f651f0cb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.142,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 357,
+    "total_tokens": 359
+   },
+   "confidence": 0.998666279568734,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "0713b89f59b877e8",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.148,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 423,
+    "total_tokens": 426
+   },
+   "confidence": 0.9740578934852736,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e78e9e0ce6cd83ac",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.192,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 615,
+    "total_tokens": 618
+   },
+   "confidence": 0.9641305746737813,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "0edad5d0bb3b5c34",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.147,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 435,
+    "total_tokens": 438
+   },
+   "confidence": 0.9556088749702415,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "21db9d574805122b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.147,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 464,
+    "total_tokens": 466
+   },
+   "confidence": 0.8621100081248465,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "b8a820d70eaefbc4",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.146,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Statistics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 483,
+    "total_tokens": 485
+   },
+   "confidence": 0.9549904037354838,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "4b64fecfebfa25da",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.177,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 619,
+    "total_tokens": 621
+   },
+   "confidence": 0.9999876023871354,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5574412cb1476ec9",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.152,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 347,
+    "total_tokens": 350
+   },
+   "confidence": 0.41539778465297217,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9010acfc9c4dc1e8",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.183,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 557,
+    "total_tokens": 559
+   },
+   "confidence": 0.985768731372126,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "dd0ceccc2a9be881",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.145,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 405,
+    "total_tokens": 408
+   },
+   "confidence": 0.8761893610324857,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "22a337a664d17644",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.209,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Statistics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 476,
+    "total_tokens": 478
+   },
+   "confidence": 0.803601877558904,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2a12ee0400b90860",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.151,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 416,
+    "total_tokens": 418
+   },
+   "confidence": 0.9999458819130859,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e7857f68642e04ae",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.181,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 522,
+    "total_tokens": 525
+   },
+   "confidence": 0.7212474133948676,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "4cfed08071dfb66f",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 499,
+    "total_tokens": 502
+   },
+   "confidence": 0.5286811280445096,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "1f3097a07c7f3054",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.139,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 268,
+    "total_tokens": 271
+   },
+   "confidence": 0.9977506863552023,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "71f4d41d18339198",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.183,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 515,
+    "total_tokens": 517
+   },
+   "confidence": 0.9980031864254035,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "1c86ee49597ea435",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.154,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 471,
+    "total_tokens": 474
+   },
+   "confidence": 0.9983444250197685,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "4938bb117c413df8",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.148,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 351,
+    "total_tokens": 354
+   },
+   "confidence": 0.9922011961701055,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "85b846656316885a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.152,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 396,
+    "total_tokens": 399
+   },
+   "confidence": 0.6634203496064908,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2167c200294daf98",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.146,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 379,
+    "total_tokens": 382
+   },
+   "confidence": 0.9970168613983528,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ffc844f7d0792325",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.146,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 464,
+    "total_tokens": 467
+   },
+   "confidence": 0.6525913269444301,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6e0969a9601acdf0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.161,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 504,
+    "total_tokens": 507
+   },
+   "confidence": 0.9861038558476481,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "16b2b4c007b5c66c",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.166,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Economics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 436,
+    "total_tokens": 439
+   },
+   "confidence": 0.6726287638163283,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8672896f97381d95",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.17,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 445,
+    "total_tokens": 448
+   },
+   "confidence": 0.5408023279398999,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e81a17dbacfac42e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.185,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 534,
+    "total_tokens": 537
+   },
+   "confidence": 0.8236151890252057,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "317ddffc16df4bc4",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.173,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 513,
+    "total_tokens": 516
+   },
+   "confidence": 0.9676711877471805,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a56a272791e385be",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.161,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Physics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 398,
+    "total_tokens": 400
+   },
+   "confidence": 0.9857998929515417,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a5347b313dca226f",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.146,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 478,
+    "total_tokens": 481
+   },
+   "confidence": 0.8803560294816736,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "3cd0a39e917b82fb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 445,
+    "total_tokens": 448
+   },
+   "confidence": 0.9829330285621003,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "04132cf6ef77d7f0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.178,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 569,
+    "total_tokens": 572
+   },
+   "confidence": 0.6441874761935232,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "698ade3f54ab34fb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.176,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 533,
+    "total_tokens": 536
+   },
+   "confidence": 0.883073182450721,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5eb5ce7317d0748a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 438,
+    "total_tokens": 441
+   },
+   "confidence": 0.6594125500586203,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "3a9c359dcec3e4ab",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Statistics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 276,
+    "total_tokens": 278
+   },
+   "confidence": 0.9617972429122157,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "58823111bf51567a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Computer science",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 357,
+    "total_tokens": 360
+   },
+   "confidence": 0.771166750166614,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "06f90312d4ae3e7e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Statistics",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 449,
+    "total_tokens": 451
+   },
+   "confidence": 0.6117077301356095,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "c8a71e129bc85a18",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "check every label",
+   "seconds": 0.155,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Mathematics",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 490,
+    "total_tokens": 493
+   },
+   "confidence": 0.36479507819406215,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "fb13991d2ef07bfa",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

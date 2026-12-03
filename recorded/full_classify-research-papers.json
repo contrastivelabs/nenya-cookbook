@@ -1,0 +1,3831 @@
+{
+ "slug": "classify-research-papers",
+ "task": "arxiv_group",
+ "question": "Which arXiv subject area is this paper's primary one?",
+ "labels": [
+  "Computer science",
+  "Economics",
+  "Electrical engineering and systems science",
+  "Mathematics",
+  "Physics",
+  "Quantitative biology",
+  "Quantitative finance",
+  "Statistics"
+ ],
+ "descriptions": {
+  "Computer science": "computing, AI and machine learning, software, systems, networks, theory of computation",
+  "Economics": "econometrics, economic theory and general economics",
+  "Electrical engineering and systems science": "signal, audio, image and video processing; systems and control",
+  "Mathematics": "pure and applied mathematics",
+  "Physics": "all of physics, including astrophysics, condensed matter, high-energy, nuclear, quantum and mathematical physics",
+  "Quantitative biology": "biology studied with quantitative, computational or physical methods",
+  "Quantitative finance": "finance studied with quantitative methods: pricing, risk, portfolios, trading",
+  "Statistics": "statistical methodology, theory, computation and applications"
+ },
+ "measured": "2026-12-02T20:25:02Z",
+ "recipe": {
+  "all": {
+   "n": 250,
+   "right": 183,
+   "accuracy": 73.2
+  },
+  "at_least": {
+   "0.5": {
+    "n": 233,
+    "right": 176,
+    "accuracy": 75.5,
+    "kept": 93.2
+   },
+   "0.7": {
+    "n": 193,
+    "right": 160,
+    "accuracy": 82.9,
+    "kept": 77.2
+   },
+   "0.8": {
+    "n": 179,
+    "right": 154,
+    "accuracy": 86.0,
+    "kept": 71.6
+   },
+   "0.9": {
+    "n": 151,
+    "right": 136,
+    "accuracy": 90.1,
+    "kept": 60.4
+   },
+   "0.95": {
+    "n": 125,
+    "right": 113,
+    "accuracy": 90.4,
+    "kept": 50.0
+   },
+   "0.99": {
+    "n": 71,
+    "right": 68,
+    "accuracy": 95.8,
+    "kept": 28.4
+   }
+  },
+  "by_label": {
+   "Computer science": {
+    "n": 78,
+    "right": 71,
+    "accuracy": 91.0
+   },
+   "Economics": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   },
+   "Electrical engineering and systems science": {
+    "n": 20,
+    "right": 6,
+    "accuracy": 30.0
+   },
+   "Mathematics": {
+    "n": 26,
+    "right": 24,
+    "accuracy": 92.3
+   },
+   "Physics": {
+    "n": 46,
+    "right": 44,
+    "accuracy": 95.7
+   },
+   "Quantitative biology": {
+    "n": 20,
+    "right": 0,
+    "accuracy": 0.0
+   },
+   "Quantitative finance": {
+    "n": 20,
+    "right": 10,
+    "accuracy": 50.0
+   },
+   "Statistics": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   }
+  },
+  "said_instead": [
+   [
+    "Quantitative biology",
+    "Computer science",
+    16
+   ],
+   [
+    "Electrical engineering and systems science",
+    "Computer science",
+    11
+   ],
+   [
+    "Quantitative finance",
+    "Economics",
+    9
+   ],
+   [
+    "Computer science",
+    "Mathematics",
+    7
+   ],
+   [
+    "Economics",
+    "Statistics",
+    3
+   ],
+   [
+    "Statistics",
+    "Computer science",
+    3
+   ],
+   [
+    "Quantitative biology",
+    "Physics",
+    2
+   ],
+   [
+    "Mathematics",
+    "Physics",
+    2
+   ],
+   [
+    "Quantitative biology",
+    "Mathematics",
+    2
+   ],
+   [
+    "Economics",
+    "Mathematics",
+    2
+   ],
+   [
+    "Statistics",
+    "Mathematics",
+    2
+   ],
+   [
+    "Quantitative finance",
+    "Mathematics",
+    1
+   ]
+  ],
+  "answers": [
+   {
+    "id": "2601.08966",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9921,
+    "right": true
+   },
+   {
+    "id": "2605.11717",
+    "gold": "Quantitative finance",
+    "label": "Mathematics",
+    "confidence": 0.3565,
+    "right": false
+   },
+   {
+    "id": "2608.11269",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.8467,
+    "right": false
+   },
+   {
+    "id": "2610.18706",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.4937,
+    "right": false
+   },
+   {
+    "id": "2610.19153",
+    "gold": "Quantitative biology",
+    "label": "Physics",
+    "confidence": 0.7249,
+    "right": false
+   },
+   {
+    "id": "2609.17347",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.603,
+    "right": false
+   },
+   {
+    "id": "2610.17772",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.5393,
+    "right": true
+   },
+   {
+    "id": "2606.11180",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.865,
+    "right": true
+   },
+   {
+    "id": "2607.12414",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.6467,
+    "right": true
+   },
+   {
+    "id": "2608.11310",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9906,
+    "right": true
+   },
+   {
+    "id": "2605.11640",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.5338,
+    "right": false
+   },
+   {
+    "id": "2607.13218",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7663,
+    "right": true
+   },
+   {
+    "id": "2606.10506",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "2608.11112",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9295,
+    "right": true
+   },
+   {
+    "id": "2605.16392",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.9229,
+    "right": false
+   },
+   {
+    "id": "2609.16577",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "2608.10410",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.9169,
+    "right": true
+   },
+   {
+    "id": "2602.09380",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9754,
+    "right": true
+   },
+   {
+    "id": "2601.08735",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "2602.09510",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9501,
+    "right": true
+   },
+   {
+    "id": "2608.11185",
+    "gold": "Quantitative biology",
+    "label": "Physics",
+    "confidence": 0.925,
+    "right": false
+   },
+   {
+    "id": "2604.12699",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9946,
+    "right": true
+   },
+   {
+    "id": "2601.16997",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.8156,
+    "right": true
+   },
+   {
+    "id": "2608.10711",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.9422,
+    "right": true
+   },
+   {
+    "id": "2609.17664",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9987,
+    "right": true
+   },
+   {
+    "id": "2610.17813",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9741,
+    "right": true
+   },
+   {
+    "id": "2609.16809",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.9641,
+    "right": false
+   },
+   {
+    "id": "2602.09725",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9556,
+    "right": true
+   },
+   {
+    "id": "2608.10389",
+    "gold": "Mathematics",
+    "label": "Physics",
+    "confidence": 0.8621,
+    "right": false
+   },
+   {
+    "id": "2604.12740",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.955,
+    "right": true
+   },
+   {
+    "id": "2609.16790",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "2606.11057",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.4154,
+    "right": true
+   },
+   {
+    "id": "2610.17749",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9858,
+    "right": true
+   },
+   {
+    "id": "2610.18555",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.8762,
+    "right": false
+   },
+   {
+    "id": "2609.17296",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.8036,
+    "right": true
+   },
+   {
+    "id": "2603.10108",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2609.16640",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.7212,
+    "right": false
+   },
+   {
+    "id": "2603.09601",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.5287,
+    "right": false
+   },
+   {
+    "id": "2604.13198",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9978,
+    "right": true
+   },
+   {
+    "id": "2603.09364",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.998,
+    "right": true
+   },
+   {
+    "id": "2602.09473",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9983,
+    "right": true
+   },
+   {
+    "id": "2607.12970",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9922,
+    "right": true
+   },
+   {
+    "id": "2601.09004",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.6634,
+    "right": true
+   },
+   {
+    "id": "2604.13150",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.997,
+    "right": true
+   },
+   {
+    "id": "2604.12737",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.6526,
+    "right": true
+   },
+   {
+    "id": "2610.18683",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9861,
+    "right": true
+   },
+   {
+    "id": "2601.08263",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.6726,
+    "right": false
+   },
+   {
+    "id": "2605.11806",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.5408,
+    "right": true
+   },
+   {
+    "id": "2605.12485",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.8236,
+    "right": false
+   },
+   {
+    "id": "2609.17128",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9677,
+    "right": true
+   },
+   {
+    "id": "2609.17207",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9858,
+    "right": true
+   },
+   {
+    "id": "2610.19141",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8804,
+    "right": true
+   },
+   {
+    "id": "2602.10023",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9829,
+    "right": true
+   },
+   {
+    "id": "2608.10718",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.6442,
+    "right": true
+   },
+   {
+    "id": "2606.11324",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8831,
+    "right": true
+   },
+   {
+    "id": "2604.12546",
+    "gold": "Quantitative biology",
+    "label": "Mathematics",
+    "confidence": 0.6594,
+    "right": false
+   },
+   {
+    "id": "2603.10152",
+    "gold": "Economics",
+    "label": "Statistics",
+    "confidence": 0.9618,
+    "right": false
+   },
+   {
+    "id": "2605.11827",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7712,
+    "right": true
+   },
+   {
+    "id": "2602.10370",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.6117,
+    "right": true
+   },
+   {
+    "id": "2609.17626",
+    "gold": "Economics",
+    "label": "Mathematics",
+    "confidence": 0.3648,
+    "right": false
+   },
+   {
+    "id": "2611.00061",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9513,
+    "right": true
+   },
+   {
+    "id": "2606.11405",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.8994,
+    "right": true
+   },
+   {
+    "id": "2604.12438",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.6104,
+    "right": false
+   },
+   {
+    "id": "2609.16968",
+    "gold": "Economics",
+    "label": "Statistics",
+    "confidence": 0.6027,
+    "right": false
+   },
+   {
+    "id": "2601.08800",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9975,
+    "right": true
+   },
+   {
+    "id": "2603.09304",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9959,
+    "right": true
+   },
+   {
+    "id": "2606.10545",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.901,
+    "right": true
+   },
+   {
+    "id": "2610.18438",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.9965,
+    "right": false
+   },
+   {
+    "id": "2607.13114",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.4886,
+    "right": true
+   },
+   {
+    "id": "2606.10830",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2607.12859",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9889,
+    "right": true
+   },
+   {
+    "id": "2606.11318",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.8656,
+    "right": true
+   },
+   {
+    "id": "2605.12619",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.8223,
+    "right": false
+   },
+   {
+    "id": "2610.17604",
+    "gold": "Electrical engineering and systems science",
+    "label": "Mathematics",
+    "confidence": 0.8934,
+    "right": false
+   },
+   {
+    "id": "2607.12419",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9662,
+    "right": true
+   },
+   {
+    "id": "2608.18148",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.8014,
+    "right": true
+   },
+   {
+    "id": "2606.10770",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9161,
+    "right": true
+   },
+   {
+    "id": "2609.16739",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9938,
+    "right": true
+   },
+   {
+    "id": "2604.12462",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "2606.11381",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9591,
+    "right": true
+   },
+   {
+    "id": "2603.09035",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9619,
+    "right": true
+   },
+   {
+    "id": "2605.11613",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8243,
+    "right": true
+   },
+   {
+    "id": "2601.08302",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.994,
+    "right": true
+   },
+   {
+    "id": "2610.18387",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.8311,
+    "right": true
+   },
+   {
+    "id": "2602.09728",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9761,
+    "right": true
+   },
+   {
+    "id": "2604.12283",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.6073,
+    "right": true
+   },
+   {
+    "id": "2609.17734",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9974,
+    "right": true
+   },
+   {
+    "id": "2608.21413",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.5443,
+    "right": false
+   },
+   {
+    "id": "2608.10579",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9898,
+    "right": true
+   },
+   {
+    "id": "2608.10355",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9982,
+    "right": true
+   },
+   {
+    "id": "2609.31669",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7868,
+    "right": true
+   },
+   {
+    "id": "2602.18481",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.8934,
+    "right": true
+   },
+   {
+    "id": "2606.10636",
+    "gold": "Quantitative biology",
+    "label": "Mathematics",
+    "confidence": 0.7811,
+    "right": false
+   },
+   {
+    "id": "2605.12387",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8877,
+    "right": true
+   },
+   {
+    "id": "2606.11339",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.7526,
+    "right": true
+   },
+   {
+    "id": "2605.12698",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.9895,
+    "right": false
+   },
+   {
+    "id": "2603.10161",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.839,
+    "right": false
+   },
+   {
+    "id": "2606.10767",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.96,
+    "right": true
+   },
+   {
+    "id": "2610.18824",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.9734,
+    "right": false
+   },
+   {
+    "id": "2610.18625",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9755,
+    "right": true
+   },
+   {
+    "id": "2603.10138",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.982,
+    "right": true
+   },
+   {
+    "id": "2603.09683",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9873,
+    "right": true
+   },
+   {
+    "id": "2603.09906",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.955,
+    "right": true
+   },
+   {
+    "id": "2604.13334",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.4061,
+    "right": false
+   },
+   {
+    "id": "2610.19229",
+    "gold": "Electrical engineering and systems science",
+    "label": "Physics",
+    "confidence": 0.8505,
+    "right": false
+   },
+   {
+    "id": "2609.17341",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9706,
+    "right": true
+   },
+   {
+    "id": "2609.17899",
+    "gold": "Statistics",
+    "label": "Mathematics",
+    "confidence": 0.9993,
+    "right": false
+   },
+   {
+    "id": "2606.28358",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9977,
+    "right": true
+   },
+   {
+    "id": "2601.08230",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8932,
+    "right": true
+   },
+   {
+    "id": "2603.10137",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.6688,
+    "right": true
+   },
+   {
+    "id": "2606.10879",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.9638,
+    "right": false
+   },
+   {
+    "id": "2608.10601",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9771,
+    "right": true
+   },
+   {
+    "id": "2609.17906",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.5209,
+    "right": false
+   },
+   {
+    "id": "2607.12307",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9928,
+    "right": true
+   },
+   {
+    "id": "2602.09603",
+    "gold": "Mathematics",
+    "label": "Physics",
+    "confidence": 0.7305,
+    "right": false
+   },
+   {
+    "id": "2604.12415",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9958,
+    "right": true
+   },
+   {
+    "id": "2608.11400",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2610.18510",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.7356,
+    "right": false
+   },
+   {
+    "id": "2605.12362",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.9585,
+    "right": false
+   },
+   {
+    "id": "2606.10599",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.4805,
+    "right": true
+   },
+   {
+    "id": "2604.12671",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.6063,
+    "right": false
+   },
+   {
+    "id": "2609.17854",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2608.10852",
+    "gold": "Physics",
+    "label": "Economics",
+    "confidence": 0.6987,
+    "right": false
+   },
+   {
+    "id": "2604.12662",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9868,
+    "right": true
+   },
+   {
+    "id": "2606.10675",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9791,
+    "right": true
+   },
+   {
+    "id": "2610.18125",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9664,
+    "right": true
+   },
+   {
+    "id": "2601.08804",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9992,
+    "right": true
+   },
+   {
+    "id": "2601.08787",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "2603.09314",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.4976,
+    "right": true
+   },
+   {
+    "id": "2601.08507",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9963,
+    "right": true
+   },
+   {
+    "id": "2605.11864",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9971,
+    "right": true
+   },
+   {
+    "id": "2606.10576",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "2605.11423",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.6475,
+    "right": true
+   },
+   {
+    "id": "2605.12625",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9727,
+    "right": true
+   },
+   {
+    "id": "2603.10237",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9876,
+    "right": true
+   },
+   {
+    "id": "2603.09425",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.4349,
+    "right": true
+   },
+   {
+    "id": "2606.10981",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "2608.11273",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.9583,
+    "right": false
+   },
+   {
+    "id": "2603.09046",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9985,
+    "right": true
+   },
+   {
+    "id": "2610.17931",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9927,
+    "right": true
+   },
+   {
+    "id": "2603.09540",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.4936,
+    "right": true
+   },
+   {
+    "id": "2605.12103",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9905,
+    "right": true
+   },
+   {
+    "id": "2610.18007",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.994,
+    "right": true
+   },
+   {
+    "id": "2604.13325",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.3464,
+    "right": false
+   },
+   {
+    "id": "2602.09779",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9384,
+    "right": true
+   },
+   {
+    "id": "2610.19188",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9069,
+    "right": true
+   },
+   {
+    "id": "2602.09713",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9828,
+    "right": true
+   },
+   {
+    "id": "2607.12697",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.9431,
+    "right": true
+   },
+   {
+    "id": "2604.12349",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9008,
+    "right": true
+   },
+   {
+    "id": "2606.11091",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.6604,
+    "right": false
+   },
+   {
+    "id": "2610.18563",
+    "gold": "Electrical engineering and systems science",
+    "label": "Economics",
+    "confidence": 0.6114,
+    "right": false
+   },
+   {
+    "id": "2610.17595",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "2607.12979",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "2607.13233",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9064,
+    "right": true
+   },
+   {
+    "id": "2609.17275",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "2602.09908",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "2605.11371",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9799,
+    "right": true
+   },
+   {
+    "id": "2609.17255",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "2608.10906",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9926,
+    "right": true
+   },
+   {
+    "id": "2610.18573",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9323,
+    "right": true
+   },
+   {
+    "id": "2601.08747",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9923,
+    "right": true
+   },
+   {
+    "id": "2603.09482",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9098,
+    "right": true
+   },
+   {
+    "id": "2602.09911",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9597,
+    "right": true
+   },
+   {
+    "id": "2602.10159",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9879,
+    "right": true
+   },
+   {
+    "id": "2610.17720",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2609.16546",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9406,
+    "right": true
+   },
+   {
+    "id": "2606.10438",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9319,
+    "right": true
+   },
+   {
+    "id": "2608.10598",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.7561,
+    "right": false
+   },
+   {
+    "id": "2610.18633",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9958,
+    "right": true
+   },
+   {
+    "id": "2606.10961",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.5609,
+    "right": true
+   },
+   {
+    "id": "2610.17732",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.5241,
+    "right": false
+   },
+   {
+    "id": "2605.11574",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9569,
+    "right": true
+   },
+   {
+    "id": "2606.14769",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.7645,
+    "right": true
+   },
+   {
+    "id": "2608.10550",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9967,
+    "right": true
+   },
+   {
+    "id": "2606.10279",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9838,
+    "right": true
+   },
+   {
+    "id": "2609.16599",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.6522,
+    "right": false
+   },
+   {
+    "id": "2604.12197",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.4141,
+    "right": false
+   },
+   {
+    "id": "2602.09831",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9993,
+    "right": true
+   },
+   {
+    "id": "2609.17323",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9035,
+    "right": true
+   },
+   {
+    "id": "2601.08891",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9796,
+    "right": true
+   },
+   {
+    "id": "2603.09587",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7984,
+    "right": true
+   },
+   {
+    "id": "2610.18951",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9913,
+    "right": true
+   },
+   {
+    "id": "2605.12151",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.6816,
+    "right": true
+   },
+   {
+    "id": "2609.17805",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9623,
+    "right": true
+   },
+   {
+    "id": "2610.17639",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9937,
+    "right": true
+   },
+   {
+    "id": "2610.18099",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "2605.12601",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9239,
+    "right": true
+   },
+   {
+    "id": "2610.17860",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9938,
+    "right": true
+   },
+   {
+    "id": "2607.13140",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9041,
+    "right": true
+   },
+   {
+    "id": "2606.11510",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.7048,
+    "right": false
+   },
+   {
+    "id": "2610.19196",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9972,
+    "right": true
+   },
+   {
+    "id": "2610.18154",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.997,
+    "right": false
+   },
+   {
+    "id": "2605.12164",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.8398,
+    "right": false
+   },
+   {
+    "id": "2604.12288",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.6556,
+    "right": true
+   },
+   {
+    "id": "2604.12536",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9105,
+    "right": true
+   },
+   {
+    "id": "2605.16400",
+    "gold": "Physics",
+    "label": "Mathematics",
+    "confidence": 0.8729,
+    "right": false
+   },
+   {
+    "id": "2608.10868",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9398,
+    "right": true
+   },
+   {
+    "id": "2604.12797",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9239,
+    "right": true
+   },
+   {
+    "id": "2609.16784",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.993,
+    "right": true
+   },
+   {
+    "id": "2602.09950",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.6858,
+    "right": false
+   },
+   {
+    "id": "2606.11026",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "2603.09058",
+    "gold": "Statistics",
+    "label": "Computer science",
+    "confidence": 0.3945,
+    "right": false
+   },
+   {
+    "id": "2603.10155",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9307,
+    "right": true
+   },
+   {
+    "id": "2607.16312",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9577,
+    "right": true
+   },
+   {
+    "id": "2610.18274",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.5453,
+    "right": true
+   },
+   {
+    "id": "2601.08260",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.861,
+    "right": true
+   },
+   {
+    "id": "2603.09301",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.8388,
+    "right": true
+   },
+   {
+    "id": "2601.08957",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9955,
+    "right": true
+   },
+   {
+    "id": "2608.12411",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9594,
+    "right": true
+   },
+   {
+    "id": "2602.09711",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.6713,
+    "right": false
+   },
+   {
+    "id": "2602.09617",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8394,
+    "right": true
+   },
+   {
+    "id": "2608.10883",
+    "gold": "Economics",
+    "label": "Mathematics",
+    "confidence": 0.4895,
+    "right": false
+   },
+   {
+    "id": "2609.17731",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.87,
+    "right": true
+   },
+   {
+    "id": "2605.11570",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9063,
+    "right": true
+   },
+   {
+    "id": "2606.10361",
+    "gold": "Statistics",
+    "label": "Mathematics",
+    "confidence": 0.4407,
+    "right": false
+   },
+   {
+    "id": "2605.11661",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "2601.08115",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9493,
+    "right": true
+   },
+   {
+    "id": "2601.08626",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9865,
+    "right": true
+   },
+   {
+    "id": "2605.12190",
+    "gold": "Statistics",
+    "label": "Computer science",
+    "confidence": 0.5025,
+    "right": false
+   },
+   {
+    "id": "2607.12982",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.5598,
+    "right": false
+   },
+   {
+    "id": "2605.12022",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.995,
+    "right": true
+   },
+   {
+    "id": "2602.09982",
+    "gold": "Statistics",
+    "label": "Economics",
+    "confidence": 0.4148,
+    "right": false
+   },
+   {
+    "id": "2610.37683",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9935,
+    "right": true
+   },
+   {
+    "id": "2610.32987",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.6781,
+    "right": false
+   },
+   {
+    "id": "2607.12412",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9886,
+    "right": true
+   },
+   {
+    "id": "2609.17274",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9668,
+    "right": true
+   },
+   {
+    "id": "2610.18426",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.981,
+    "right": false
+   },
+   {
+    "id": "2603.00061",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9926,
+    "right": true
+   },
+   {
+    "id": "2601.08539",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9854,
+    "right": true
+   },
+   {
+    "id": "2605.12590",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9973,
+    "right": true
+   },
+   {
+    "id": "2606.10376",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8241,
+    "right": true
+   },
+   {
+    "id": "2604.12319",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9612,
+    "right": true
+   },
+   {
+    "id": "2605.12682",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.989,
+    "right": true
+   },
+   {
+    "id": "2610.18823",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.9794,
+    "right": false
+   },
+   {
+    "id": "2601.08940",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2610.19075",
+    "gold": "Economics",
+    "label": "Statistics",
+    "confidence": 0.5589,
+    "right": false
+   },
+   {
+    "id": "2604.13328",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9986,
+    "right": true
+   },
+   {
+    "id": "2605.12832",
+    "gold": "Statistics",
+    "label": "Computer science",
+    "confidence": 0.7077,
+    "right": false
+   },
+   {
+    "id": "2605.12732",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.5486,
+    "right": false
+   },
+   {
+    "id": "2610.18213",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.997,
+    "right": true
+   },
+   {
+    "id": "2608.10707",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "2605.12189",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.6914,
+    "right": true
+   },
+   {
+    "id": "2610.17566",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.6253,
+    "right": false
+   },
+   {
+    "id": "2606.10631",
+    "gold": "Economics",
+    "label": "Computer science",
+    "confidence": 0.9422,
+    "right": false
+   },
+   {
+    "id": "2608.10446",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.3298,
+    "right": true
+   },
+   {
+    "id": "2607.12629",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.6983,
+    "right": true
+   },
+   {
+    "id": "2605.11718",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.5411,
+    "right": false
+   },
+   {
+    "id": "2605.12256",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2605.12670",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "2604.12223",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9902,
+    "right": true
+   }
+  ],
+  "what": "the cookbook's request: labels with their descriptions"
+ },
+ "compare": {
+  "all": {
+   "n": 250,
+   "right": 179,
+   "accuracy": 71.6
+  },
+  "at_least": {
+   "0.5": {
+    "n": 220,
+    "right": 169,
+    "accuracy": 76.8,
+    "kept": 88.0
+   },
+   "0.7": {
+    "n": 177,
+    "right": 150,
+    "accuracy": 84.7,
+    "kept": 70.8
+   },
+   "0.8": {
+    "n": 153,
+    "right": 132,
+    "accuracy": 86.3,
+    "kept": 61.2
+   },
+   "0.9": {
+    "n": 125,
+    "right": 113,
+    "accuracy": 90.4,
+    "kept": 50.0
+   },
+   "0.95": {
+    "n": 91,
+    "right": 83,
+    "accuracy": 91.2,
+    "kept": 36.4
+   },
+   "0.99": {
+    "n": 45,
+    "right": 43,
+    "accuracy": 95.6,
+    "kept": 18.0
+   }
+  },
+  "by_label": {
+   "Computer science": {
+    "n": 78,
+    "right": 67,
+    "accuracy": 85.9
+   },
+   "Economics": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   },
+   "Electrical engineering and systems science": {
+    "n": 20,
+    "right": 6,
+    "accuracy": 30.0
+   },
+   "Mathematics": {
+    "n": 26,
+    "right": 23,
+    "accuracy": 88.5
+   },
+   "Physics": {
+    "n": 46,
+    "right": 44,
+    "accuracy": 95.7
+   },
+   "Quantitative biology": {
+    "n": 20,
+    "right": 0,
+    "accuracy": 0.0
+   },
+   "Quantitative finance": {
+    "n": 20,
+    "right": 10,
+    "accuracy": 50.0
+   },
+   "Statistics": {
+    "n": 20,
+    "right": 15,
+    "accuracy": 75.0
+   }
+  },
+  "said_instead": [
+   [
+    "Quantitative biology",
+    "Computer science",
+    11
+   ],
+   [
+    "Quantitative finance",
+    "Economics",
+    9
+   ],
+   [
+    "Computer science",
+    "Mathematics",
+    8
+   ],
+   [
+    "Electrical engineering and systems science",
+    "Computer science",
+    7
+   ],
+   [
+    "Quantitative biology",
+    "Physics",
+    5
+   ],
+   [
+    "Electrical engineering and systems science",
+    "Physics",
+    4
+   ],
+   [
+    "Computer science",
+    "Physics",
+    3
+   ],
+   [
+    "Quantitative biology",
+    "Mathematics",
+    3
+   ],
+   [
+    "Economics",
+    "Statistics",
+    3
+   ],
+   [
+    "Mathematics",
+    "Physics",
+    2
+   ],
+   [
+    "Economics",
+    "Mathematics",
+    2
+   ],
+   [
+    "Electrical engineering and systems science",
+    "Mathematics",
+    2
+   ]
+  ],
+  "answers": [
+   {
+    "id": "2601.08966",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9934,
+    "right": true
+   },
+   {
+    "id": "2605.11717",
+    "gold": "Quantitative finance",
+    "label": "Mathematics",
+    "confidence": 0.5226,
+    "right": false
+   },
+   {
+    "id": "2608.11269",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.5701,
+    "right": false
+   },
+   {
+    "id": "2610.18706",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.3386,
+    "right": false
+   },
+   {
+    "id": "2610.19153",
+    "gold": "Quantitative biology",
+    "label": "Physics",
+    "confidence": 0.8605,
+    "right": false
+   },
+   {
+    "id": "2609.17347",
+    "gold": "Electrical engineering and systems science",
+    "label": "Physics",
+    "confidence": 0.5549,
+    "right": false
+   },
+   {
+    "id": "2610.17772",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.5306,
+    "right": true
+   },
+   {
+    "id": "2606.11180",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9308,
+    "right": true
+   },
+   {
+    "id": "2607.12414",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.6048,
+    "right": true
+   },
+   {
+    "id": "2608.11310",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9714,
+    "right": true
+   },
+   {
+    "id": "2605.11640",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.541,
+    "right": false
+   },
+   {
+    "id": "2607.13218",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.5363,
+    "right": true
+   },
+   {
+    "id": "2606.10506",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "2608.11112",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9411,
+    "right": true
+   },
+   {
+    "id": "2605.16392",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.8408,
+    "right": false
+   },
+   {
+    "id": "2609.16577",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9993,
+    "right": true
+   },
+   {
+    "id": "2608.10410",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.7762,
+    "right": true
+   },
+   {
+    "id": "2602.09380",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9694,
+    "right": true
+   },
+   {
+    "id": "2601.08735",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9974,
+    "right": true
+   },
+   {
+    "id": "2602.09510",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8698,
+    "right": true
+   },
+   {
+    "id": "2608.11185",
+    "gold": "Quantitative biology",
+    "label": "Physics",
+    "confidence": 0.929,
+    "right": false
+   },
+   {
+    "id": "2604.12699",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9947,
+    "right": true
+   },
+   {
+    "id": "2601.16997",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.8775,
+    "right": true
+   },
+   {
+    "id": "2608.10711",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.6722,
+    "right": true
+   },
+   {
+    "id": "2609.17664",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "2610.17813",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9392,
+    "right": true
+   },
+   {
+    "id": "2609.16809",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.9023,
+    "right": false
+   },
+   {
+    "id": "2602.09725",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.981,
+    "right": true
+   },
+   {
+    "id": "2608.10389",
+    "gold": "Mathematics",
+    "label": "Physics",
+    "confidence": 0.8685,
+    "right": false
+   },
+   {
+    "id": "2604.12740",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.7907,
+    "right": true
+   },
+   {
+    "id": "2609.16790",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2606.11057",
+    "gold": "Computer science",
+    "label": "Physics",
+    "confidence": 0.3229,
+    "right": false
+   },
+   {
+    "id": "2610.17749",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9817,
+    "right": true
+   },
+   {
+    "id": "2610.18555",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.814,
+    "right": false
+   },
+   {
+    "id": "2609.17296",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.7357,
+    "right": true
+   },
+   {
+    "id": "2603.10108",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "2609.16640",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.4661,
+    "right": false
+   },
+   {
+    "id": "2603.09601",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.6545,
+    "right": false
+   },
+   {
+    "id": "2604.13198",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9966,
+    "right": true
+   },
+   {
+    "id": "2603.09364",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9958,
+    "right": true
+   },
+   {
+    "id": "2602.09473",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9943,
+    "right": true
+   },
+   {
+    "id": "2607.12970",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9868,
+    "right": true
+   },
+   {
+    "id": "2601.09004",
+    "gold": "Computer science",
+    "label": "Physics",
+    "confidence": 0.4903,
+    "right": false
+   },
+   {
+    "id": "2604.13150",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9962,
+    "right": true
+   },
+   {
+    "id": "2604.12737",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.4153,
+    "right": true
+   },
+   {
+    "id": "2610.18683",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9038,
+    "right": true
+   },
+   {
+    "id": "2601.08263",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.7692,
+    "right": false
+   },
+   {
+    "id": "2605.11806",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.7194,
+    "right": true
+   },
+   {
+    "id": "2605.12485",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.4947,
+    "right": false
+   },
+   {
+    "id": "2609.17128",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9118,
+    "right": true
+   },
+   {
+    "id": "2609.17207",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9705,
+    "right": true
+   },
+   {
+    "id": "2610.19141",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7986,
+    "right": true
+   },
+   {
+    "id": "2602.10023",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9255,
+    "right": true
+   },
+   {
+    "id": "2608.10718",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8004,
+    "right": true
+   },
+   {
+    "id": "2606.11324",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7773,
+    "right": true
+   },
+   {
+    "id": "2604.12546",
+    "gold": "Quantitative biology",
+    "label": "Mathematics",
+    "confidence": 0.6961,
+    "right": false
+   },
+   {
+    "id": "2603.10152",
+    "gold": "Economics",
+    "label": "Statistics",
+    "confidence": 0.843,
+    "right": false
+   },
+   {
+    "id": "2605.11827",
+    "gold": "Computer science",
+    "label": "Physics",
+    "confidence": 0.6163,
+    "right": false
+   },
+   {
+    "id": "2602.10370",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.6447,
+    "right": true
+   },
+   {
+    "id": "2609.17626",
+    "gold": "Economics",
+    "label": "Mathematics",
+    "confidence": 0.597,
+    "right": false
+   },
+   {
+    "id": "2611.00061",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.798,
+    "right": true
+   },
+   {
+    "id": "2606.11405",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.8002,
+    "right": true
+   },
+   {
+    "id": "2604.12438",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.7106,
+    "right": false
+   },
+   {
+    "id": "2609.16968",
+    "gold": "Economics",
+    "label": "Statistics",
+    "confidence": 0.6286,
+    "right": false
+   },
+   {
+    "id": "2601.08800",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9848,
+    "right": true
+   },
+   {
+    "id": "2603.09304",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9913,
+    "right": true
+   },
+   {
+    "id": "2606.10545",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9192,
+    "right": true
+   },
+   {
+    "id": "2610.18438",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.9844,
+    "right": false
+   },
+   {
+    "id": "2607.13114",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.4686,
+    "right": true
+   },
+   {
+    "id": "2606.10830",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "2607.12859",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9818,
+    "right": true
+   },
+   {
+    "id": "2606.11318",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.6393,
+    "right": true
+   },
+   {
+    "id": "2605.12619",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.5802,
+    "right": false
+   },
+   {
+    "id": "2610.17604",
+    "gold": "Electrical engineering and systems science",
+    "label": "Mathematics",
+    "confidence": 0.9113,
+    "right": false
+   },
+   {
+    "id": "2607.12419",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9387,
+    "right": true
+   },
+   {
+    "id": "2608.18148",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.7714,
+    "right": true
+   },
+   {
+    "id": "2606.10770",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.7988,
+    "right": true
+   },
+   {
+    "id": "2609.16739",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9672,
+    "right": true
+   },
+   {
+    "id": "2604.12462",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9936,
+    "right": true
+   },
+   {
+    "id": "2606.11381",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9086,
+    "right": true
+   },
+   {
+    "id": "2603.09035",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9638,
+    "right": true
+   },
+   {
+    "id": "2605.11613",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.6197,
+    "right": true
+   },
+   {
+    "id": "2601.08302",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9786,
+    "right": true
+   },
+   {
+    "id": "2610.18387",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.7152,
+    "right": true
+   },
+   {
+    "id": "2602.09728",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9004,
+    "right": true
+   },
+   {
+    "id": "2604.12283",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.5931,
+    "right": true
+   },
+   {
+    "id": "2609.17734",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9974,
+    "right": true
+   },
+   {
+    "id": "2608.21413",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.4778,
+    "right": false
+   },
+   {
+    "id": "2608.10579",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9441,
+    "right": true
+   },
+   {
+    "id": "2608.10355",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9939,
+    "right": true
+   },
+   {
+    "id": "2609.31669",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.4916,
+    "right": true
+   },
+   {
+    "id": "2602.18481",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.507,
+    "right": true
+   },
+   {
+    "id": "2606.10636",
+    "gold": "Quantitative biology",
+    "label": "Mathematics",
+    "confidence": 0.6236,
+    "right": false
+   },
+   {
+    "id": "2605.12387",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9375,
+    "right": true
+   },
+   {
+    "id": "2606.11339",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.8636,
+    "right": true
+   },
+   {
+    "id": "2605.12698",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.9669,
+    "right": false
+   },
+   {
+    "id": "2603.10161",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.7967,
+    "right": false
+   },
+   {
+    "id": "2606.10767",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.8722,
+    "right": true
+   },
+   {
+    "id": "2610.18824",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.9704,
+    "right": false
+   },
+   {
+    "id": "2610.18625",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9358,
+    "right": true
+   },
+   {
+    "id": "2603.10138",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.87,
+    "right": true
+   },
+   {
+    "id": "2603.09683",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9751,
+    "right": true
+   },
+   {
+    "id": "2603.09906",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.6999,
+    "right": true
+   },
+   {
+    "id": "2604.13334",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.381,
+    "right": false
+   },
+   {
+    "id": "2610.19229",
+    "gold": "Electrical engineering and systems science",
+    "label": "Physics",
+    "confidence": 0.8848,
+    "right": false
+   },
+   {
+    "id": "2609.17341",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9558,
+    "right": true
+   },
+   {
+    "id": "2609.17899",
+    "gold": "Statistics",
+    "label": "Mathematics",
+    "confidence": 0.9904,
+    "right": false
+   },
+   {
+    "id": "2606.28358",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.991,
+    "right": true
+   },
+   {
+    "id": "2601.08230",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7711,
+    "right": true
+   },
+   {
+    "id": "2603.10137",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.4386,
+    "right": true
+   },
+   {
+    "id": "2606.10879",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.929,
+    "right": false
+   },
+   {
+    "id": "2608.10601",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9429,
+    "right": true
+   },
+   {
+    "id": "2609.17906",
+    "gold": "Quantitative biology",
+    "label": "Mathematics",
+    "confidence": 0.3725,
+    "right": false
+   },
+   {
+    "id": "2607.12307",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9944,
+    "right": true
+   },
+   {
+    "id": "2602.09603",
+    "gold": "Mathematics",
+    "label": "Physics",
+    "confidence": 0.6221,
+    "right": false
+   },
+   {
+    "id": "2604.12415",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9866,
+    "right": true
+   },
+   {
+    "id": "2608.11400",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "2610.18510",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.6808,
+    "right": false
+   },
+   {
+    "id": "2605.12362",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.9624,
+    "right": false
+   },
+   {
+    "id": "2606.10599",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.4812,
+    "right": true
+   },
+   {
+    "id": "2604.12671",
+    "gold": "Quantitative biology",
+    "label": "Statistics",
+    "confidence": 0.5774,
+    "right": false
+   },
+   {
+    "id": "2609.17854",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "2608.10852",
+    "gold": "Physics",
+    "label": "Economics",
+    "confidence": 0.6124,
+    "right": false
+   },
+   {
+    "id": "2604.12662",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9325,
+    "right": true
+   },
+   {
+    "id": "2606.10675",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.968,
+    "right": true
+   },
+   {
+    "id": "2610.18125",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9106,
+    "right": true
+   },
+   {
+    "id": "2601.08804",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9969,
+    "right": true
+   },
+   {
+    "id": "2601.08787",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9967,
+    "right": true
+   },
+   {
+    "id": "2603.09314",
+    "gold": "Mathematics",
+    "label": "Statistics",
+    "confidence": 0.6771,
+    "right": false
+   },
+   {
+    "id": "2601.08507",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9978,
+    "right": true
+   },
+   {
+    "id": "2605.11864",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9898,
+    "right": true
+   },
+   {
+    "id": "2606.10576",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "2605.11423",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.5432,
+    "right": true
+   },
+   {
+    "id": "2605.12625",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9628,
+    "right": true
+   },
+   {
+    "id": "2603.10237",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9317,
+    "right": true
+   },
+   {
+    "id": "2603.09425",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.4289,
+    "right": true
+   },
+   {
+    "id": "2606.10981",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2608.11273",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.8715,
+    "right": false
+   },
+   {
+    "id": "2603.09046",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.961,
+    "right": true
+   },
+   {
+    "id": "2610.17931",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9836,
+    "right": true
+   },
+   {
+    "id": "2603.09540",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.6866,
+    "right": true
+   },
+   {
+    "id": "2605.12103",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9352,
+    "right": true
+   },
+   {
+    "id": "2610.18007",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.977,
+    "right": true
+   },
+   {
+    "id": "2604.13325",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.5124,
+    "right": false
+   },
+   {
+    "id": "2602.09779",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9644,
+    "right": true
+   },
+   {
+    "id": "2610.19188",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7407,
+    "right": true
+   },
+   {
+    "id": "2602.09713",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9451,
+    "right": true
+   },
+   {
+    "id": "2607.12697",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.7624,
+    "right": true
+   },
+   {
+    "id": "2604.12349",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8778,
+    "right": true
+   },
+   {
+    "id": "2606.11091",
+    "gold": "Electrical engineering and systems science",
+    "label": "Physics",
+    "confidence": 0.3904,
+    "right": false
+   },
+   {
+    "id": "2610.18563",
+    "gold": "Electrical engineering and systems science",
+    "label": "Economics",
+    "confidence": 0.6889,
+    "right": false
+   },
+   {
+    "id": "2610.17595",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "2607.12979",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9854,
+    "right": true
+   },
+   {
+    "id": "2607.13233",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.8974,
+    "right": true
+   },
+   {
+    "id": "2609.17275",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "2602.09908",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9975,
+    "right": true
+   },
+   {
+    "id": "2605.11371",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.9138,
+    "right": true
+   },
+   {
+    "id": "2609.17255",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "2608.10906",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.959,
+    "right": true
+   },
+   {
+    "id": "2610.18573",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8698,
+    "right": true
+   },
+   {
+    "id": "2601.08747",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.966,
+    "right": true
+   },
+   {
+    "id": "2603.09482",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8342,
+    "right": true
+   },
+   {
+    "id": "2602.09911",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.8871,
+    "right": true
+   },
+   {
+    "id": "2602.10159",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9723,
+    "right": true
+   },
+   {
+    "id": "2610.17720",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "2609.16546",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8541,
+    "right": true
+   },
+   {
+    "id": "2606.10438",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9354,
+    "right": true
+   },
+   {
+    "id": "2608.10598",
+    "gold": "Quantitative biology",
+    "label": "Physics",
+    "confidence": 0.4455,
+    "right": false
+   },
+   {
+    "id": "2610.18633",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9957,
+    "right": true
+   },
+   {
+    "id": "2606.10961",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.7757,
+    "right": false
+   },
+   {
+    "id": "2610.17732",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.3328,
+    "right": false
+   },
+   {
+    "id": "2605.11574",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8823,
+    "right": true
+   },
+   {
+    "id": "2606.14769",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.8796,
+    "right": true
+   },
+   {
+    "id": "2608.10550",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9703,
+    "right": true
+   },
+   {
+    "id": "2606.10279",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9432,
+    "right": true
+   },
+   {
+    "id": "2609.16599",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.659,
+    "right": false
+   },
+   {
+    "id": "2604.12197",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.3879,
+    "right": false
+   },
+   {
+    "id": "2602.09831",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "2609.17323",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.8404,
+    "right": true
+   },
+   {
+    "id": "2601.08891",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9537,
+    "right": true
+   },
+   {
+    "id": "2603.09587",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.5269,
+    "right": true
+   },
+   {
+    "id": "2610.18951",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9522,
+    "right": true
+   },
+   {
+    "id": "2605.12151",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.4084,
+    "right": true
+   },
+   {
+    "id": "2609.17805",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9035,
+    "right": true
+   },
+   {
+    "id": "2610.17639",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9896,
+    "right": true
+   },
+   {
+    "id": "2610.18099",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "2605.12601",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.8804,
+    "right": true
+   },
+   {
+    "id": "2610.17860",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9717,
+    "right": true
+   },
+   {
+    "id": "2607.13140",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.7767,
+    "right": true
+   },
+   {
+    "id": "2606.11510",
+    "gold": "Quantitative biology",
+    "label": "Computer science",
+    "confidence": 0.5629,
+    "right": false
+   },
+   {
+    "id": "2610.19196",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9983,
+    "right": true
+   },
+   {
+    "id": "2610.18154",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.991,
+    "right": false
+   },
+   {
+    "id": "2605.12164",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.4822,
+    "right": false
+   },
+   {
+    "id": "2604.12288",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.5646,
+    "right": true
+   },
+   {
+    "id": "2604.12536",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.7495,
+    "right": true
+   },
+   {
+    "id": "2605.16400",
+    "gold": "Physics",
+    "label": "Mathematics",
+    "confidence": 0.8277,
+    "right": false
+   },
+   {
+    "id": "2608.10868",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9042,
+    "right": true
+   },
+   {
+    "id": "2604.12797",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.5616,
+    "right": true
+   },
+   {
+    "id": "2609.16784",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9745,
+    "right": true
+   },
+   {
+    "id": "2602.09950",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.4292,
+    "right": false
+   },
+   {
+    "id": "2606.11026",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9992,
+    "right": true
+   },
+   {
+    "id": "2603.09058",
+    "gold": "Statistics",
+    "label": "Physics",
+    "confidence": 0.5088,
+    "right": false
+   },
+   {
+    "id": "2603.10155",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.681,
+    "right": true
+   },
+   {
+    "id": "2607.16312",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9473,
+    "right": true
+   },
+   {
+    "id": "2610.18274",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.7177,
+    "right": true
+   },
+   {
+    "id": "2601.08260",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8767,
+    "right": true
+   },
+   {
+    "id": "2603.09301",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.5505,
+    "right": true
+   },
+   {
+    "id": "2601.08957",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9832,
+    "right": true
+   },
+   {
+    "id": "2608.12411",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9292,
+    "right": true
+   },
+   {
+    "id": "2602.09711",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.7798,
+    "right": false
+   },
+   {
+    "id": "2602.09617",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7047,
+    "right": true
+   },
+   {
+    "id": "2608.10883",
+    "gold": "Economics",
+    "label": "Mathematics",
+    "confidence": 0.4862,
+    "right": false
+   },
+   {
+    "id": "2609.17731",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9029,
+    "right": true
+   },
+   {
+    "id": "2605.11570",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.7937,
+    "right": true
+   },
+   {
+    "id": "2606.10361",
+    "gold": "Statistics",
+    "label": "Mathematics",
+    "confidence": 0.5373,
+    "right": false
+   },
+   {
+    "id": "2605.11661",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9984,
+    "right": true
+   },
+   {
+    "id": "2601.08115",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9457,
+    "right": true
+   },
+   {
+    "id": "2601.08626",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.957,
+    "right": true
+   },
+   {
+    "id": "2605.12190",
+    "gold": "Statistics",
+    "label": "Statistics",
+    "confidence": 0.471,
+    "right": true
+   },
+   {
+    "id": "2607.12982",
+    "gold": "Computer science",
+    "label": "Mathematics",
+    "confidence": 0.7248,
+    "right": false
+   },
+   {
+    "id": "2605.12022",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9738,
+    "right": true
+   },
+   {
+    "id": "2602.09982",
+    "gold": "Statistics",
+    "label": "Quantitative finance",
+    "confidence": 0.4591,
+    "right": false
+   },
+   {
+    "id": "2610.37683",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9739,
+    "right": true
+   },
+   {
+    "id": "2610.32987",
+    "gold": "Electrical engineering and systems science",
+    "label": "Mathematics",
+    "confidence": 0.5872,
+    "right": false
+   },
+   {
+    "id": "2607.12412",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.9597,
+    "right": true
+   },
+   {
+    "id": "2609.17274",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9122,
+    "right": true
+   },
+   {
+    "id": "2610.18426",
+    "gold": "Electrical engineering and systems science",
+    "label": "Computer science",
+    "confidence": 0.9701,
+    "right": false
+   },
+   {
+    "id": "2603.00061",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9564,
+    "right": true
+   },
+   {
+    "id": "2601.08539",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.8188,
+    "right": true
+   },
+   {
+    "id": "2605.12590",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9848,
+    "right": true
+   },
+   {
+    "id": "2606.10376",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.5808,
+    "right": true
+   },
+   {
+    "id": "2604.12319",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9441,
+    "right": true
+   },
+   {
+    "id": "2605.12682",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9657,
+    "right": true
+   },
+   {
+    "id": "2610.18823",
+    "gold": "Quantitative finance",
+    "label": "Economics",
+    "confidence": 0.975,
+    "right": false
+   },
+   {
+    "id": "2601.08940",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "2610.19075",
+    "gold": "Economics",
+    "label": "Statistics",
+    "confidence": 0.6116,
+    "right": false
+   },
+   {
+    "id": "2604.13328",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.9937,
+    "right": true
+   },
+   {
+    "id": "2605.12832",
+    "gold": "Statistics",
+    "label": "Computer science",
+    "confidence": 0.4568,
+    "right": false
+   },
+   {
+    "id": "2605.12732",
+    "gold": "Quantitative biology",
+    "label": "Physics",
+    "confidence": 0.4594,
+    "right": false
+   },
+   {
+    "id": "2610.18213",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9928,
+    "right": true
+   },
+   {
+    "id": "2608.10707",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "2605.12189",
+    "gold": "Quantitative finance",
+    "label": "Quantitative finance",
+    "confidence": 0.4366,
+    "right": true
+   },
+   {
+    "id": "2610.17566",
+    "gold": "Electrical engineering and systems science",
+    "label": "Physics",
+    "confidence": 0.4245,
+    "right": false
+   },
+   {
+    "id": "2606.10631",
+    "gold": "Economics",
+    "label": "Computer science",
+    "confidence": 0.8835,
+    "right": false
+   },
+   {
+    "id": "2608.10446",
+    "gold": "Electrical engineering and systems science",
+    "label": "Electrical engineering and systems science",
+    "confidence": 0.3342,
+    "right": true
+   },
+   {
+    "id": "2607.12629",
+    "gold": "Economics",
+    "label": "Economics",
+    "confidence": 0.5831,
+    "right": true
+   },
+   {
+    "id": "2605.11718",
+    "gold": "Quantitative biology",
+    "label": "Physics",
+    "confidence": 0.4533,
+    "right": false
+   },
+   {
+    "id": "2605.12256",
+    "gold": "Physics",
+    "label": "Physics",
+    "confidence": 0.9989,
+    "right": true
+   },
+   {
+    "id": "2605.12670",
+    "gold": "Mathematics",
+    "label": "Mathematics",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "2604.12223",
+    "gold": "Computer science",
+    "label": "Computer science",
+    "confidence": 0.973,
+    "right": true
+   }
+  ],
+  "what": "the same request with label names only"
+ },
+ "seconds": 77.1
+}

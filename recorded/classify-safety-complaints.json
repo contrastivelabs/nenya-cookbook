@@ -1,0 +1,2136 @@
+{
+ "slug": "classify-safety-complaints",
+ "built": "2026-12-02T20:36:08Z",
+ "seconds": 11.3,
+ "recipe_sha": "1c934e4547ade449",
+ "data_sha": "2b6df1c62c4cad53",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 71,
+ "prompt_tokens": 29319,
+ "completion_tokens": 228,
+ "seconds_per_request": 0.153,
+ "checks": [
+  {
+   "what": "the first complaint's component is the filer's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the six components are the filers'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "every complaint the step routes is routed to the filer's component",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the two complaints picked for doubt are in doubt, the two others are not",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "measure it: the numbers printed are the replies' (44 of 60; sure of 32, 28 right)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "the data": "Which vehicle component is this safety complaint about?\n- Air bags: air bags, their sensors and the air bag (SRS) warning light\n- Back over prevention: rear-view (backup) camera, its display and rear sensors\n- Electrical system: battery, wiring, ignition, instrument panel, software and control modules\n- Engine: the engine and its cooling: stalling, overheating, oil consumption, engine failure\n- Exterior lighting: headlights, tail lights, brake lights and turn signals\n- Forward collision avoidance: automatic emergency braking, forward collision warning, adaptive cruise control\n- Fuel/propulsion system: fuel pump, fuel tank, fuel lines, injection and leaks; on an electric vehicle the drive battery and motor\n- Power train: transmission, clutch, driveshaft, axles and differential\n- Service brakes: brake pedal, pads, rotors, brake fluid and lines, anti-lock brakes\n- Steering: steering wheel, column, rack and power steering\n- Structure: body, frame, doors, hood, liftgate, paint, rust and water leaks\n- Visibility/wiper: windshield and windows, wipers and washers, defroster, mirrors, sunroof",
+  "the request": "Turned rear defroster on before getting on the highway as temps were in the upper 30s. About 5\nminutes down the highway there was a loud pop sound and the rear windshield began splintering. By\nthe time we got to a safe place to stop the entire shield was shattered and there were several\nholes. Purchased trash bags and tape to cover the windshield and during the process most of the\nglass had fallen a part. We had a 3 hour drive home without being able to see out the rear.\n\nmodel: Visibility/wiper (99% sure)\nfiler: Visibility/wiper",
+  "six complaints": "Visibility/wiper          99%   2021 KIA SELTOS              Turned rear defroster on before getting on t...\nEngine                   100%   2021 JEEP WRANGLER           At 47000 miles the oil cooler cracked, altho...\nStructure                 93%   2018 TOYOTA TUNDRA           Front Upper Grille Hood Scoop becomes loose ...\nElectrical system         96%   2026 SUBARU UNCHARTED        It is an EV, the 12 volt battery went dead a...\nFuel/propulsion system    94%   2018 RAM 1500                MULTIPLE REPORTS ACROSS MANY YEARS OF DEFECT...\nBack over prevention      98%   2016 FORD ESCAPE             The contact owns a 2016 Ford Escape. The con...",
+  "the unsure ones go to a person": " 66%   a person looks (the model leans to Electrical system) filer: Electrical system\n 49%   a person looks (the model leans to Engine)           filer: Power train\n 99%   route to Visibility/wiper                            filer: Visibility/wiper\n100%   route to Engine                                      filer: Engine",
+  "measure it": "44 of 60 agree with the filer (73%)\nthe model is at least 90% sure of 32; 28 of those agree (88%)\nso 28 of 60 would go to a person"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.295,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 408,
+    "total_tokens": 412
+   },
+   "confidence": 0.989845828026503,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Visibility/wiper",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "Visibility",
+         "logprob": -0.0102
+        },
+        {
+         "token": "/w",
+         "logprob": -0.0
+        },
+        {
+         "token": "iper",
+         "logprob": -0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 4,
+     "prompt_tokens": 408,
+     "total_tokens": 412
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which vehicle component is this safety complaint about?\n\nComplaint:\nTurned rear defroster on before getting on the highway as temps were in the upper 30s. About 5 minutes down the highway there was a loud pop sound and the rear windshield began splintering. By the time we got to a safe place to stop the entire shield was shattered and there were several holes. Purchased trash bags and tape to cover the windshield and during the process most of the glass had fallen a part. We had a 3 hour drive home without being able to see out the rear.\n\nOptions:\n- Air bags: air bags, their sensors and the air bag (SRS) warning light\n- Back over prevention: rear-view (backup) camera, its display and rear sensors\n- Electrical system: battery, wiring, ignition, instrument panel, software and control modules\n- Engine: the engine and its cooling: stalling, overheating, oil consumption, engine failure\n- Exterior lighting: headlights, tail lights, brake lights and turn signals\n- Forward collision avoidance: automatic emergency braking, forward collision warning, adaptive cruise control\n- Fuel/propulsion system: fuel pump, fuel tank, fuel lines, injection and leaks; on an electric vehicle the drive battery and motor\n- Power train: transmission, clutch, driveshaft, axles and differential\n- Service brakes: brake pedal, pads, rotors, brake fluid and lines, anti-lock brakes\n- Steering: steering wheel, column, rack and power steering\n- Structure: body, frame, doors, hood, liftgate, paint, rust and water leaks\n- Visibility/wiper: windshield and windows, wipers and washers, defroster, mirrors, sunroof\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Air bags",
+      "Back over prevention",
+      "Electrical system",
+      "Engine",
+      "Exterior lighting",
+      "Forward collision avoidance",
+      "Fuel/propulsion system",
+      "Power train",
+      "Service brakes",
+      "Steering",
+      "Structure",
+      "Visibility/wiper"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f9a0a156571bf291",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six complaints",
+   "seconds": 0.162,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 408,
+    "total_tokens": 412
+   },
+   "confidence": 0.989845828026503,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Visibility/wiper",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "Visibility",
+         "logprob": -0.0102
+        },
+        {
+         "token": "/w",
+         "logprob": -0.0
+        },
+        {
+         "token": "iper",
+         "logprob": -0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 4,
+     "prompt_tokens": 408,
+     "total_tokens": 412
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which vehicle component is this safety complaint about?\n\nComplaint:\nTurned rear defroster on before getting on the highway as temps were in the upper 30s. About 5 minutes down the highway there was a loud pop sound and the rear windshield began splintering. By the time we got to a safe place to stop the entire shield was shattered and there were several holes. Purchased trash bags and tape to cover the windshield and during the process most of the glass had fallen a part. We had a 3 hour drive home without being able to see out the rear.\n\nOptions:\n- Air bags: air bags, their sensors and the air bag (SRS) warning light\n- Back over prevention: rear-view (backup) camera, its display and rear sensors\n- Electrical system: battery, wiring, ignition, instrument panel, software and control modules\n- Engine: the engine and its cooling: stalling, overheating, oil consumption, engine failure\n- Exterior lighting: headlights, tail lights, brake lights and turn signals\n- Forward collision avoidance: automatic emergency braking, forward collision warning, adaptive cruise control\n- Fuel/propulsion system: fuel pump, fuel tank, fuel lines, injection and leaks; on an electric vehicle the drive battery and motor\n- Power train: transmission, clutch, driveshaft, axles and differential\n- Service brakes: brake pedal, pads, rotors, brake fluid and lines, anti-lock brakes\n- Steering: steering wheel, column, rack and power steering\n- Structure: body, frame, doors, hood, liftgate, paint, rust and water leaks\n- Visibility/wiper: windshield and windows, wipers and washers, defroster, mirrors, sunroof\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Air bags",
+      "Back over prevention",
+      "Electrical system",
+      "Engine",
+      "Exterior lighting",
+      "Forward collision avoidance",
+      "Fuel/propulsion system",
+      "Power train",
+      "Service brakes",
+      "Steering",
+      "Structure",
+      "Visibility/wiper"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f9a0a156571bf291",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six complaints",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 406,
+    "total_tokens": 408
+   },
+   "confidence": 0.995873384717206,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "75a49a9c614c855e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six complaints",
+   "seconds": 0.219,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Structure",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 345,
+    "total_tokens": 347
+   },
+   "confidence": 0.9319356329860986,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9ef892b25838d452",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six complaints",
+   "seconds": 0.222,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 417,
+    "total_tokens": 421
+   },
+   "confidence": 0.9640432759980843,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5d8b6d96968630e7",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six complaints",
+   "seconds": 0.148,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Fuel/propulsion system",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 401,
+    "total_tokens": 407
+   },
+   "confidence": 0.9356642259545265,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "34ecd1fa75c5a15e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six complaints",
+   "seconds": 0.158,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Back over prevention",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 387,
+    "total_tokens": 391
+   },
+   "confidence": 0.976849824850944,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ff7386a863f41c1a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "the unsure ones go to a person",
+   "seconds": 0.147,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 348,
+    "total_tokens": 352
+   },
+   "confidence": 0.6552577942714063,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Electrical system",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "Elect",
+         "logprob": -0.4227
+        },
+        {
+         "token": "rical",
+         "logprob": -0.0
+        },
+        {
+         "token": " system",
+         "logprob": 0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 4,
+     "prompt_tokens": 348,
+     "total_tokens": 352
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which vehicle component is this safety complaint about?\n\nComplaint:\nICCU Failure . Car stopped in the middle of the highway. I was able to move over thankfully to the side of the rode. Went into turtle mode and then it had to be Towed to my local Hyundai Dealership\n\nOptions:\n- Air bags: air bags, their sensors and the air bag (SRS) warning light\n- Back over prevention: rear-view (backup) camera, its display and rear sensors\n- Electrical system: battery, wiring, ignition, instrument panel, software and control modules\n- Engine: the engine and its cooling: stalling, overheating, oil consumption, engine failure\n- Exterior lighting: headlights, tail lights, brake lights and turn signals\n- Forward collision avoidance: automatic emergency braking, forward collision warning, adaptive cruise control\n- Fuel/propulsion system: fuel pump, fuel tank, fuel lines, injection and leaks; on an electric vehicle the drive battery and motor\n- Power train: transmission, clutch, driveshaft, axles and differential\n- Service brakes: brake pedal, pads, rotors, brake fluid and lines, anti-lock brakes\n- Steering: steering wheel, column, rack and power steering\n- Structure: body, frame, doors, hood, liftgate, paint, rust and water leaks\n- Visibility/wiper: windshield and windows, wipers and washers, defroster, mirrors, sunroof\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Air bags",
+      "Back over prevention",
+      "Electrical system",
+      "Engine",
+      "Exterior lighting",
+      "Forward collision avoidance",
+      "Fuel/propulsion system",
+      "Power train",
+      "Service brakes",
+      "Steering",
+      "Structure",
+      "Visibility/wiper"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e2759c75d40e7635",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "the unsure ones go to a person",
+   "seconds": 0.153,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 341,
+    "total_tokens": 343
+   },
+   "confidence": 0.4890708127210746,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "24e29384dc92b670",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "the unsure ones go to a person",
+   "seconds": 0.149,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 408,
+    "total_tokens": 412
+   },
+   "confidence": 0.989845828026503,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f9a0a156571bf291",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "the unsure ones go to a person",
+   "seconds": 0.138,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 406,
+    "total_tokens": 408
+   },
+   "confidence": 0.995873384717206,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "75a49a9c614c855e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.145,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Service brakes",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 454,
+    "total_tokens": 457
+   },
+   "confidence": 0.8080256445991654,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Service brakes",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "Service",
+         "logprob": -0.2131
+        },
+        {
+         "token": " brakes",
+         "logprob": -0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 454,
+     "total_tokens": 457
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which vehicle component is this safety complaint about?\n\nComplaint:\nThe contact owns a 2018 Jeep Wrangler. The contact stated that when the vehicle was started, the ABS and brake warning lights were illuminated. The contact stated that while depressing the brake pedal, the warning lights illuminated the brake pedal was soft. The contact stated that additional pressure was needed to depress the brake pedal to stop the vehicle. Additionally, the check engine warning light was intermittently illuminated. The vehicle was taken to a local dealer, where it was diagnosed and determined that the ABS module had failed and needed to be replaced; however, the part to repair the vehicle was on a national backorder. The vehicle was not repaired. The manufacturer was informed of the failure, and a complaint was filed. The failure mileage was approximately 69,000.\n\nOptions:\n- Air bags: air bags, their sensors and the air bag (SRS) warning light\n- Back over prevention: rear-view (backup) camera, its display and rear sensors\n- Electrical system: battery, wiring, ignition, instrument panel, software and control modules\n- Engine: the engine and its cooling: stalling, overheating, oil consumption, engine failure\n- Exterior lighting: headlights, tail lights, brake lights and turn signals\n- Forward collision avoidance: automatic emergency braking, forward collision warning, adaptive cruise control\n- Fuel/propulsion system: fuel pump, fuel tank, fuel lines, injection and leaks; on an electric vehicle the drive battery and motor\n- Power train: transmission, clutch, driveshaft, axles and differential\n- Service brakes: brake pedal, pads, rotors, brake fluid and lines, anti-lock brakes\n- Steering: steering wheel, column, rack and power steering\n- Structure: body, frame, doors, hood, liftgate, paint, rust and water leaks\n- Visibility/wiper: windshield and windows, wipers and washers, defroster, mirrors, sunroof\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Air bags",
+      "Back over prevention",
+      "Electrical system",
+      "Engine",
+      "Exterior lighting",
+      "Forward collision avoidance",
+      "Fuel/propulsion system",
+      "Power train",
+      "Service brakes",
+      "Steering",
+      "Structure",
+      "Visibility/wiper"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d5bf87a6d7e4e5f8",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.145,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Service brakes",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 443,
+    "total_tokens": 446
+   },
+   "confidence": 0.9687189489052921,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e73ae9fef71ab6ee",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Air bags",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 428,
+    "total_tokens": 431
+   },
+   "confidence": 0.8489426525440176,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "99e33a7b1c69c8de",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 333,
+    "total_tokens": 337
+   },
+   "confidence": 0.7595447057693576,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "fd9e42a21535a830",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.159,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 408,
+    "total_tokens": 412
+   },
+   "confidence": 0.989845828026503,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f9a0a156571bf291",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.193,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Fuel/propulsion system",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 430,
+    "total_tokens": 436
+   },
+   "confidence": 0.5590093037965073,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9f66bc00cab1b3d6",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.162,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 406,
+    "total_tokens": 408
+   },
+   "confidence": 0.995873384717206,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "75a49a9c614c855e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Service brakes",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 435,
+    "total_tokens": 438
+   },
+   "confidence": 0.7474785134516381,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "580c3eac78f677df",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.139,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 341,
+    "total_tokens": 343
+   },
+   "confidence": 0.4890708127210746,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "24e29384dc92b670",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.145,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 435,
+    "total_tokens": 437
+   },
+   "confidence": 0.9950128416348849,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "1f5eb07e5dec89e0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.178,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 535,
+    "total_tokens": 537
+   },
+   "confidence": 0.8349417447744585,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "7f307284219b0939",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.134,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Structure",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 345,
+    "total_tokens": 347
+   },
+   "confidence": 0.9319356329860986,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9ef892b25838d452",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 379,
+    "total_tokens": 381
+   },
+   "confidence": 0.8531179369368155,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f6ecb1b929be9152",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.172,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 417,
+    "total_tokens": 421
+   },
+   "confidence": 0.9640432759980843,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5d8b6d96968630e7",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.155,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Fuel/propulsion system",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 409,
+    "total_tokens": 415
+   },
+   "confidence": 0.7769619580181254,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "79395d16cdc7197e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Structure",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 442,
+    "total_tokens": 444
+   },
+   "confidence": 0.8522660056743787,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "27d4f1ef81ff0b39",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Steering",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 434,
+    "total_tokens": 437
+   },
+   "confidence": 0.8436634196429738,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "15bf9ca3d5a9a6d5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.199,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Structure",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 539,
+    "total_tokens": 541
+   },
+   "confidence": 0.7344428658526044,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "acd2e66a2cc52d83",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.154,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Fuel/propulsion system",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 401,
+    "total_tokens": 407
+   },
+   "confidence": 0.9356642259545265,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "34ecd1fa75c5a15e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.15,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 331,
+    "total_tokens": 335
+   },
+   "confidence": 0.45909021382316867,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "57277280dd00d716",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 402,
+    "total_tokens": 406
+   },
+   "confidence": 0.9430260474646374,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "840db71db5160a4a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.147,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 381,
+    "total_tokens": 385
+   },
+   "confidence": 0.993188483882554,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a9319de323ddf569",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.158,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 368,
+    "total_tokens": 370
+   },
+   "confidence": 0.9844435635728066,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ad2332767f12eaf3",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.181,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Service brakes",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 757,
+    "total_tokens": 760
+   },
+   "confidence": 0.44238188435335846,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "88d1c3f19bef17e6",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.139,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 454,
+    "total_tokens": 456
+   },
+   "confidence": 0.9677441996518046,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "01ab7dbd49f7bc0a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Back over prevention",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 387,
+    "total_tokens": 391
+   },
+   "confidence": 0.976849824850944,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ff7386a863f41c1a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 348,
+    "total_tokens": 352
+   },
+   "confidence": 0.6552577942714063,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e2759c75d40e7635",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Air bags",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 328,
+    "total_tokens": 331
+   },
+   "confidence": 0.9842993415770181,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "db4f49ec821e9874",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.131,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Structure",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 320,
+    "total_tokens": 322
+   },
+   "confidence": 0.7569849363840692,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "c39c88dd9cd6f933",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Exterior lighting",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 371,
+    "total_tokens": 375
+   },
+   "confidence": 0.9861243653407175,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8a1291b688220de2",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.149,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 415,
+    "total_tokens": 419
+   },
+   "confidence": 0.8669061581369488,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a0ec403bb14c157e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 405,
+    "total_tokens": 407
+   },
+   "confidence": 0.998568916866721,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "29db29178a9f08e5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.139,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Air bags",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 400,
+    "total_tokens": 403
+   },
+   "confidence": 0.9614038885214551,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e1b0053edf8b2c6a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Back over prevention",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 394,
+    "total_tokens": 398
+   },
+   "confidence": 0.9513392571052597,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2b2de5ee24b3fa2a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.147,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Back over prevention",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 448,
+    "total_tokens": 452
+   },
+   "confidence": 0.998634536543706,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d6ad87991763bbbe",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.143,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 386,
+    "total_tokens": 388
+   },
+   "confidence": 0.9890146920339482,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "0339c660b2ebb3d7",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 411,
+    "total_tokens": 413
+   },
+   "confidence": 0.6114783082445677,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "69bdad21cd0658cb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.143,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Air bags",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 368,
+    "total_tokens": 371
+   },
+   "confidence": 0.9981298266195925,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "33a866487087893c",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.135,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Structure",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 351,
+    "total_tokens": 353
+   },
+   "confidence": 0.9702492347052384,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6c3e0c3f0776d488",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.139,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Structure",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 419,
+    "total_tokens": 421
+   },
+   "confidence": 0.706017407993207,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "4c3a97b297564129",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.157,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 377,
+    "total_tokens": 379
+   },
+   "confidence": 0.6348051003023676,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "456c8e2f17b524be",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Power train",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 394,
+    "total_tokens": 397
+   },
+   "confidence": 0.6171866669439487,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "7f77d89ac2bf52c0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.177,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Air bags",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 542,
+    "total_tokens": 545
+   },
+   "confidence": 0.9459179824404961,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ccc57dc5486d4d74",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.137,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 338,
+    "total_tokens": 342
+   },
+   "confidence": 0.9996724008282816,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "bf728a50713eb8c0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 456,
+    "total_tokens": 460
+   },
+   "confidence": 0.9115075128042709,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "602366b171c465a8",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.135,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 448,
+    "total_tokens": 450
+   },
+   "confidence": 0.9580323612515264,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ed25a147a423b0b7",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.139,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 351,
+    "total_tokens": 355
+   },
+   "confidence": 0.8425573824495717,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "93f15dd2b2996c3a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.147,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Back over prevention",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 419,
+    "total_tokens": 423
+   },
+   "confidence": 0.9820039828683874,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d5eb831ef64b1d27",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.185,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Electrical system",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 563,
+    "total_tokens": 567
+   },
+   "confidence": 0.5439047213228773,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ccd3b7613e7ed72d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.143,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Exterior lighting",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 334,
+    "total_tokens": 338
+   },
+   "confidence": 0.9765217359789592,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "4346cb8aeb438ce7",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Service brakes",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 466,
+    "total_tokens": 469
+   },
+   "confidence": 0.9267357730040281,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "31577da53e791356",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.166,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Steering",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 474,
+    "total_tokens": 477
+   },
+   "confidence": 0.8080244519359642,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5cec752c460ff9e8",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.138,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Service brakes",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 333,
+    "total_tokens": 336
+   },
+   "confidence": 0.9756104098933982,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2a1049b72cfcffc3",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Service brakes",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 391,
+    "total_tokens": 394
+   },
+   "confidence": 0.976835829779314,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9fcb59e148a13caa",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.139,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 472,
+    "total_tokens": 474
+   },
+   "confidence": 0.9966959808632594,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "0f0a8e342598cedf",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Power train",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 323,
+    "total_tokens": 326
+   },
+   "confidence": 0.8613912669480015,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "3adfda39ca08daf4",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Engine",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 459,
+    "total_tokens": 461
+   },
+   "confidence": 0.497204398825546,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "c8d573a0e58a1966",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 428,
+    "total_tokens": 432
+   },
+   "confidence": 0.8899078406225891,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "90c7b3ea7564f962",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Exterior lighting",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 386,
+    "total_tokens": 390
+   },
+   "confidence": 0.898202866119133,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6eff591b6a831f04",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.185,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Visibility/wiper",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 632,
+    "total_tokens": 636
+   },
+   "confidence": 0.9995192214372867,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "97f509c5edcd0f1c",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

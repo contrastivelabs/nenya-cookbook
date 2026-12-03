@@ -1,0 +1,2116 @@
+{
+ "slug": "classify-voice-commands",
+ "built": "2026-12-02T20:36:19Z",
+ "seconds": 10.3,
+ "recipe_sha": "94eb88bedad4b7df",
+ "data_sha": "255f111f2bd7fe21",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 71,
+ "prompt_tokens": 9588,
+ "completion_tokens": 282,
+ "seconds_per_request": 0.144,
+ "checks": [
+  {
+   "what": "the first command's intent is the annotators'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the six intents are the annotators'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "a command with a skill runs that skill, a command without one runs none (two of each)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "measure it: the numbers printed are the replies' (49 of 60; sure of 34, 33 right)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "the data": "Which intent does this voice-assistant command express?\n- add calendar event or reminder\n- ask date or time\n- check calendar\n- check email\n- check weather\n- chit-chat or odd request\n- factual question\n- find recipe\n- get news\n- play music\n- post on social media\n- send email",
+  "the request": "command:   i would like to hear jazz music\nmodel:     play music (100% sure)\nannotator: play music",
+  "six commands": "play music         100%   i would like to hear jazz music\nfind recipe         94%   what do i need to make lamb pathia\nask date or time    98%   what is the current time\ncheck weather      100%   how is the weather\nfactual question    99%   what is the capital of mexico\ncheck email        100%   have i received new emails in the last ten minutes",
+  "a command the assistant cannot do": "i would like to hear jazz music                        play music        100%   run the skill: play music\nwhat is the current time                               ask date or time  100%   run the skill: ask date or time\ntweet a disgusted face about mcdonalds                 none               97%   say: sorry, I cannot do that yet\nfind the recipe for sambar in cookingforu application  none               95%   say: sorry, I cannot do that yet",
+  "measure it": "49 of 60 right (82%)\nat least 90% sure of 34; 33 of those right (97%)\n0.14 s a command, one at a time"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.234,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "play music",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 135,
+    "total_tokens": 138
+   },
+   "confidence": 0.9975036865868947,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "play music",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "play",
+         "logprob": -0.0025
+        },
+        {
+         "token": " music",
+         "logprob": 0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 135,
+     "total_tokens": 138
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which intent does this voice-assistant command express?\n\nCommand:\ni would like to hear jazz music\n\nOptions:\n- add calendar event or reminder\n- ask date or time\n- check calendar\n- check email\n- check weather\n- chit-chat or odd request\n- factual question\n- find recipe\n- get news\n- play music\n- post on social media\n- send email\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "add calendar event or reminder",
+      "ask date or time",
+      "check calendar",
+      "check email",
+      "check weather",
+      "chit-chat or odd request",
+      "factual question",
+      "find recipe",
+      "get news",
+      "play music",
+      "post on social media",
+      "send email"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e7846d37b687a5fc",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six commands",
+   "seconds": 0.151,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "play music",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 135,
+    "total_tokens": 138
+   },
+   "confidence": 0.9975036865868947,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "play music",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "play",
+         "logprob": -0.0025
+        },
+        {
+         "token": " music",
+         "logprob": 0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 135,
+     "total_tokens": 138
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which intent does this voice-assistant command express?\n\nCommand:\ni would like to hear jazz music\n\nOptions:\n- add calendar event or reminder\n- ask date or time\n- check calendar\n- check email\n- check weather\n- chit-chat or odd request\n- factual question\n- find recipe\n- get news\n- play music\n- post on social media\n- send email\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "add calendar event or reminder",
+      "ask date or time",
+      "check calendar",
+      "check email",
+      "check weather",
+      "chit-chat or odd request",
+      "factual question",
+      "find recipe",
+      "get news",
+      "play music",
+      "post on social media",
+      "send email"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e7846d37b687a5fc",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six commands",
+   "seconds": 0.151,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "find recipe",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 137,
+    "total_tokens": 140
+   },
+   "confidence": 0.9395972781020234,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f2082f4f25bc6c9d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six commands",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 133,
+    "total_tokens": 138
+   },
+   "confidence": 0.9824671277171801,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e5c1d0e316b8ae68",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six commands",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check weather",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 132,
+    "total_tokens": 135
+   },
+   "confidence": 0.9975928929348064,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "45b112847494f1c9",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six commands",
+   "seconds": 0.223,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "factual question",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 134,
+    "total_tokens": 138
+   },
+   "confidence": 0.987497629575437,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e4316047f0646177",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six commands",
+   "seconds": 0.138,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 138,
+    "total_tokens": 141
+   },
+   "confidence": 0.9961753839376768,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "46af40db3a65cfea",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "a command the assistant cannot do",
+   "seconds": 0.15,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "play music",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 124,
+    "total_tokens": 127
+   },
+   "confidence": 0.997520530154179,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "play music",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "play",
+         "logprob": -0.0025
+        },
+        {
+         "token": " music",
+         "logprob": 0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 124,
+     "total_tokens": 127
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which intent does this voice-assistant command express?\n\nCommand:\ni would like to hear jazz music\n\nOptions:\n- add calendar event or reminder\n- ask date or time\n- check calendar\n- check email\n- check weather\n- get news\n- play music\n- send email\n\nAnswer with the label only. If none of the options fits, answer \"none\"."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "add calendar event or reminder",
+      "ask date or time",
+      "check calendar",
+      "check email",
+      "check weather",
+      "get news",
+      "play music",
+      "send email",
+      "none"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "04fee683fc014bfa",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "a command the assistant cannot do",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 122,
+    "total_tokens": 127
+   },
+   "confidence": 0.99685066315846,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e989bb0986370dce",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "a command the assistant cannot do",
+   "seconds": 0.157,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "none",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 126,
+    "total_tokens": 128
+   },
+   "confidence": 0.9667677497578037,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e81b89af04bb4420",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "a command the assistant cannot do",
+   "seconds": 0.137,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "none",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 128,
+    "total_tokens": 130
+   },
+   "confidence": 0.9494742670627289,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ecd1ff11958bc993",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.133,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "play music",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 135,
+    "total_tokens": 138
+   },
+   "confidence": 0.9975036865868947,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "play music",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "play",
+         "logprob": -0.0025
+        },
+        {
+         "token": " music",
+         "logprob": 0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 135,
+     "total_tokens": 138
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which intent does this voice-assistant command express?\n\nCommand:\ni would like to hear jazz music\n\nOptions:\n- add calendar event or reminder\n- ask date or time\n- check calendar\n- check email\n- check weather\n- chit-chat or odd request\n- factual question\n- find recipe\n- get news\n- play music\n- post on social media\n- send email\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "add calendar event or reminder",
+      "ask date or time",
+      "check calendar",
+      "check email",
+      "check weather",
+      "chit-chat or odd request",
+      "factual question",
+      "find recipe",
+      "get news",
+      "play music",
+      "post on social media",
+      "send email"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e7846d37b687a5fc",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.163,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "chit-chat or odd request",
+   "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 131,
+    "total_tokens": 138
+   },
+   "confidence": 0.9424631866104832,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a3fbaefa6b4dd3eb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.135,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "find recipe",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 137,
+    "total_tokens": 140
+   },
+   "confidence": 0.9395972781020234,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f2082f4f25bc6c9d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.146,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 133,
+    "total_tokens": 138
+   },
+   "confidence": 0.9824671277171801,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e5c1d0e316b8ae68",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "get news",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 141,
+    "total_tokens": 144
+   },
+   "confidence": 0.7636470331823577,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "4aaeb6b893450b00",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.142,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 135,
+    "total_tokens": 140
+   },
+   "confidence": 0.6384263769723288,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "bf21cd4b91e2510b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.151,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "factual question",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 139,
+    "total_tokens": 143
+   },
+   "confidence": 0.5442792276610013,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "71c4944c6ebbd999",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "find recipe",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 136,
+    "total_tokens": 139
+   },
+   "confidence": 0.9628268775071522,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "16b0dfaca1b44814",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 133,
+    "total_tokens": 138
+   },
+   "confidence": 0.4634720615532958,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "417b6380f7e73253",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.137,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check weather",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 132,
+    "total_tokens": 135
+   },
+   "confidence": 0.9975928929348064,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "45b112847494f1c9",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.137,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "factual question",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 134,
+    "total_tokens": 138
+   },
+   "confidence": 0.987497629575437,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e4316047f0646177",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.132,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 138,
+    "total_tokens": 141
+   },
+   "confidence": 0.9961753839376768,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "46af40db3a65cfea",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.149,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "add calendar event or reminder",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 138,
+    "total_tokens": 144
+   },
+   "confidence": 0.8941082037264262,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "34f7a8880e8b8bae",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.143,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "post on social media",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 134,
+    "total_tokens": 139
+   },
+   "confidence": 0.996274809804068,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "263a0fd97dded50f",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.141,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "post on social media",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 132,
+    "total_tokens": 137
+   },
+   "confidence": 0.9837860626626039,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8cb9f726892b26ff",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "find recipe",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 134,
+    "total_tokens": 137
+   },
+   "confidence": 0.9757416429065222,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "eb08ffb66a9150fc",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.134,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "get news",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 143,
+    "total_tokens": 146
+   },
+   "confidence": 0.9426238891410076,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "19b13ac67102ddf5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "play music",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 133,
+    "total_tokens": 136
+   },
+   "confidence": 0.999995112442896,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "3445b67f89dbfe72",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.149,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "chit-chat or odd request",
+   "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 135,
+    "total_tokens": 142
+   },
+   "confidence": 0.8437403362314108,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "b11cbba86d38c8ff",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.15,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "chit-chat or odd request",
+   "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 131,
+    "total_tokens": 138
+   },
+   "confidence": 0.7086457380448843,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e8f7e2a4c9440142",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.138,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "factual question",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 136,
+    "total_tokens": 140
+   },
+   "confidence": 0.8894441234812248,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5e70baa4a2e8265e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.157,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "factual question",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 133,
+    "total_tokens": 137
+   },
+   "confidence": 0.4573278395472242,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "37218a1f2f528a01",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.143,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 133,
+    "total_tokens": 138
+   },
+   "confidence": 0.8139605171900843,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5845dfaf037cc1ef",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.132,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 132,
+    "total_tokens": 135
+   },
+   "confidence": 0.996273263772323,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a05f347387e1a166",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 135,
+    "total_tokens": 140
+   },
+   "confidence": 0.8599224188744489,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "48fe7765d6c86bf0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.143,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "add calendar event or reminder",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 141,
+    "total_tokens": 147
+   },
+   "confidence": 0.9316683550016966,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8ebcc49274b19f6e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check calendar",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 137,
+    "total_tokens": 140
+   },
+   "confidence": 0.843687914317173,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "daa70439dc846769",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "get news",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 138,
+    "total_tokens": 141
+   },
+   "confidence": 0.5643060934336711,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "60d25f9a5480903a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check weather",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 133,
+    "total_tokens": 136
+   },
+   "confidence": 0.9969180727836268,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d1f4ed4af8d477f2",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.143,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "post on social media",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 133,
+    "total_tokens": 138
+   },
+   "confidence": 0.9865769087473774,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f43cfa5ab181d715",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check calendar",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 135,
+    "total_tokens": 138
+   },
+   "confidence": 0.8657151401309241,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8e14bb545963215c",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check weather",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 135,
+    "total_tokens": 138
+   },
+   "confidence": 0.9972607036254286,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "1d4179a4dbdc726d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.149,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "chit-chat or odd request",
+   "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 133,
+    "total_tokens": 140
+   },
+   "confidence": 0.8909078051983319,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "905fbb28ba083457",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.138,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "send email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 139,
+    "total_tokens": 142
+   },
+   "confidence": 0.9883444354132155,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "feca2cdadb86e385",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.146,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "add calendar event or reminder",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 130,
+    "total_tokens": 136
+   },
+   "confidence": 0.9903281329648035,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "b1a79493ff7165e1",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.163,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 134,
+    "total_tokens": 137
+   },
+   "confidence": 0.9950200141627802,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "c97afb05398c1e92",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.154,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "add calendar event or reminder",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 138,
+    "total_tokens": 144
+   },
+   "confidence": 0.9969833393319603,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9fe57c46b4e91367",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.148,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check calendar",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 138,
+    "total_tokens": 141
+   },
+   "confidence": 0.9482764993330038,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "e5e62263fcf7e1f5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.146,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "chit-chat or odd request",
+   "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 134,
+    "total_tokens": 141
+   },
+   "confidence": 0.9669544331169502,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ba728c9ad0278818",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.133,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "get news",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 144,
+    "total_tokens": 147
+   },
+   "confidence": 0.8260436387558422,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "434ed5ad00a331f5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.134,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 134,
+    "total_tokens": 137
+   },
+   "confidence": 0.8919753942666572,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "84fc54c41d38085a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.134,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 132,
+    "total_tokens": 135
+   },
+   "confidence": 0.9453646784642881,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f925573fc71e1993",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.194,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 135,
+    "total_tokens": 140
+   },
+   "confidence": 0.4481702817789425,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "57fe5757cf391488",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.134,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check weather",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 135,
+    "total_tokens": 138
+   },
+   "confidence": 0.9584136401030029,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "0c02ac4a488f43f5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.134,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check weather",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 137,
+    "total_tokens": 140
+   },
+   "confidence": 0.996944374791766,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "26711f366b1ef0ac",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "play music",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 130,
+    "total_tokens": 133
+   },
+   "confidence": 0.9975137688176531,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "45c5cbd3963e2c4b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.137,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "send email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 150,
+    "total_tokens": 153
+   },
+   "confidence": 0.5451039016529915,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9d25b7fe83d8d975",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.136,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check weather",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 134,
+    "total_tokens": 137
+   },
+   "confidence": 0.9952260240251745,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "b474794bacaeab5d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.139,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "find recipe",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 141,
+    "total_tokens": 144
+   },
+   "confidence": 0.6300974411241322,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "80653c5605c49087",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.15,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "add calendar event or reminder",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 142,
+    "total_tokens": 148
+   },
+   "confidence": 0.9989761972468064,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "51a33f04cc5b4c31",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.144,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "post on social media",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 137,
+    "total_tokens": 142
+   },
+   "confidence": 0.9975065332721638,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "333a4c883b271338",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.125,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "play music",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 131,
+    "total_tokens": 134
+   },
+   "confidence": 0.9999091707720544,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6e536f1569ee93bb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.132,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check calendar",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 138,
+    "total_tokens": 141
+   },
+   "confidence": 0.7494739374118569,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2e359c5e4084cddc",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.132,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "find recipe",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 139,
+    "total_tokens": 142
+   },
+   "confidence": 0.9999963045256735,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "acf8eae99122b093",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.134,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check calendar",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 134,
+    "total_tokens": 137
+   },
+   "confidence": 0.6860621295688725,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "3a49c98c51dab61c",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.14,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "ask date or time",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 137,
+    "total_tokens": 142
+   },
+   "confidence": 0.6377507390637595,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "052253d0e6ad158e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.13,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "find recipe",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 136,
+    "total_tokens": 139
+   },
+   "confidence": 0.9257957022867971,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "b1f1c125702dc11b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.147,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "chit-chat or odd request",
+   "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 134,
+    "total_tokens": 141
+   },
+   "confidence": 0.5556762298340456,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a5387f999870e81c",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.133,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "check email",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 142,
+    "total_tokens": 145
+   },
+   "confidence": 0.48749594430022514,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "68824bd899553e11",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.135,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "factual question",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 131,
+    "total_tokens": 135
+   },
+   "confidence": 0.7844821683038432,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f773365fc811828d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

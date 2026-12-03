@@ -1,0 +1,1941 @@
+{
+ "slug": "classify-forum-questions",
+ "task": "stackexchange_site",
+ "question": "Which of these Q&A communities was this question asked in?",
+ "labels": [
+  "Bicycles",
+  "Cooking",
+  "English language and usage",
+  "Gardening and landscaping",
+  "Home improvement",
+  "Law",
+  "Motor vehicle maintenance and repair",
+  "Personal finance and money",
+  "Photography",
+  "Travel"
+ ],
+ "descriptions": null,
+ "measured": "2026-12-02T20:26:17Z",
+ "recipe": {
+  "all": {
+   "n": 250,
+   "right": 225,
+   "accuracy": 90.0
+  },
+  "at_least": {
+   "0.5": {
+    "n": 246,
+    "right": 223,
+    "accuracy": 90.7,
+    "kept": 98.4
+   },
+   "0.7": {
+    "n": 227,
+    "right": 213,
+    "accuracy": 93.8,
+    "kept": 90.8
+   },
+   "0.8": {
+    "n": 208,
+    "right": 197,
+    "accuracy": 94.7,
+    "kept": 83.2
+   },
+   "0.9": {
+    "n": 179,
+    "right": 174,
+    "accuracy": 97.2,
+    "kept": 71.6
+   },
+   "0.95": {
+    "n": 143,
+    "right": 142,
+    "accuracy": 99.3,
+    "kept": 57.2
+   },
+   "0.99": {
+    "n": 56,
+    "right": 56,
+    "accuracy": 100.0,
+    "kept": 22.4
+   }
+  },
+  "by_label": {
+   "Bicycles": {
+    "n": 20,
+    "right": 9,
+    "accuracy": 45.0
+   },
+   "Cooking": {
+    "n": 20,
+    "right": 17,
+    "accuracy": 85.0
+   },
+   "English language and usage": {
+    "n": 23,
+    "right": 22,
+    "accuracy": 95.7
+   },
+   "Gardening and landscaping": {
+    "n": 20,
+    "right": 20,
+    "accuracy": 100.0
+   },
+   "Home improvement": {
+    "n": 56,
+    "right": 55,
+    "accuracy": 98.2
+   },
+   "Law": {
+    "n": 31,
+    "right": 28,
+    "accuracy": 90.3
+   },
+   "Motor vehicle maintenance and repair": {
+    "n": 20,
+    "right": 19,
+    "accuracy": 95.0
+   },
+   "Personal finance and money": {
+    "n": 20,
+    "right": 17,
+    "accuracy": 85.0
+   },
+   "Photography": {
+    "n": 20,
+    "right": 18,
+    "accuracy": 90.0
+   },
+   "Travel": {
+    "n": 20,
+    "right": 20,
+    "accuracy": 100.0
+   }
+  },
+  "said_instead": [
+   [
+    "Bicycles",
+    "Motor vehicle maintenance and repair",
+    7
+   ],
+   [
+    "Bicycles",
+    "Home improvement",
+    4
+   ],
+   [
+    "Personal finance and money",
+    "Law",
+    3
+   ],
+   [
+    "Photography",
+    "Home improvement",
+    2
+   ],
+   [
+    "Cooking",
+    "Home improvement",
+    2
+   ],
+   [
+    "Law",
+    "Personal finance and money",
+    1
+   ],
+   [
+    "Home improvement",
+    "Motor vehicle maintenance and repair",
+    1
+   ],
+   [
+    "Cooking",
+    "Gardening and landscaping",
+    1
+   ],
+   [
+    "Law",
+    "Travel",
+    1
+   ],
+   [
+    "Motor vehicle maintenance and repair",
+    "Home improvement",
+    1
+   ],
+   [
+    "English language and usage",
+    "Law",
+    1
+   ],
+   [
+    "Law",
+    "Bicycles",
+    1
+   ]
+  ],
+  "answers": [
+   {
+    "id": "law:114157",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9988,
+    "right": true
+   },
+   {
+    "id": "money:169576",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.8781,
+    "right": true
+   },
+   {
+    "id": "english:640429",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.855,
+    "right": true
+   },
+   {
+    "id": "diy:330183",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9853,
+    "right": true
+   },
+   {
+    "id": "english:640273",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9687,
+    "right": true
+   },
+   {
+    "id": "english:639086",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9945,
+    "right": true
+   },
+   {
+    "id": "law:114178",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.6726,
+    "right": true
+   },
+   {
+    "id": "english:640594",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9851,
+    "right": true
+   },
+   {
+    "id": "cooking:137192",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.934,
+    "right": true
+   },
+   {
+    "id": "bicycles:100487",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.7471,
+    "right": true
+   },
+   {
+    "id": "bicycles:100913",
+    "gold": "Bicycles",
+    "label": "Home improvement",
+    "confidence": 0.8767,
+    "right": false
+   },
+   {
+    "id": "money:169563",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.909,
+    "right": true
+   },
+   {
+    "id": "photo:138602",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9066,
+    "right": true
+   },
+   {
+    "id": "law:115749",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9836,
+    "right": true
+   },
+   {
+    "id": "diy:329898",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9947,
+    "right": true
+   },
+   {
+    "id": "cooking:136929",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9698,
+    "right": true
+   },
+   {
+    "id": "photo:138394",
+    "gold": "Photography",
+    "label": "Home improvement",
+    "confidence": 0.7538,
+    "right": false
+   },
+   {
+    "id": "bicycles:100076",
+    "gold": "Bicycles",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.5723,
+    "right": false
+   },
+   {
+    "id": "mechanics:101897",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9358,
+    "right": true
+   },
+   {
+    "id": "cooking:137117",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9902,
+    "right": true
+   },
+   {
+    "id": "photo:138662",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9948,
+    "right": true
+   },
+   {
+    "id": "cooking:137096",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9295,
+    "right": true
+   },
+   {
+    "id": "diy:330790",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9911,
+    "right": true
+   },
+   {
+    "id": "diy:331405",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9848,
+    "right": true
+   },
+   {
+    "id": "law:114735",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.994,
+    "right": true
+   },
+   {
+    "id": "mechanics:101927",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9038,
+    "right": true
+   },
+   {
+    "id": "cooking:136642",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9581,
+    "right": true
+   },
+   {
+    "id": "law:117021",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9862,
+    "right": true
+   },
+   {
+    "id": "english:639777",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9976,
+    "right": true
+   },
+   {
+    "id": "law:115498",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9954,
+    "right": true
+   },
+   {
+    "id": "diy:332416",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9788,
+    "right": true
+   },
+   {
+    "id": "diy:333884",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9939,
+    "right": true
+   },
+   {
+    "id": "diy:328890",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.8997,
+    "right": true
+   },
+   {
+    "id": "travel:203641",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9506,
+    "right": true
+   },
+   {
+    "id": "cooking:137063",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9391,
+    "right": true
+   },
+   {
+    "id": "travel:203999",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9521,
+    "right": true
+   },
+   {
+    "id": "english:640204",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9015,
+    "right": true
+   },
+   {
+    "id": "diy:330080",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9979,
+    "right": true
+   },
+   {
+    "id": "diy:330849",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9941,
+    "right": true
+   },
+   {
+    "id": "travel:203607",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9322,
+    "right": true
+   },
+   {
+    "id": "diy:329370",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9917,
+    "right": true
+   },
+   {
+    "id": "law:115214",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9739,
+    "right": true
+   },
+   {
+    "id": "cooking:136670",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9823,
+    "right": true
+   },
+   {
+    "id": "photo:138526",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9902,
+    "right": true
+   },
+   {
+    "id": "gardening:70728",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.97,
+    "right": true
+   },
+   {
+    "id": "diy:331590",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9962,
+    "right": true
+   },
+   {
+    "id": "diy:329988",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.8983,
+    "right": true
+   },
+   {
+    "id": "diy:328848",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9964,
+    "right": true
+   },
+   {
+    "id": "bicycles:100675",
+    "gold": "Bicycles",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.733,
+    "right": false
+   },
+   {
+    "id": "english:639730",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.5101,
+    "right": true
+   },
+   {
+    "id": "gardening:70857",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9843,
+    "right": true
+   },
+   {
+    "id": "bicycles:100204",
+    "gold": "Bicycles",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.478,
+    "right": false
+   },
+   {
+    "id": "travel:205825",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9636,
+    "right": true
+   },
+   {
+    "id": "photo:138546",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9678,
+    "right": true
+   },
+   {
+    "id": "bicycles:100052",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.8941,
+    "right": true
+   },
+   {
+    "id": "diy:331872",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9838,
+    "right": true
+   },
+   {
+    "id": "mechanics:102220",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.917,
+    "right": true
+   },
+   {
+    "id": "travel:203797",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9919,
+    "right": true
+   },
+   {
+    "id": "travel:204719",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "diy:330021",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9421,
+    "right": true
+   },
+   {
+    "id": "bicycles:100680",
+    "gold": "Bicycles",
+    "label": "Home improvement",
+    "confidence": 0.8038,
+    "right": false
+   },
+   {
+    "id": "money:169684",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.7653,
+    "right": true
+   },
+   {
+    "id": "bicycles:100120",
+    "gold": "Bicycles",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.8573,
+    "right": false
+   },
+   {
+    "id": "diy:330760",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9849,
+    "right": true
+   },
+   {
+    "id": "gardening:70944",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9732,
+    "right": true
+   },
+   {
+    "id": "diy:333597",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9943,
+    "right": true
+   },
+   {
+    "id": "diy:330031",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9801,
+    "right": true
+   },
+   {
+    "id": "money:169516",
+    "gold": "Personal finance and money",
+    "label": "Law",
+    "confidence": 0.5521,
+    "right": false
+   },
+   {
+    "id": "law:113914",
+    "gold": "Law",
+    "label": "Personal finance and money",
+    "confidence": 0.6142,
+    "right": false
+   },
+   {
+    "id": "diy:329256",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9332,
+    "right": true
+   },
+   {
+    "id": "travel:204452",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9905,
+    "right": true
+   },
+   {
+    "id": "diy:328607",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9874,
+    "right": true
+   },
+   {
+    "id": "photo:138527",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9916,
+    "right": true
+   },
+   {
+    "id": "law:115199",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9907,
+    "right": true
+   },
+   {
+    "id": "mechanics:102198",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9898,
+    "right": true
+   },
+   {
+    "id": "diy:329087",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9526,
+    "right": true
+   },
+   {
+    "id": "gardening:70694",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.985,
+    "right": true
+   },
+   {
+    "id": "mechanics:102517",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.5606,
+    "right": true
+   },
+   {
+    "id": "mechanics:102316",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9893,
+    "right": true
+   },
+   {
+    "id": "money:171247",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.5988,
+    "right": true
+   },
+   {
+    "id": "mechanics:102425",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9762,
+    "right": true
+   },
+   {
+    "id": "travel:203449",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.768,
+    "right": true
+   },
+   {
+    "id": "photo:138533",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9603,
+    "right": true
+   },
+   {
+    "id": "travel:203685",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.8037,
+    "right": true
+   },
+   {
+    "id": "bicycles:100790",
+    "gold": "Bicycles",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.4817,
+    "right": false
+   },
+   {
+    "id": "law:114314",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9968,
+    "right": true
+   },
+   {
+    "id": "travel:204634",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9888,
+    "right": true
+   },
+   {
+    "id": "diy:329369",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9849,
+    "right": true
+   },
+   {
+    "id": "photo:138722",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9571,
+    "right": true
+   },
+   {
+    "id": "travel:203919",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "gardening:70957",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.825,
+    "right": true
+   },
+   {
+    "id": "photo:138363",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9733,
+    "right": true
+   },
+   {
+    "id": "mechanics:102349",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9717,
+    "right": true
+   },
+   {
+    "id": "diy:330255",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.902,
+    "right": true
+   },
+   {
+    "id": "diy:329289",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "money:169911",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.9909,
+    "right": true
+   },
+   {
+    "id": "gardening:70625",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9499,
+    "right": true
+   },
+   {
+    "id": "english:638880",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9501,
+    "right": true
+   },
+   {
+    "id": "diy:329526",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.7302,
+    "right": true
+   },
+   {
+    "id": "english:639548",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.8677,
+    "right": true
+   },
+   {
+    "id": "cooking:136914",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9545,
+    "right": true
+   },
+   {
+    "id": "mechanics:102060",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9202,
+    "right": true
+   },
+   {
+    "id": "law:113807",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9992,
+    "right": true
+   },
+   {
+    "id": "diy:330207",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9879,
+    "right": true
+   },
+   {
+    "id": "diy:331743",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.72,
+    "right": true
+   },
+   {
+    "id": "bicycles:100340",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.8648,
+    "right": true
+   },
+   {
+    "id": "english:640464",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.8984,
+    "right": true
+   },
+   {
+    "id": "photo:138369",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9581,
+    "right": true
+   },
+   {
+    "id": "gardening:70911",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9512,
+    "right": true
+   },
+   {
+    "id": "photo:138364",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9578,
+    "right": true
+   },
+   {
+    "id": "diy:331979",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9924,
+    "right": true
+   },
+   {
+    "id": "diy:328740",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9954,
+    "right": true
+   },
+   {
+    "id": "diy:329243",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.8484,
+    "right": true
+   },
+   {
+    "id": "photo:138544",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.771,
+    "right": true
+   },
+   {
+    "id": "diy:332029",
+    "gold": "Home improvement",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.578,
+    "right": false
+   },
+   {
+    "id": "gardening:70703",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9383,
+    "right": true
+   },
+   {
+    "id": "diy:331735",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9843,
+    "right": true
+   },
+   {
+    "id": "english:640200",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.997,
+    "right": true
+   },
+   {
+    "id": "diy:333726",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9682,
+    "right": true
+   },
+   {
+    "id": "english:640314",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.6365,
+    "right": true
+   },
+   {
+    "id": "photo:138340",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9584,
+    "right": true
+   },
+   {
+    "id": "diy:332301",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9347,
+    "right": true
+   },
+   {
+    "id": "law:115100",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9808,
+    "right": true
+   },
+   {
+    "id": "english:640160",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9945,
+    "right": true
+   },
+   {
+    "id": "travel:203486",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9976,
+    "right": true
+   },
+   {
+    "id": "money:169779",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.8298,
+    "right": true
+   },
+   {
+    "id": "gardening:70822",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9687,
+    "right": true
+   },
+   {
+    "id": "money:169352",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.6538,
+    "right": true
+   },
+   {
+    "id": "law:115642",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9611,
+    "right": true
+   },
+   {
+    "id": "diy:329973",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9784,
+    "right": true
+   },
+   {
+    "id": "money:169915",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.9349,
+    "right": true
+   },
+   {
+    "id": "diy:331966",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9485,
+    "right": true
+   },
+   {
+    "id": "law:115727",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.8729,
+    "right": true
+   },
+   {
+    "id": "diy:331176",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9865,
+    "right": true
+   },
+   {
+    "id": "diy:329513",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9518,
+    "right": true
+   },
+   {
+    "id": "gardening:70623",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.8513,
+    "right": true
+   },
+   {
+    "id": "photo:138459",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9965,
+    "right": true
+   },
+   {
+    "id": "diy:329708",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9954,
+    "right": true
+   },
+   {
+    "id": "money:169344",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "cooking:137368",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9705,
+    "right": true
+   },
+   {
+    "id": "mechanics:102161",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9045,
+    "right": true
+   },
+   {
+    "id": "mechanics:102168",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.8753,
+    "right": true
+   },
+   {
+    "id": "diy:331118",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9849,
+    "right": true
+   },
+   {
+    "id": "diy:329885",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.993,
+    "right": true
+   },
+   {
+    "id": "photo:138476",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9905,
+    "right": true
+   },
+   {
+    "id": "english:640303",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9625,
+    "right": true
+   },
+   {
+    "id": "mechanics:102410",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9847,
+    "right": true
+   },
+   {
+    "id": "english:640253",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9793,
+    "right": true
+   },
+   {
+    "id": "cooking:136684",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9727,
+    "right": true
+   },
+   {
+    "id": "photo:138360",
+    "gold": "Photography",
+    "label": "Home improvement",
+    "confidence": 0.8715,
+    "right": false
+   },
+   {
+    "id": "diy:333791",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9906,
+    "right": true
+   },
+   {
+    "id": "law:114092",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9945,
+    "right": true
+   },
+   {
+    "id": "cooking:137115",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.996,
+    "right": true
+   },
+   {
+    "id": "diy:328770",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9832,
+    "right": true
+   },
+   {
+    "id": "travel:204223",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.7108,
+    "right": true
+   },
+   {
+    "id": "diy:328564",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9877,
+    "right": true
+   },
+   {
+    "id": "money:170233",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.9539,
+    "right": true
+   },
+   {
+    "id": "gardening:70797",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9912,
+    "right": true
+   },
+   {
+    "id": "money:169717",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.9061,
+    "right": true
+   },
+   {
+    "id": "money:169548",
+    "gold": "Personal finance and money",
+    "label": "Law",
+    "confidence": 0.5256,
+    "right": false
+   },
+   {
+    "id": "cooking:137387",
+    "gold": "Cooking",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9598,
+    "right": false
+   },
+   {
+    "id": "photo:138306",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9871,
+    "right": true
+   },
+   {
+    "id": "diy:331642",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9704,
+    "right": true
+   },
+   {
+    "id": "bicycles:100457",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.7267,
+    "right": true
+   },
+   {
+    "id": "bicycles:100582",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.4275,
+    "right": true
+   },
+   {
+    "id": "travel:203505",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.6579,
+    "right": true
+   },
+   {
+    "id": "gardening:70780",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9751,
+    "right": true
+   },
+   {
+    "id": "law:116999",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9914,
+    "right": true
+   },
+   {
+    "id": "diy:330165",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9957,
+    "right": true
+   },
+   {
+    "id": "money:169287",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.9944,
+    "right": true
+   },
+   {
+    "id": "diy:331984",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9915,
+    "right": true
+   },
+   {
+    "id": "bicycles:100183",
+    "gold": "Bicycles",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.552,
+    "right": false
+   },
+   {
+    "id": "gardening:70870",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9873,
+    "right": true
+   },
+   {
+    "id": "english:638931",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9809,
+    "right": true
+   },
+   {
+    "id": "money:169759",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.9103,
+    "right": true
+   },
+   {
+    "id": "gardening:72032",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9565,
+    "right": true
+   },
+   {
+    "id": "money:169331",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.8721,
+    "right": true
+   },
+   {
+    "id": "gardening:70737",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9429,
+    "right": true
+   },
+   {
+    "id": "gardening:70809",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9692,
+    "right": true
+   },
+   {
+    "id": "english:639491",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9288,
+    "right": true
+   },
+   {
+    "id": "diy:329582",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "diy:329236",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9763,
+    "right": true
+   },
+   {
+    "id": "cooking:137347",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.968,
+    "right": true
+   },
+   {
+    "id": "law:114371",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.7742,
+    "right": true
+   },
+   {
+    "id": "mechanics:101929",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9697,
+    "right": true
+   },
+   {
+    "id": "diy:329095",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9974,
+    "right": true
+   },
+   {
+    "id": "money:169269",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.996,
+    "right": true
+   },
+   {
+    "id": "cooking:136719",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.841,
+    "right": true
+   },
+   {
+    "id": "diy:330399",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9517,
+    "right": true
+   },
+   {
+    "id": "law:114445",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.7953,
+    "right": true
+   },
+   {
+    "id": "travel:203829",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9333,
+    "right": true
+   },
+   {
+    "id": "mechanics:101891",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.8144,
+    "right": true
+   },
+   {
+    "id": "diy:333441",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9599,
+    "right": true
+   },
+   {
+    "id": "law:116974",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9667,
+    "right": true
+   },
+   {
+    "id": "travel:203281",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9929,
+    "right": true
+   },
+   {
+    "id": "english:639635",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9242,
+    "right": true
+   },
+   {
+    "id": "gardening:70545",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.985,
+    "right": true
+   },
+   {
+    "id": "law:115124",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9651,
+    "right": true
+   },
+   {
+    "id": "money:169913",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.483,
+    "right": true
+   },
+   {
+    "id": "english:641749",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9751,
+    "right": true
+   },
+   {
+    "id": "cooking:136744",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.7691,
+    "right": true
+   },
+   {
+    "id": "travel:204387",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9901,
+    "right": true
+   },
+   {
+    "id": "travel:203192",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.9205,
+    "right": true
+   },
+   {
+    "id": "money:169474",
+    "gold": "Personal finance and money",
+    "label": "Law",
+    "confidence": 0.5404,
+    "right": false
+   },
+   {
+    "id": "gardening:70560",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9392,
+    "right": true
+   },
+   {
+    "id": "bicycles:100285",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.9085,
+    "right": true
+   },
+   {
+    "id": "diy:330639",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9696,
+    "right": true
+   },
+   {
+    "id": "gardening:70898",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9203,
+    "right": true
+   },
+   {
+    "id": "diy:334984",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9258,
+    "right": true
+   },
+   {
+    "id": "bicycles:100064",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.7168,
+    "right": true
+   },
+   {
+    "id": "english:641731",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9775,
+    "right": true
+   },
+   {
+    "id": "law:114928",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9699,
+    "right": true
+   },
+   {
+    "id": "law:115251",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.8766,
+    "right": true
+   },
+   {
+    "id": "law:115501",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "mechanics:102287",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.6164,
+    "right": true
+   },
+   {
+    "id": "cooking:137203",
+    "gold": "Cooking",
+    "label": "Home improvement",
+    "confidence": 0.8734,
+    "right": false
+   },
+   {
+    "id": "gardening:70678",
+    "gold": "Gardening and landscaping",
+    "label": "Gardening and landscaping",
+    "confidence": 0.9803,
+    "right": true
+   },
+   {
+    "id": "law:115298",
+    "gold": "Law",
+    "label": "Travel",
+    "confidence": 0.8405,
+    "right": false
+   },
+   {
+    "id": "photo:138512",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9961,
+    "right": true
+   },
+   {
+    "id": "mechanics:101942",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.992,
+    "right": true
+   },
+   {
+    "id": "mechanics:102418",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Home improvement",
+    "confidence": 0.9001,
+    "right": false
+   },
+   {
+    "id": "law:113931",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9851,
+    "right": true
+   },
+   {
+    "id": "english:639822",
+    "gold": "English language and usage",
+    "label": "Law",
+    "confidence": 0.598,
+    "right": false
+   },
+   {
+    "id": "bicycles:100193",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.7343,
+    "right": true
+   },
+   {
+    "id": "law:114017",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9761,
+    "right": true
+   },
+   {
+    "id": "mechanics:102385",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.8132,
+    "right": true
+   },
+   {
+    "id": "travel:203827",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.993,
+    "right": true
+   },
+   {
+    "id": "bicycles:99937",
+    "gold": "Bicycles",
+    "label": "Bicycles",
+    "confidence": 0.5977,
+    "right": true
+   },
+   {
+    "id": "cooking:137135",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.6164,
+    "right": true
+   },
+   {
+    "id": "law:117033",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9852,
+    "right": true
+   },
+   {
+    "id": "law:114103",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9534,
+    "right": true
+   },
+   {
+    "id": "bicycles:100142",
+    "gold": "Bicycles",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9074,
+    "right": false
+   },
+   {
+    "id": "cooking:136750",
+    "gold": "Cooking",
+    "label": "Home improvement",
+    "confidence": 0.7216,
+    "right": false
+   },
+   {
+    "id": "mechanics:102223",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.8488,
+    "right": true
+   },
+   {
+    "id": "diy:330192",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9942,
+    "right": true
+   },
+   {
+    "id": "english:639382",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.7353,
+    "right": true
+   },
+   {
+    "id": "photo:138642",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9878,
+    "right": true
+   },
+   {
+    "id": "english:639887",
+    "gold": "English language and usage",
+    "label": "English language and usage",
+    "confidence": 0.9789,
+    "right": true
+   },
+   {
+    "id": "law:114622",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.9786,
+    "right": true
+   },
+   {
+    "id": "cooking:136689",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.7967,
+    "right": true
+   },
+   {
+    "id": "mechanics:102218",
+    "gold": "Motor vehicle maintenance and repair",
+    "label": "Motor vehicle maintenance and repair",
+    "confidence": 0.9664,
+    "right": true
+   },
+   {
+    "id": "cooking:137210",
+    "gold": "Cooking",
+    "label": "Cooking",
+    "confidence": 0.9138,
+    "right": true
+   },
+   {
+    "id": "law:117044",
+    "gold": "Law",
+    "label": "Law",
+    "confidence": 0.8956,
+    "right": true
+   },
+   {
+    "id": "photo:138403",
+    "gold": "Photography",
+    "label": "Photography",
+    "confidence": 0.9805,
+    "right": true
+   },
+   {
+    "id": "bicycles:100756",
+    "gold": "Bicycles",
+    "label": "Home improvement",
+    "confidence": 0.9129,
+    "right": false
+   },
+   {
+    "id": "diy:328450",
+    "gold": "Home improvement",
+    "label": "Home improvement",
+    "confidence": 0.9985,
+    "right": true
+   },
+   {
+    "id": "law:115028",
+    "gold": "Law",
+    "label": "Bicycles",
+    "confidence": 0.5183,
+    "right": false
+   },
+   {
+    "id": "money:169148",
+    "gold": "Personal finance and money",
+    "label": "Personal finance and money",
+    "confidence": 0.8366,
+    "right": true
+   },
+   {
+    "id": "travel:204695",
+    "gold": "Travel",
+    "label": "Travel",
+    "confidence": 0.7695,
+    "right": true
+   },
+   {
+    "id": "bicycles:100010",
+    "gold": "Bicycles",
+    "label": "Home improvement",
+    "confidence": 0.9303,
+    "right": false
+   }
+  ],
+  "what": "the cookbook's request: label names only"
+ },
+ "again": {
+  "what": "the same 250 requests a second time, one after the other",
+  "same_label": 250,
+  "all": {
+   "n": 250,
+   "right": 225,
+   "accuracy": 90.0
+  }
+ },
+ "seconds": 76.6
+}

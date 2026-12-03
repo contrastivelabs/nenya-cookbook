@@ -1,0 +1,3879 @@
+{
+ "slug": "classify-safety-complaints",
+ "task": "nhtsa_component",
+ "question": "Which vehicle component is this safety complaint about?",
+ "labels": [
+  "Air bags",
+  "Back over prevention",
+  "Electrical system",
+  "Engine",
+  "Exterior lighting",
+  "Forward collision avoidance",
+  "Fuel/propulsion system",
+  "Power train",
+  "Service brakes",
+  "Steering",
+  "Structure",
+  "Visibility/wiper"
+ ],
+ "descriptions": {
+  "Air bags": "air bags, their sensors and the air bag (SRS) warning light",
+  "Back over prevention": "rear-view (backup) camera, its display and rear sensors",
+  "Electrical system": "battery, wiring, ignition, instrument panel, software and control modules",
+  "Engine": "the engine and its cooling: stalling, overheating, oil consumption, engine failure",
+  "Exterior lighting": "headlights, tail lights, brake lights and turn signals",
+  "Forward collision avoidance": "automatic emergency braking, forward collision warning, adaptive cruise control",
+  "Fuel/propulsion system": "fuel pump, fuel tank, fuel lines, injection and leaks; on an electric vehicle the drive battery and motor",
+  "Power train": "transmission, clutch, driveshaft, axles and differential",
+  "Service brakes": "brake pedal, pads, rotors, brake fluid and lines, anti-lock brakes",
+  "Steering": "steering wheel, column, rack and power steering",
+  "Structure": "body, frame, doors, hood, liftgate, paint, rust and water leaks",
+  "Visibility/wiper": "windshield and windows, wipers and washers, defroster, mirrors, sunroof"
+ },
+ "measured": "2026-12-02T20:21:58Z",
+ "recipe": {
+  "all": {
+   "n": 250,
+   "right": 187,
+   "accuracy": 74.8
+  },
+  "at_least": {
+   "0.5": {
+    "n": 238,
+    "right": 182,
+    "accuracy": 76.5,
+    "kept": 95.2
+   },
+   "0.7": {
+    "n": 207,
+    "right": 166,
+    "accuracy": 80.2,
+    "kept": 82.8
+   },
+   "0.8": {
+    "n": 186,
+    "right": 154,
+    "accuracy": 82.8,
+    "kept": 74.4
+   },
+   "0.9": {
+    "n": 146,
+    "right": 127,
+    "accuracy": 87.0,
+    "kept": 58.4
+   },
+   "0.95": {
+    "n": 123,
+    "right": 112,
+    "accuracy": 91.1,
+    "kept": 49.2
+   },
+   "0.99": {
+    "n": 61,
+    "right": 56,
+    "accuracy": 91.8,
+    "kept": 24.4
+   }
+  },
+  "by_label": {
+   "Air bags": {
+    "n": 20,
+    "right": 16,
+    "accuracy": 80.0
+   },
+   "Back over prevention": {
+    "n": 20,
+    "right": 19,
+    "accuracy": 95.0
+   },
+   "Electrical system": {
+    "n": 20,
+    "right": 16,
+    "accuracy": 80.0
+   },
+   "Engine": {
+    "n": 29,
+    "right": 27,
+    "accuracy": 93.1
+   },
+   "Exterior lighting": {
+    "n": 20,
+    "right": 19,
+    "accuracy": 95.0
+   },
+   "Forward collision avoidance": {
+    "n": 20,
+    "right": 6,
+    "accuracy": 30.0
+   },
+   "Fuel/propulsion system": {
+    "n": 20,
+    "right": 4,
+    "accuracy": 20.0
+   },
+   "Power train": {
+    "n": 21,
+    "right": 17,
+    "accuracy": 81.0
+   },
+   "Service brakes": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   },
+   "Steering": {
+    "n": 20,
+    "right": 16,
+    "accuracy": 80.0
+   },
+   "Structure": {
+    "n": 20,
+    "right": 16,
+    "accuracy": 80.0
+   },
+   "Visibility/wiper": {
+    "n": 20,
+    "right": 17,
+    "accuracy": 85.0
+   }
+  },
+  "said_instead": [
+   [
+    "Fuel/propulsion system",
+    "Engine",
+    16
+   ],
+   [
+    "Forward collision avoidance",
+    "Electrical system",
+    6
+   ],
+   [
+    "Forward collision avoidance",
+    "Service brakes",
+    6
+   ],
+   [
+    "Service brakes",
+    "Electrical system",
+    4
+   ],
+   [
+    "Power train",
+    "Engine",
+    3
+   ],
+   [
+    "Electrical system",
+    "Engine",
+    3
+   ],
+   [
+    "Visibility/wiper",
+    "Back over prevention",
+    3
+   ],
+   [
+    "Steering",
+    "Power train",
+    2
+   ],
+   [
+    "Air bags",
+    "Electrical system",
+    2
+   ],
+   [
+    "Structure",
+    "Visibility/wiper",
+    1
+   ],
+   [
+    "Structure",
+    "Fuel/propulsion system",
+    1
+   ],
+   [
+    "Engine",
+    "Electrical system",
+    1
+   ]
+  ],
+  "answers": [
+   {
+    "id": "11715227",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.808,
+    "right": true
+   },
+   {
+    "id": "11722980",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9687,
+    "right": true
+   },
+   {
+    "id": "11776895",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.8489,
+    "right": true
+   },
+   {
+    "id": "11727870",
+    "gold": "Structure",
+    "label": "Visibility/wiper",
+    "confidence": 0.7595,
+    "right": false
+   },
+   {
+    "id": "11772046",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9898,
+    "right": true
+   },
+   {
+    "id": "11740738",
+    "gold": "Fuel/propulsion system",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.559,
+    "right": true
+   },
+   {
+    "id": "11774401",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9959,
+    "right": true
+   },
+   {
+    "id": "11764122",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.7475,
+    "right": true
+   },
+   {
+    "id": "11722500",
+    "gold": "Power train",
+    "label": "Engine",
+    "confidence": 0.4891,
+    "right": false
+   },
+   {
+    "id": "11726990",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.995,
+    "right": true
+   },
+   {
+    "id": "11735042",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.8349,
+    "right": true
+   },
+   {
+    "id": "11743578",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.9319,
+    "right": true
+   },
+   {
+    "id": "11761640",
+    "gold": "Electrical system",
+    "label": "Engine",
+    "confidence": 0.8531,
+    "right": false
+   },
+   {
+    "id": "11750235",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.964,
+    "right": true
+   },
+   {
+    "id": "11764151",
+    "gold": "Structure",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.777,
+    "right": false
+   },
+   {
+    "id": "11760888",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.8523,
+    "right": true
+   },
+   {
+    "id": "11750546",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.8437,
+    "right": true
+   },
+   {
+    "id": "11731556",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.7344,
+    "right": true
+   },
+   {
+    "id": "11777986",
+    "gold": "Fuel/propulsion system",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.9357,
+    "right": true
+   },
+   {
+    "id": "11767776",
+    "gold": "Service brakes",
+    "label": "Electrical system",
+    "confidence": 0.4591,
+    "right": false
+   },
+   {
+    "id": "11770891",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.943,
+    "right": false
+   },
+   {
+    "id": "11778255",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9932,
+    "right": true
+   },
+   {
+    "id": "11759577",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.9844,
+    "right": false
+   },
+   {
+    "id": "11730020",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.4424,
+    "right": false
+   },
+   {
+    "id": "11755335",
+    "gold": "Power train",
+    "label": "Engine",
+    "confidence": 0.9677,
+    "right": false
+   },
+   {
+    "id": "11737306",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9768,
+    "right": true
+   },
+   {
+    "id": "11717782",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.6553,
+    "right": true
+   },
+   {
+    "id": "11755695",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9843,
+    "right": true
+   },
+   {
+    "id": "11778434",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.757,
+    "right": true
+   },
+   {
+    "id": "11744718",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9861,
+    "right": true
+   },
+   {
+    "id": "11766637",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.8669,
+    "right": true
+   },
+   {
+    "id": "11738178",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9986,
+    "right": true
+   },
+   {
+    "id": "11709383",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9614,
+    "right": true
+   },
+   {
+    "id": "11767335",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9513,
+    "right": true
+   },
+   {
+    "id": "11779130",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9986,
+    "right": true
+   },
+   {
+    "id": "11715561",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.989,
+    "right": true
+   },
+   {
+    "id": "11732428",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.6115,
+    "right": false
+   },
+   {
+    "id": "11721104",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "11757037",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.9702,
+    "right": true
+   },
+   {
+    "id": "11713625",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.706,
+    "right": true
+   },
+   {
+    "id": "11751475",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.6348,
+    "right": false
+   },
+   {
+    "id": "11778635",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.6172,
+    "right": true
+   },
+   {
+    "id": "11711506",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9459,
+    "right": true
+   },
+   {
+    "id": "11761947",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "11723742",
+    "gold": "Service brakes",
+    "label": "Electrical system",
+    "confidence": 0.9115,
+    "right": false
+   },
+   {
+    "id": "11774032",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.958,
+    "right": true
+   },
+   {
+    "id": "11714586",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.8426,
+    "right": true
+   },
+   {
+    "id": "11726282",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.982,
+    "right": true
+   },
+   {
+    "id": "11736442",
+    "gold": "Engine",
+    "label": "Electrical system",
+    "confidence": 0.5439,
+    "right": false
+   },
+   {
+    "id": "11739860",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9765,
+    "right": true
+   },
+   {
+    "id": "11762018",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9267,
+    "right": true
+   },
+   {
+    "id": "11722494",
+    "gold": "Air bags",
+    "label": "Steering",
+    "confidence": 0.808,
+    "right": false
+   },
+   {
+    "id": "11720273",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9756,
+    "right": true
+   },
+   {
+    "id": "11755878",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9768,
+    "right": true
+   },
+   {
+    "id": "11758596",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9967,
+    "right": true
+   },
+   {
+    "id": "11780262",
+    "gold": "Steering",
+    "label": "Power train",
+    "confidence": 0.8614,
+    "right": false
+   },
+   {
+    "id": "11768996",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.4972,
+    "right": false
+   },
+   {
+    "id": "11749584",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.8899,
+    "right": true
+   },
+   {
+    "id": "11741262",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8982,
+    "right": true
+   },
+   {
+    "id": "11756542",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "11746885",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.9332,
+    "right": true
+   },
+   {
+    "id": "11776073",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.8319,
+    "right": true
+   },
+   {
+    "id": "11774448",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.843,
+    "right": true
+   },
+   {
+    "id": "11771852",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.4856,
+    "right": true
+   },
+   {
+    "id": "11766005",
+    "gold": "Structure",
+    "label": "Exterior lighting",
+    "confidence": 0.6743,
+    "right": false
+   },
+   {
+    "id": "11709848",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9806,
+    "right": true
+   },
+   {
+    "id": "11767528",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9079,
+    "right": true
+   },
+   {
+    "id": "11725122",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9917,
+    "right": true
+   },
+   {
+    "id": "11775667",
+    "gold": "Exterior lighting",
+    "label": "Electrical system",
+    "confidence": 0.9829,
+    "right": false
+   },
+   {
+    "id": "11713444",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.9979,
+    "right": true
+   },
+   {
+    "id": "11727543",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9919,
+    "right": true
+   },
+   {
+    "id": "11744862",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.7796,
+    "right": false
+   },
+   {
+    "id": "11750002",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.557,
+    "right": true
+   },
+   {
+    "id": "11725863",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9807,
+    "right": true
+   },
+   {
+    "id": "11763390",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.6447,
+    "right": true
+   },
+   {
+    "id": "11716323",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9987,
+    "right": true
+   },
+   {
+    "id": "11726667",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9925,
+    "right": true
+   },
+   {
+    "id": "11738557",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.6289,
+    "right": true
+   },
+   {
+    "id": "11738021",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9706,
+    "right": true
+   },
+   {
+    "id": "11735244",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.969,
+    "right": true
+   },
+   {
+    "id": "11760431",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8134,
+    "right": true
+   },
+   {
+    "id": "11757467",
+    "gold": "Service brakes",
+    "label": "Electrical system",
+    "confidence": 0.8924,
+    "right": false
+   },
+   {
+    "id": "11719183",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.6781,
+    "right": true
+   },
+   {
+    "id": "11738769",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.7903,
+    "right": false
+   },
+   {
+    "id": "11709070",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.8693,
+    "right": false
+   },
+   {
+    "id": "11725236",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9944,
+    "right": true
+   },
+   {
+    "id": "11717778",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.7846,
+    "right": false
+   },
+   {
+    "id": "11722703",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9784,
+    "right": true
+   },
+   {
+    "id": "11722341",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.377,
+    "right": false
+   },
+   {
+    "id": "11764434",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9565,
+    "right": true
+   },
+   {
+    "id": "11723542",
+    "gold": "Engine",
+    "label": "Power train",
+    "confidence": 0.8739,
+    "right": false
+   },
+   {
+    "id": "11726219",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.314,
+    "right": true
+   },
+   {
+    "id": "11774117",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8124,
+    "right": true
+   },
+   {
+    "id": "11767935",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.5104,
+    "right": true
+   },
+   {
+    "id": "11711048",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.6105,
+    "right": false
+   },
+   {
+    "id": "11731415",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9946,
+    "right": true
+   },
+   {
+    "id": "11752053",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.9921,
+    "right": false
+   },
+   {
+    "id": "11769923",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.982,
+    "right": true
+   },
+   {
+    "id": "11716313",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9683,
+    "right": true
+   },
+   {
+    "id": "11776682",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9969,
+    "right": true
+   },
+   {
+    "id": "11709541",
+    "gold": "Power train",
+    "label": "Engine",
+    "confidence": 0.9983,
+    "right": false
+   },
+   {
+    "id": "11756426",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9987,
+    "right": true
+   },
+   {
+    "id": "11775027",
+    "gold": "Electrical system",
+    "label": "Engine",
+    "confidence": 0.8449,
+    "right": false
+   },
+   {
+    "id": "11758367",
+    "gold": "Air bags",
+    "label": "Electrical system",
+    "confidence": 0.8734,
+    "right": false
+   },
+   {
+    "id": "11717761",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.6589,
+    "right": false
+   },
+   {
+    "id": "11748746",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.4856,
+    "right": true
+   },
+   {
+    "id": "11769617",
+    "gold": "Fuel/propulsion system",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.7587,
+    "right": true
+   },
+   {
+    "id": "11777792",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9293,
+    "right": true
+   },
+   {
+    "id": "11758766",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9017,
+    "right": true
+   },
+   {
+    "id": "11772122",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9907,
+    "right": true
+   },
+   {
+    "id": "11745870",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9906,
+    "right": true
+   },
+   {
+    "id": "11778235",
+    "gold": "Visibility/wiper",
+    "label": "Back over prevention",
+    "confidence": 0.9041,
+    "right": false
+   },
+   {
+    "id": "11759725",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9987,
+    "right": true
+   },
+   {
+    "id": "11766505",
+    "gold": "Steering",
+    "label": "Electrical system",
+    "confidence": 0.9233,
+    "right": false
+   },
+   {
+    "id": "11761719",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8759,
+    "right": true
+   },
+   {
+    "id": "11714030",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.8928,
+    "right": true
+   },
+   {
+    "id": "11755001",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.849,
+    "right": true
+   },
+   {
+    "id": "11731746",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9729,
+    "right": true
+   },
+   {
+    "id": "11754187",
+    "gold": "Electrical system",
+    "label": "Back over prevention",
+    "confidence": 0.9985,
+    "right": false
+   },
+   {
+    "id": "11714929",
+    "gold": "Air bags",
+    "label": "Engine",
+    "confidence": 0.7185,
+    "right": false
+   },
+   {
+    "id": "11733189",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.985,
+    "right": true
+   },
+   {
+    "id": "11713114",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.9577,
+    "right": false
+   },
+   {
+    "id": "11739755",
+    "gold": "Structure",
+    "label": "Electrical system",
+    "confidence": 0.9794,
+    "right": false
+   },
+   {
+    "id": "11743988",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9876,
+    "right": true
+   },
+   {
+    "id": "11718757",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9953,
+    "right": true
+   },
+   {
+    "id": "11777853",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8052,
+    "right": true
+   },
+   {
+    "id": "11773213",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9929,
+    "right": true
+   },
+   {
+    "id": "11765194",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9519,
+    "right": true
+   },
+   {
+    "id": "11777083",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.9334,
+    "right": true
+   },
+   {
+    "id": "11772328",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9908,
+    "right": true
+   },
+   {
+    "id": "11723136",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.5968,
+    "right": false
+   },
+   {
+    "id": "11748041",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9859,
+    "right": true
+   },
+   {
+    "id": "11775297",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.757,
+    "right": true
+   },
+   {
+    "id": "11749376",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9618,
+    "right": true
+   },
+   {
+    "id": "11743484",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9785,
+    "right": true
+   },
+   {
+    "id": "11726701",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9983,
+    "right": true
+   },
+   {
+    "id": "11714208",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8668,
+    "right": true
+   },
+   {
+    "id": "11724968",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9978,
+    "right": true
+   },
+   {
+    "id": "11713034",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.848,
+    "right": true
+   },
+   {
+    "id": "11772491",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "11741355",
+    "gold": "Forward collision avoidance",
+    "label": "Steering",
+    "confidence": 0.6265,
+    "right": false
+   },
+   {
+    "id": "11745016",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.5222,
+    "right": true
+   },
+   {
+    "id": "11745572",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.993,
+    "right": true
+   },
+   {
+    "id": "11728039",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8455,
+    "right": true
+   },
+   {
+    "id": "11778923",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9977,
+    "right": true
+   },
+   {
+    "id": "11717242",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.753,
+    "right": true
+   },
+   {
+    "id": "11765239",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9783,
+    "right": true
+   },
+   {
+    "id": "11765673",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.4854,
+    "right": true
+   },
+   {
+    "id": "11766654",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9845,
+    "right": true
+   },
+   {
+    "id": "11720474",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.5701,
+    "right": true
+   },
+   {
+    "id": "11777194",
+    "gold": "Steering",
+    "label": "Power train",
+    "confidence": 0.3567,
+    "right": false
+   },
+   {
+    "id": "11743817",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9438,
+    "right": true
+   },
+   {
+    "id": "11748284",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9966,
+    "right": true
+   },
+   {
+    "id": "11757248",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.5679,
+    "right": true
+   },
+   {
+    "id": "11717204",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "11723359",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9989,
+    "right": true
+   },
+   {
+    "id": "11745675",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9766,
+    "right": true
+   },
+   {
+    "id": "11772543",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.809,
+    "right": true
+   },
+   {
+    "id": "11776405",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9946,
+    "right": true
+   },
+   {
+    "id": "11723471",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "11711443",
+    "gold": "Air bags",
+    "label": "Electrical system",
+    "confidence": 0.8587,
+    "right": false
+   },
+   {
+    "id": "11711619",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.753,
+    "right": true
+   },
+   {
+    "id": "11729191",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9564,
+    "right": true
+   },
+   {
+    "id": "11728423",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9169,
+    "right": true
+   },
+   {
+    "id": "11762747",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.9419,
+    "right": false
+   },
+   {
+    "id": "11756575",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.7427,
+    "right": false
+   },
+   {
+    "id": "11768145",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9356,
+    "right": true
+   },
+   {
+    "id": "11739376",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "11747075",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9956,
+    "right": true
+   },
+   {
+    "id": "11759265",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9809,
+    "right": true
+   },
+   {
+    "id": "11734314",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9959,
+    "right": true
+   },
+   {
+    "id": "11717343",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9856,
+    "right": true
+   },
+   {
+    "id": "11731025",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.7889,
+    "right": false
+   },
+   {
+    "id": "11772265",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "11723971",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9869,
+    "right": true
+   },
+   {
+    "id": "11766112",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.88,
+    "right": true
+   },
+   {
+    "id": "11752122",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9819,
+    "right": true
+   },
+   {
+    "id": "11727230",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.4313,
+    "right": true
+   },
+   {
+    "id": "11717332",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.8474,
+    "right": true
+   },
+   {
+    "id": "11723638",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.8974,
+    "right": true
+   },
+   {
+    "id": "11772468",
+    "gold": "Service brakes",
+    "label": "Power train",
+    "confidence": 0.9239,
+    "right": false
+   },
+   {
+    "id": "11774242",
+    "gold": "Steering",
+    "label": "Structure",
+    "confidence": 0.8318,
+    "right": false
+   },
+   {
+    "id": "11757180",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9917,
+    "right": true
+   },
+   {
+    "id": "11721129",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9987,
+    "right": true
+   },
+   {
+    "id": "11772153",
+    "gold": "Electrical system",
+    "label": "Engine",
+    "confidence": 0.6543,
+    "right": false
+   },
+   {
+    "id": "11769146",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.8124,
+    "right": true
+   },
+   {
+    "id": "11723596",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9914,
+    "right": true
+   },
+   {
+    "id": "11736617",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8378,
+    "right": true
+   },
+   {
+    "id": "11728314",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.5622,
+    "right": false
+   },
+   {
+    "id": "11774379",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9857,
+    "right": true
+   },
+   {
+    "id": "11733045",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.725,
+    "right": true
+   },
+   {
+    "id": "11715663",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.6749,
+    "right": true
+   },
+   {
+    "id": "11768586",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9939,
+    "right": true
+   },
+   {
+    "id": "11723297",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9899,
+    "right": true
+   },
+   {
+    "id": "11730979",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9857,
+    "right": true
+   },
+   {
+    "id": "11719209",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.997,
+    "right": true
+   },
+   {
+    "id": "11719131",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9925,
+    "right": true
+   },
+   {
+    "id": "11749111",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "11733775",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9696,
+    "right": true
+   },
+   {
+    "id": "11709079",
+    "gold": "Service brakes",
+    "label": "Engine",
+    "confidence": 0.479,
+    "right": false
+   },
+   {
+    "id": "11755917",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9644,
+    "right": true
+   },
+   {
+    "id": "11736635",
+    "gold": "Visibility/wiper",
+    "label": "Back over prevention",
+    "confidence": 0.9768,
+    "right": false
+   },
+   {
+    "id": "11735124",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.7453,
+    "right": true
+   },
+   {
+    "id": "11760694",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.998,
+    "right": true
+   },
+   {
+    "id": "11773649",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "11721840",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9822,
+    "right": true
+   },
+   {
+    "id": "11732090",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.5967,
+    "right": false
+   },
+   {
+    "id": "11765120",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.6901,
+    "right": true
+   },
+   {
+    "id": "11776423",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.989,
+    "right": true
+   },
+   {
+    "id": "11759634",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9764,
+    "right": true
+   },
+   {
+    "id": "11774374",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.6029,
+    "right": false
+   },
+   {
+    "id": "11728933",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "11739805",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9961,
+    "right": true
+   },
+   {
+    "id": "11756214",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9851,
+    "right": true
+   },
+   {
+    "id": "11769921",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9959,
+    "right": true
+   },
+   {
+    "id": "11731085",
+    "gold": "Back over prevention",
+    "label": "Electrical system",
+    "confidence": 0.9926,
+    "right": false
+   },
+   {
+    "id": "11745851",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9813,
+    "right": true
+   },
+   {
+    "id": "11752015",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.8182,
+    "right": false
+   },
+   {
+    "id": "11732818",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.9446,
+    "right": true
+   },
+   {
+    "id": "11736743",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9898,
+    "right": true
+   },
+   {
+    "id": "11715122",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.7977,
+    "right": false
+   },
+   {
+    "id": "11742723",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9878,
+    "right": true
+   },
+   {
+    "id": "11719406",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.987,
+    "right": true
+   },
+   {
+    "id": "11716664",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9874,
+    "right": true
+   },
+   {
+    "id": "11713969",
+    "gold": "Power train",
+    "label": "Electrical system",
+    "confidence": 0.9969,
+    "right": false
+   },
+   {
+    "id": "11724473",
+    "gold": "Visibility/wiper",
+    "label": "Back over prevention",
+    "confidence": 0.9032,
+    "right": false
+   },
+   {
+    "id": "11778428",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.9389,
+    "right": true
+   },
+   {
+    "id": "11767721",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9521,
+    "right": true
+   },
+   {
+    "id": "11746907",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.981,
+    "right": true
+   },
+   {
+    "id": "11750814",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.9458,
+    "right": false
+   },
+   {
+    "id": "11773382",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.8821,
+    "right": false
+   },
+   {
+    "id": "11716033",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.794,
+    "right": true
+   },
+   {
+    "id": "11775578",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.5514,
+    "right": false
+   },
+   {
+    "id": "11746532",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9992,
+    "right": true
+   },
+   {
+    "id": "11709491",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.989,
+    "right": true
+   },
+   {
+    "id": "11771094",
+    "gold": "Forward collision avoidance",
+    "label": "Visibility/wiper",
+    "confidence": 0.6302,
+    "right": false
+   },
+   {
+    "id": "11758647",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "11722951",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9989,
+    "right": true
+   },
+   {
+    "id": "11779434",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.6844,
+    "right": true
+   },
+   {
+    "id": "11746755",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9559,
+    "right": true
+   },
+   {
+    "id": "11718409",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.6549,
+    "right": true
+   },
+   {
+    "id": "11757382",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.849,
+    "right": false
+   },
+   {
+    "id": "11758207",
+    "gold": "Fuel/propulsion system",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.5427,
+    "right": true
+   },
+   {
+    "id": "11723498",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.7368,
+    "right": true
+   },
+   {
+    "id": "11728408",
+    "gold": "Service brakes",
+    "label": "Electrical system",
+    "confidence": 0.5871,
+    "right": false
+   },
+   {
+    "id": "11767970",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.9324,
+    "right": true
+   },
+   {
+    "id": "11710277",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9926,
+    "right": true
+   },
+   {
+    "id": "11757267",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "11739062",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9926,
+    "right": true
+   },
+   {
+    "id": "11710000",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8709,
+    "right": true
+   }
+  ],
+  "what": "the cookbook's request: labels with their descriptions"
+ },
+ "compare": {
+  "all": {
+   "n": 250,
+   "right": 171,
+   "accuracy": 68.4
+  },
+  "at_least": {
+   "0.5": {
+    "n": 216,
+    "right": 149,
+    "accuracy": 69.0,
+    "kept": 86.4
+   },
+   "0.7": {
+    "n": 162,
+    "right": 125,
+    "accuracy": 77.2,
+    "kept": 64.8
+   },
+   "0.8": {
+    "n": 128,
+    "right": 108,
+    "accuracy": 84.4,
+    "kept": 51.2
+   },
+   "0.9": {
+    "n": 89,
+    "right": 79,
+    "accuracy": 88.8,
+    "kept": 35.6
+   },
+   "0.95": {
+    "n": 72,
+    "right": 66,
+    "accuracy": 91.7,
+    "kept": 28.8
+   },
+   "0.99": {
+    "n": 40,
+    "right": 38,
+    "accuracy": 95.0,
+    "kept": 16.0
+   }
+  },
+  "by_label": {
+   "Air bags": {
+    "n": 20,
+    "right": 16,
+    "accuracy": 80.0
+   },
+   "Back over prevention": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   },
+   "Electrical system": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   },
+   "Engine": {
+    "n": 29,
+    "right": 26,
+    "accuracy": 89.7
+   },
+   "Exterior lighting": {
+    "n": 20,
+    "right": 18,
+    "accuracy": 90.0
+   },
+   "Forward collision avoidance": {
+    "n": 20,
+    "right": 6,
+    "accuracy": 30.0
+   },
+   "Fuel/propulsion system": {
+    "n": 20,
+    "right": 4,
+    "accuracy": 20.0
+   },
+   "Power train": {
+    "n": 21,
+    "right": 17,
+    "accuracy": 81.0
+   },
+   "Service brakes": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   },
+   "Steering": {
+    "n": 20,
+    "right": 17,
+    "accuracy": 85.0
+   },
+   "Structure": {
+    "n": 20,
+    "right": 11,
+    "accuracy": 55.0
+   },
+   "Visibility/wiper": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   }
+  },
+  "said_instead": [
+   [
+    "Fuel/propulsion system",
+    "Engine",
+    15
+   ],
+   [
+    "Back over prevention",
+    "Visibility/wiper",
+    5
+   ],
+   [
+    "Service brakes",
+    "Power train",
+    4
+   ],
+   [
+    "Forward collision avoidance",
+    "Back over prevention",
+    4
+   ],
+   [
+    "Visibility/wiper",
+    "Structure",
+    4
+   ],
+   [
+    "Forward collision avoidance",
+    "Electrical system",
+    4
+   ],
+   [
+    "Power train",
+    "Engine",
+    3
+   ],
+   [
+    "Electrical system",
+    "Engine",
+    3
+   ],
+   [
+    "Structure",
+    "Exterior lighting",
+    3
+   ],
+   [
+    "Forward collision avoidance",
+    "Service brakes",
+    3
+   ],
+   [
+    "Engine",
+    "Electrical system",
+    2
+   ],
+   [
+    "Forward collision avoidance",
+    "Visibility/wiper",
+    2
+   ]
+  ],
+  "answers": [
+   {
+    "id": "11715227",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.4743,
+    "right": true
+   },
+   {
+    "id": "11722980",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9724,
+    "right": true
+   },
+   {
+    "id": "11776895",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.8844,
+    "right": true
+   },
+   {
+    "id": "11727870",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.9082,
+    "right": true
+   },
+   {
+    "id": "11772046",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.442,
+    "right": true
+   },
+   {
+    "id": "11740738",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.5922,
+    "right": false
+   },
+   {
+    "id": "11774401",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.934,
+    "right": true
+   },
+   {
+    "id": "11764122",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.5307,
+    "right": true
+   },
+   {
+    "id": "11722500",
+    "gold": "Power train",
+    "label": "Engine",
+    "confidence": 0.4678,
+    "right": false
+   },
+   {
+    "id": "11726990",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9546,
+    "right": true
+   },
+   {
+    "id": "11735042",
+    "gold": "Engine",
+    "label": "Electrical system",
+    "confidence": 0.5451,
+    "right": false
+   },
+   {
+    "id": "11743578",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.4074,
+    "right": true
+   },
+   {
+    "id": "11761640",
+    "gold": "Electrical system",
+    "label": "Engine",
+    "confidence": 0.8444,
+    "right": false
+   },
+   {
+    "id": "11750235",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.928,
+    "right": true
+   },
+   {
+    "id": "11764151",
+    "gold": "Structure",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.6842,
+    "right": false
+   },
+   {
+    "id": "11760888",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.8905,
+    "right": true
+   },
+   {
+    "id": "11750546",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.8437,
+    "right": true
+   },
+   {
+    "id": "11731556",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.7673,
+    "right": true
+   },
+   {
+    "id": "11777986",
+    "gold": "Fuel/propulsion system",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.7998,
+    "right": true
+   },
+   {
+    "id": "11767776",
+    "gold": "Service brakes",
+    "label": "Power train",
+    "confidence": 0.6284,
+    "right": false
+   },
+   {
+    "id": "11770891",
+    "gold": "Forward collision avoidance",
+    "label": "Visibility/wiper",
+    "confidence": 0.3702,
+    "right": false
+   },
+   {
+    "id": "11778255",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.991,
+    "right": true
+   },
+   {
+    "id": "11759577",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.7733,
+    "right": false
+   },
+   {
+    "id": "11730020",
+    "gold": "Forward collision avoidance",
+    "label": "Back over prevention",
+    "confidence": 0.4723,
+    "right": false
+   },
+   {
+    "id": "11755335",
+    "gold": "Power train",
+    "label": "Engine",
+    "confidence": 0.8471,
+    "right": false
+   },
+   {
+    "id": "11737306",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.4705,
+    "right": true
+   },
+   {
+    "id": "11717782",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.4986,
+    "right": true
+   },
+   {
+    "id": "11755695",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9976,
+    "right": true
+   },
+   {
+    "id": "11778434",
+    "gold": "Structure",
+    "label": "Exterior lighting",
+    "confidence": 0.5676,
+    "right": false
+   },
+   {
+    "id": "11744718",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9144,
+    "right": true
+   },
+   {
+    "id": "11766637",
+    "gold": "Visibility/wiper",
+    "label": "Structure",
+    "confidence": 0.7618,
+    "right": false
+   },
+   {
+    "id": "11738178",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.996,
+    "right": true
+   },
+   {
+    "id": "11709383",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9945,
+    "right": true
+   },
+   {
+    "id": "11767335",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.7834,
+    "right": true
+   },
+   {
+    "id": "11779130",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.896,
+    "right": true
+   },
+   {
+    "id": "11715561",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9781,
+    "right": true
+   },
+   {
+    "id": "11732428",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.4485,
+    "right": false
+   },
+   {
+    "id": "11721104",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "11757037",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.7064,
+    "right": true
+   },
+   {
+    "id": "11713625",
+    "gold": "Structure",
+    "label": "Engine",
+    "confidence": 0.6472,
+    "right": false
+   },
+   {
+    "id": "11751475",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.5948,
+    "right": false
+   },
+   {
+    "id": "11778635",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.5569,
+    "right": true
+   },
+   {
+    "id": "11711506",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.8613,
+    "right": true
+   },
+   {
+    "id": "11761947",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.994,
+    "right": true
+   },
+   {
+    "id": "11723742",
+    "gold": "Service brakes",
+    "label": "Power train",
+    "confidence": 0.5379,
+    "right": false
+   },
+   {
+    "id": "11774032",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.8781,
+    "right": true
+   },
+   {
+    "id": "11714586",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.4628,
+    "right": true
+   },
+   {
+    "id": "11726282",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.6088,
+    "right": true
+   },
+   {
+    "id": "11736442",
+    "gold": "Engine",
+    "label": "Electrical system",
+    "confidence": 0.5073,
+    "right": false
+   },
+   {
+    "id": "11739860",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9159,
+    "right": true
+   },
+   {
+    "id": "11762018",
+    "gold": "Service brakes",
+    "label": "Power train",
+    "confidence": 0.5065,
+    "right": false
+   },
+   {
+    "id": "11722494",
+    "gold": "Air bags",
+    "label": "Steering",
+    "confidence": 0.9446,
+    "right": false
+   },
+   {
+    "id": "11720273",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.8484,
+    "right": true
+   },
+   {
+    "id": "11755878",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9133,
+    "right": true
+   },
+   {
+    "id": "11758596",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9935,
+    "right": true
+   },
+   {
+    "id": "11780262",
+    "gold": "Steering",
+    "label": "Power train",
+    "confidence": 0.7265,
+    "right": false
+   },
+   {
+    "id": "11768996",
+    "gold": "Fuel/propulsion system",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.5529,
+    "right": true
+   },
+   {
+    "id": "11749584",
+    "gold": "Visibility/wiper",
+    "label": "Electrical system",
+    "confidence": 0.2713,
+    "right": false
+   },
+   {
+    "id": "11741262",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8488,
+    "right": true
+   },
+   {
+    "id": "11756542",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.6607,
+    "right": true
+   },
+   {
+    "id": "11746885",
+    "gold": "Structure",
+    "label": "Exterior lighting",
+    "confidence": 0.6784,
+    "right": false
+   },
+   {
+    "id": "11776073",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9951,
+    "right": true
+   },
+   {
+    "id": "11774448",
+    "gold": "Structure",
+    "label": "Exterior lighting",
+    "confidence": 0.7148,
+    "right": false
+   },
+   {
+    "id": "11771852",
+    "gold": "Structure",
+    "label": "Electrical system",
+    "confidence": 0.6654,
+    "right": false
+   },
+   {
+    "id": "11766005",
+    "gold": "Structure",
+    "label": "Back over prevention",
+    "confidence": 0.724,
+    "right": false
+   },
+   {
+    "id": "11709848",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.5451,
+    "right": true
+   },
+   {
+    "id": "11767528",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9569,
+    "right": true
+   },
+   {
+    "id": "11725122",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9793,
+    "right": true
+   },
+   {
+    "id": "11775667",
+    "gold": "Exterior lighting",
+    "label": "Electrical system",
+    "confidence": 0.837,
+    "right": false
+   },
+   {
+    "id": "11713444",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.9969,
+    "right": true
+   },
+   {
+    "id": "11727543",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.9756,
+    "right": true
+   },
+   {
+    "id": "11744862",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.4995,
+    "right": false
+   },
+   {
+    "id": "11750002",
+    "gold": "Visibility/wiper",
+    "label": "Structure",
+    "confidence": 0.7556,
+    "right": false
+   },
+   {
+    "id": "11725863",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.5094,
+    "right": true
+   },
+   {
+    "id": "11763390",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.8181,
+    "right": true
+   },
+   {
+    "id": "11716323",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9879,
+    "right": true
+   },
+   {
+    "id": "11726667",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9852,
+    "right": true
+   },
+   {
+    "id": "11738557",
+    "gold": "Visibility/wiper",
+    "label": "Structure",
+    "confidence": 0.7172,
+    "right": false
+   },
+   {
+    "id": "11738021",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.5501,
+    "right": true
+   },
+   {
+    "id": "11735244",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.7162,
+    "right": true
+   },
+   {
+    "id": "11760431",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.6094,
+    "right": true
+   },
+   {
+    "id": "11757467",
+    "gold": "Service brakes",
+    "label": "Electrical system",
+    "confidence": 0.8682,
+    "right": false
+   },
+   {
+    "id": "11719183",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.6178,
+    "right": true
+   },
+   {
+    "id": "11738769",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.9275,
+    "right": false
+   },
+   {
+    "id": "11709070",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.7556,
+    "right": false
+   },
+   {
+    "id": "11725236",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9507,
+    "right": true
+   },
+   {
+    "id": "11717778",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.6381,
+    "right": false
+   },
+   {
+    "id": "11722703",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9955,
+    "right": true
+   },
+   {
+    "id": "11722341",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.4172,
+    "right": true
+   },
+   {
+    "id": "11764434",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.991,
+    "right": true
+   },
+   {
+    "id": "11723542",
+    "gold": "Engine",
+    "label": "Power train",
+    "confidence": 0.6115,
+    "right": false
+   },
+   {
+    "id": "11726219",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.5375,
+    "right": true
+   },
+   {
+    "id": "11774117",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.4923,
+    "right": true
+   },
+   {
+    "id": "11767935",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.544,
+    "right": true
+   },
+   {
+    "id": "11711048",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.7551,
+    "right": false
+   },
+   {
+    "id": "11731415",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8787,
+    "right": true
+   },
+   {
+    "id": "11752053",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.9763,
+    "right": false
+   },
+   {
+    "id": "11769923",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.997,
+    "right": true
+   },
+   {
+    "id": "11716313",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.8099,
+    "right": true
+   },
+   {
+    "id": "11776682",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9921,
+    "right": true
+   },
+   {
+    "id": "11709541",
+    "gold": "Power train",
+    "label": "Engine",
+    "confidence": 0.9839,
+    "right": false
+   },
+   {
+    "id": "11756426",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9893,
+    "right": true
+   },
+   {
+    "id": "11775027",
+    "gold": "Electrical system",
+    "label": "Engine",
+    "confidence": 0.6526,
+    "right": false
+   },
+   {
+    "id": "11758367",
+    "gold": "Air bags",
+    "label": "Electrical system",
+    "confidence": 0.9381,
+    "right": false
+   },
+   {
+    "id": "11717761",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.4956,
+    "right": false
+   },
+   {
+    "id": "11748746",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.6847,
+    "right": true
+   },
+   {
+    "id": "11769617",
+    "gold": "Fuel/propulsion system",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.6231,
+    "right": true
+   },
+   {
+    "id": "11777792",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.892,
+    "right": true
+   },
+   {
+    "id": "11758766",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.961,
+    "right": true
+   },
+   {
+    "id": "11772122",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9576,
+    "right": true
+   },
+   {
+    "id": "11745870",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9595,
+    "right": true
+   },
+   {
+    "id": "11778235",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9905,
+    "right": true
+   },
+   {
+    "id": "11759725",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9965,
+    "right": true
+   },
+   {
+    "id": "11766505",
+    "gold": "Steering",
+    "label": "Electrical system",
+    "confidence": 0.8229,
+    "right": false
+   },
+   {
+    "id": "11761719",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.7681,
+    "right": true
+   },
+   {
+    "id": "11714030",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.7863,
+    "right": true
+   },
+   {
+    "id": "11755001",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.99,
+    "right": true
+   },
+   {
+    "id": "11731746",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.845,
+    "right": true
+   },
+   {
+    "id": "11754187",
+    "gold": "Electrical system",
+    "label": "Visibility/wiper",
+    "confidence": 0.6863,
+    "right": false
+   },
+   {
+    "id": "11714929",
+    "gold": "Air bags",
+    "label": "Engine",
+    "confidence": 0.7335,
+    "right": false
+   },
+   {
+    "id": "11733189",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.4978,
+    "right": true
+   },
+   {
+    "id": "11713114",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.8971,
+    "right": false
+   },
+   {
+    "id": "11739755",
+    "gold": "Structure",
+    "label": "Electrical system",
+    "confidence": 0.9941,
+    "right": false
+   },
+   {
+    "id": "11743988",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.832,
+    "right": true
+   },
+   {
+    "id": "11718757",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.5613,
+    "right": true
+   },
+   {
+    "id": "11777853",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.4828,
+    "right": true
+   },
+   {
+    "id": "11773213",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9903,
+    "right": true
+   },
+   {
+    "id": "11765194",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.474,
+    "right": true
+   },
+   {
+    "id": "11777083",
+    "gold": "Forward collision avoidance",
+    "label": "Back over prevention",
+    "confidence": 0.4585,
+    "right": false
+   },
+   {
+    "id": "11772328",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9004,
+    "right": true
+   },
+   {
+    "id": "11723136",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.7953,
+    "right": false
+   },
+   {
+    "id": "11748041",
+    "gold": "Back over prevention",
+    "label": "Visibility/wiper",
+    "confidence": 0.8018,
+    "right": false
+   },
+   {
+    "id": "11775297",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.492,
+    "right": true
+   },
+   {
+    "id": "11749376",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.6236,
+    "right": true
+   },
+   {
+    "id": "11743484",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.995,
+    "right": true
+   },
+   {
+    "id": "11726701",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9882,
+    "right": true
+   },
+   {
+    "id": "11714208",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.4593,
+    "right": true
+   },
+   {
+    "id": "11724968",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.9178,
+    "right": true
+   },
+   {
+    "id": "11713034",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.5575,
+    "right": true
+   },
+   {
+    "id": "11772491",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "11741355",
+    "gold": "Forward collision avoidance",
+    "label": "Steering",
+    "confidence": 0.7606,
+    "right": false
+   },
+   {
+    "id": "11745016",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.3314,
+    "right": true
+   },
+   {
+    "id": "11745572",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9879,
+    "right": true
+   },
+   {
+    "id": "11728039",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.7432,
+    "right": true
+   },
+   {
+    "id": "11778923",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.996,
+    "right": true
+   },
+   {
+    "id": "11717242",
+    "gold": "Electrical system",
+    "label": "Steering",
+    "confidence": 0.5558,
+    "right": false
+   },
+   {
+    "id": "11765239",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.985,
+    "right": true
+   },
+   {
+    "id": "11765673",
+    "gold": "Structure",
+    "label": "Power train",
+    "confidence": 0.5323,
+    "right": false
+   },
+   {
+    "id": "11766654",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.7104,
+    "right": true
+   },
+   {
+    "id": "11720474",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.4891,
+    "right": true
+   },
+   {
+    "id": "11777194",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.6612,
+    "right": true
+   },
+   {
+    "id": "11743817",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.8409,
+    "right": true
+   },
+   {
+    "id": "11748284",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9799,
+    "right": true
+   },
+   {
+    "id": "11757248",
+    "gold": "Forward collision avoidance",
+    "label": "Back over prevention",
+    "confidence": 0.7901,
+    "right": false
+   },
+   {
+    "id": "11717204",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9897,
+    "right": true
+   },
+   {
+    "id": "11723359",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9585,
+    "right": true
+   },
+   {
+    "id": "11745675",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.861,
+    "right": true
+   },
+   {
+    "id": "11772543",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.8729,
+    "right": true
+   },
+   {
+    "id": "11776405",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.925,
+    "right": true
+   },
+   {
+    "id": "11723471",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9965,
+    "right": true
+   },
+   {
+    "id": "11711443",
+    "gold": "Air bags",
+    "label": "Electrical system",
+    "confidence": 0.8834,
+    "right": false
+   },
+   {
+    "id": "11711619",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9617,
+    "right": true
+   },
+   {
+    "id": "11729191",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9951,
+    "right": true
+   },
+   {
+    "id": "11728423",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.6361,
+    "right": true
+   },
+   {
+    "id": "11762747",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.4362,
+    "right": true
+   },
+   {
+    "id": "11756575",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.5083,
+    "right": false
+   },
+   {
+    "id": "11768145",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.715,
+    "right": true
+   },
+   {
+    "id": "11739376",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8791,
+    "right": true
+   },
+   {
+    "id": "11747075",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9915,
+    "right": true
+   },
+   {
+    "id": "11759265",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.827,
+    "right": true
+   },
+   {
+    "id": "11734314",
+    "gold": "Back over prevention",
+    "label": "Visibility/wiper",
+    "confidence": 0.6664,
+    "right": false
+   },
+   {
+    "id": "11717343",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8412,
+    "right": true
+   },
+   {
+    "id": "11731025",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.6852,
+    "right": false
+   },
+   {
+    "id": "11772265",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "11723971",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9299,
+    "right": true
+   },
+   {
+    "id": "11766112",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.4243,
+    "right": true
+   },
+   {
+    "id": "11752122",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.4914,
+    "right": true
+   },
+   {
+    "id": "11727230",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.5433,
+    "right": true
+   },
+   {
+    "id": "11717332",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9167,
+    "right": true
+   },
+   {
+    "id": "11723638",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.7644,
+    "right": true
+   },
+   {
+    "id": "11772468",
+    "gold": "Service brakes",
+    "label": "Power train",
+    "confidence": 0.5019,
+    "right": false
+   },
+   {
+    "id": "11774242",
+    "gold": "Steering",
+    "label": "Structure",
+    "confidence": 0.8378,
+    "right": false
+   },
+   {
+    "id": "11757180",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9744,
+    "right": true
+   },
+   {
+    "id": "11721129",
+    "gold": "Back over prevention",
+    "label": "Visibility/wiper",
+    "confidence": 0.606,
+    "right": false
+   },
+   {
+    "id": "11772153",
+    "gold": "Electrical system",
+    "label": "Engine",
+    "confidence": 0.6137,
+    "right": false
+   },
+   {
+    "id": "11769146",
+    "gold": "Visibility/wiper",
+    "label": "Structure",
+    "confidence": 0.7465,
+    "right": false
+   },
+   {
+    "id": "11723596",
+    "gold": "Back over prevention",
+    "label": "Visibility/wiper",
+    "confidence": 0.742,
+    "right": false
+   },
+   {
+    "id": "11736617",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8363,
+    "right": true
+   },
+   {
+    "id": "11728314",
+    "gold": "Forward collision avoidance",
+    "label": "Back over prevention",
+    "confidence": 0.4886,
+    "right": false
+   },
+   {
+    "id": "11774379",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.987,
+    "right": true
+   },
+   {
+    "id": "11733045",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.4865,
+    "right": true
+   },
+   {
+    "id": "11715663",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.5441,
+    "right": true
+   },
+   {
+    "id": "11768586",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9858,
+    "right": true
+   },
+   {
+    "id": "11723297",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9984,
+    "right": true
+   },
+   {
+    "id": "11730979",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8893,
+    "right": true
+   },
+   {
+    "id": "11719209",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9578,
+    "right": true
+   },
+   {
+    "id": "11719131",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9916,
+    "right": true
+   },
+   {
+    "id": "11749111",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.7388,
+    "right": true
+   },
+   {
+    "id": "11733775",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.8865,
+    "right": true
+   },
+   {
+    "id": "11709079",
+    "gold": "Service brakes",
+    "label": "Engine",
+    "confidence": 0.562,
+    "right": false
+   },
+   {
+    "id": "11755917",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9951,
+    "right": true
+   },
+   {
+    "id": "11736635",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.8394,
+    "right": true
+   },
+   {
+    "id": "11735124",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.3811,
+    "right": true
+   },
+   {
+    "id": "11760694",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9988,
+    "right": true
+   },
+   {
+    "id": "11773649",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "11721840",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8939,
+    "right": true
+   },
+   {
+    "id": "11732090",
+    "gold": "Forward collision avoidance",
+    "label": "Service brakes",
+    "confidence": 0.3791,
+    "right": false
+   },
+   {
+    "id": "11765120",
+    "gold": "Visibility/wiper",
+    "label": "Exterior lighting",
+    "confidence": 0.6336,
+    "right": false
+   },
+   {
+    "id": "11776423",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9918,
+    "right": true
+   },
+   {
+    "id": "11759634",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.7728,
+    "right": true
+   },
+   {
+    "id": "11774374",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.5197,
+    "right": false
+   },
+   {
+    "id": "11728933",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.996,
+    "right": true
+   },
+   {
+    "id": "11739805",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "11756214",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.6576,
+    "right": true
+   },
+   {
+    "id": "11769921",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.8976,
+    "right": true
+   },
+   {
+    "id": "11731085",
+    "gold": "Back over prevention",
+    "label": "Electrical system",
+    "confidence": 0.9662,
+    "right": false
+   },
+   {
+    "id": "11745851",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.9736,
+    "right": true
+   },
+   {
+    "id": "11752015",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.7213,
+    "right": false
+   },
+   {
+    "id": "11732818",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.9284,
+    "right": true
+   },
+   {
+    "id": "11736743",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "11715122",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.5856,
+    "right": false
+   },
+   {
+    "id": "11742723",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9971,
+    "right": true
+   },
+   {
+    "id": "11719406",
+    "gold": "Forward collision avoidance",
+    "label": "Forward collision avoidance",
+    "confidence": 0.9152,
+    "right": true
+   },
+   {
+    "id": "11716664",
+    "gold": "Electrical system",
+    "label": "Electrical system",
+    "confidence": 0.8822,
+    "right": true
+   },
+   {
+    "id": "11713969",
+    "gold": "Power train",
+    "label": "Electrical system",
+    "confidence": 0.993,
+    "right": false
+   },
+   {
+    "id": "11724473",
+    "gold": "Visibility/wiper",
+    "label": "Visibility/wiper",
+    "confidence": 0.9619,
+    "right": true
+   },
+   {
+    "id": "11778428",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.8477,
+    "right": true
+   },
+   {
+    "id": "11767721",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.7599,
+    "right": true
+   },
+   {
+    "id": "11746907",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.716,
+    "right": true
+   },
+   {
+    "id": "11750814",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.909,
+    "right": false
+   },
+   {
+    "id": "11773382",
+    "gold": "Fuel/propulsion system",
+    "label": "Engine",
+    "confidence": 0.8593,
+    "right": false
+   },
+   {
+    "id": "11716033",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.6957,
+    "right": true
+   },
+   {
+    "id": "11775578",
+    "gold": "Fuel/propulsion system",
+    "label": "Electrical system",
+    "confidence": 0.4396,
+    "right": false
+   },
+   {
+    "id": "11746532",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.9958,
+    "right": true
+   },
+   {
+    "id": "11709491",
+    "gold": "Back over prevention",
+    "label": "Visibility/wiper",
+    "confidence": 0.9882,
+    "right": false
+   },
+   {
+    "id": "11771094",
+    "gold": "Forward collision avoidance",
+    "label": "Visibility/wiper",
+    "confidence": 0.5361,
+    "right": false
+   },
+   {
+    "id": "11758647",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9924,
+    "right": true
+   },
+   {
+    "id": "11722951",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9951,
+    "right": true
+   },
+   {
+    "id": "11779434",
+    "gold": "Back over prevention",
+    "label": "Back over prevention",
+    "confidence": 0.9859,
+    "right": true
+   },
+   {
+    "id": "11746755",
+    "gold": "Exterior lighting",
+    "label": "Exterior lighting",
+    "confidence": 0.7222,
+    "right": true
+   },
+   {
+    "id": "11718409",
+    "gold": "Electrical system",
+    "label": "Power train",
+    "confidence": 0.4436,
+    "right": false
+   },
+   {
+    "id": "11757382",
+    "gold": "Forward collision avoidance",
+    "label": "Electrical system",
+    "confidence": 0.7601,
+    "right": false
+   },
+   {
+    "id": "11758207",
+    "gold": "Fuel/propulsion system",
+    "label": "Fuel/propulsion system",
+    "confidence": 0.3955,
+    "right": true
+   },
+   {
+    "id": "11723498",
+    "gold": "Steering",
+    "label": "Steering",
+    "confidence": 0.538,
+    "right": true
+   },
+   {
+    "id": "11728408",
+    "gold": "Service brakes",
+    "label": "Service brakes",
+    "confidence": 0.2634,
+    "right": true
+   },
+   {
+    "id": "11767970",
+    "gold": "Structure",
+    "label": "Structure",
+    "confidence": 0.7893,
+    "right": true
+   },
+   {
+    "id": "11710277",
+    "gold": "Power train",
+    "label": "Power train",
+    "confidence": 0.8128,
+    "right": true
+   },
+   {
+    "id": "11757267",
+    "gold": "Engine",
+    "label": "Engine",
+    "confidence": 0.9956,
+    "right": true
+   },
+   {
+    "id": "11739062",
+    "gold": "Air bags",
+    "label": "Air bags",
+    "confidence": 0.9642,
+    "right": true
+   },
+   {
+    "id": "11710000",
+    "gold": "Exterior lighting",
+    "label": "Electrical system",
+    "confidence": 0.6114,
+    "right": false
+   }
+  ],
+  "what": "the same request with label names only"
+ },
+ "seconds": 75.7
+}

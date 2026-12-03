@@ -1,0 +1,663 @@
+{
+ "slug": "extract-recall-notices",
+ "built": "2026-12-02T20:45:02Z",
+ "seconds": 1.4,
+ "recipe_sha": "83a811593868bc48",
+ "data_sha": "5a3b4a44b614cfde",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 18,
+ "prompt_tokens": 5774,
+ "completion_tokens": 698,
+ "seconds_per_request": 0.444,
+ "checks": [
+  {
+   "what": "the first notice's record is FDA's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "check it prints 'right' for every field",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "every notice: each row says 'right' or 'WRONG' as its record is",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "validate: the count printed is the count of records the rules pass",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "measure it: the numbers printed are the records' (17 of 17 complete; {'firm_city': 17, 'firm_state': 17, 'firm_zip_code': 17, 'quantity': 17, 'fda_classification': 17})",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "the data": "- firm_city (string): City of the recalling firm\n- firm_state (string): US state of the recalling firm, as written in the report\n- firm_zip_code (string): Five-digit ZIP code of the recalling firm\n- quantity (integer): Number of units recalled, as a number without the unit\n- fda_classification (string): FDA recall classification: Class I, Class II or Class III",
+  "the request": "Product: ESTRADIOL, 37.5 mg, 1 Sterile Pellet, Asteria Health 432 Industrial Ln, Birmingham, AL 35211, NDC: 79559-3037-32.\nCode information: Lot#: 253000125, Exp. 06/09/2026.\nReason for recall: Presence of Foreign substance - potential presence of metal particulate matter\nQuantity: 715 pellets\nDistribution: Nationwide in the USA\n\n{\n  \"firm_city\": \"Birmingham\",\n  \"firm_state\": \"AL\",\n  \"firm_zip_code\": \"35211\",\n  \"quantity\": 715,\n  \"fda_classification\": null\n}",
+  "check it": "firm_city           'Birmingham'  right\nfirm_state          'AL'          right\nfirm_zip_code       '35211'       right\nquantity            715           right\nfda_classification  None          right",
+  "every notice, eight at a time": "D-0315-2026  Birmingham, AL 35211               715  None  right\nH-1096-2026  Raleigh, NC 27606               41,159  None  right\nH-0802-2026  Chandler, AZ 85225                 127  None  right\nH-0642-2026  Brooklyn, NY 11237                 595  None  right\nH-1262-2026  Ravenna, OH 44266                  249  None  right\nD-0542-2026  Warren, NJ 07059               285,330  None  right\nD-0751-2026  Columbia, MO 65202              24,608  None  right\nH-1277-2026  Santa Rosa, CA 95404             3,486  None  right\nD-0160-2027  Dallas, TX 75227                12,028  None  right\nH-0536-2026  Portage, WI 53901              263,440  None  right\nH-1104-2026  Raleigh, NC 27606                9,932  None  right\nH-0804-2026  Chandler, AZ 85225                  25  None  right\nD-0795-2026  SHIRLEY, NY 11967               89,775  None  right\nD-0306-2026  East Brunswick, NJ 08816        60,000  None  right\nH-0535-2026  Portage, WI 53901                7,840  None  right\nH-0611-2026  Omaha, Nebraska 68107              370  None  right\nH-1237-2026  Beloit, WI 53511                 6,970  None  right\n17 notices in 1.1 s",
+  "validate before you store": "16 of 17 records pass every rule",
+  "measure it": "17 of 17 notices with every field right\nfirm_city           17 of 17\nfirm_state          17 of 17\nfirm_zip_code       17 of 17\nquantity            17 of 17\nfda_classification  17 of 17"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.329,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Birmingham\", \"firm_state\": \"AL\", \"firm_zip_code\": \"35211\", \"quantity\": 715, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 271,
+    "total_tokens": 309
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"firm_city\": \"Birmingham\", \"firm_state\": \"AL\", \"firm_zip_code\": \"35211\", \"quantity\": 715, \"fda_classification\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 38,
+     "prompt_tokens": 271,
+     "total_tokens": 309
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from product recall reports. For each document the user sends, give these fields.\n\nFields:\n- firm_city (string): City of the recalling firm\n- firm_state (string): US state of the recalling firm, as written in the report\n- firm_zip_code (string): Five-digit ZIP code of the recalling firm\n- quantity (integer): Number of units recalled, as a number without the unit\n- fda_classification (string): FDA recall classification: Class I, Class II or Class III\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "Product: ESTRADIOL, 37.5 mg, 1 Sterile Pellet, Asteria Health 432 Industrial Ln, Birmingham, AL 35211, NDC: 79559-3037-32.\nCode information: Lot#: 253000125, Exp. 06/09/2026.\nReason for recall: Presence of Foreign substance - potential presence of metal particulate matter\nQuantity: 715 pellets\nDistribution: Nationwide in the USA"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "firm_city": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "firm_state": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "firm_zip_code": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "quantity": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "fda_classification": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "firm_city",
+        "firm_state",
+        "firm_zip_code",
+        "quantity",
+        "fda_classification"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "ce34b4f110d49f35",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.392,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Birmingham\", \"firm_state\": \"AL\", \"firm_zip_code\": \"35211\", \"quantity\": 715, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 271,
+    "total_tokens": 309
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"firm_city\": \"Birmingham\", \"firm_state\": \"AL\", \"firm_zip_code\": \"35211\", \"quantity\": 715, \"fda_classification\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 38,
+     "prompt_tokens": 271,
+     "total_tokens": 309
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from product recall reports. For each document the user sends, give these fields.\n\nFields:\n- firm_city (string): City of the recalling firm\n- firm_state (string): US state of the recalling firm, as written in the report\n- firm_zip_code (string): Five-digit ZIP code of the recalling firm\n- quantity (integer): Number of units recalled, as a number without the unit\n- fda_classification (string): FDA recall classification: Class I, Class II or Class III\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "Product: ESTRADIOL, 37.5 mg, 1 Sterile Pellet, Asteria Health 432 Industrial Ln, Birmingham, AL 35211, NDC: 79559-3037-32.\nCode information: Lot#: 253000125, Exp. 06/09/2026.\nReason for recall: Presence of Foreign substance - potential presence of metal particulate matter\nQuantity: 715 pellets\nDistribution: Nationwide in the USA"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "firm_city": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "firm_state": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "firm_zip_code": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "quantity": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "fda_classification": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "firm_city",
+        "firm_state",
+        "firm_zip_code",
+        "quantity",
+        "fda_classification"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "ce34b4f110d49f35",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.47,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Brooklyn\", \"firm_state\": \"NY\", \"firm_zip_code\": \"11237\", \"quantity\": 595, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 379,
+    "total_tokens": 417
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "b35a2e57b8c8891e",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.477,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Ravenna\", \"firm_state\": \"OH\", \"firm_zip_code\": \"44266\", \"quantity\": 249, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 311,
+    "total_tokens": 350
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "cc9b808673e353be",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.487,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Chandler\", \"firm_state\": \"AZ\", \"firm_zip_code\": \"85225\", \"quantity\": 127, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 304,
+    "total_tokens": 342
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "37d062b5bb146ffc",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.494,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Raleigh\", \"firm_state\": \"NC\", \"firm_zip_code\": \"27606\", \"quantity\": 41159, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 392,
+    "total_tokens": 431
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "7c808865497ebb08",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.533,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Columbia\", \"firm_state\": \"MO\", \"firm_zip_code\": \"65202\", \"quantity\": 24608, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 343,
+    "total_tokens": 382
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "bbea120fc264be52",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.534,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Santa Rosa\", \"firm_state\": \"CA\", \"firm_zip_code\": \"95404\", \"quantity\": 3486, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 428,
+    "total_tokens": 467
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "074cb3171d70dedc",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.541,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Warren\", \"firm_state\": \"NJ\", \"firm_zip_code\": \"07059\", \"quantity\": 285330, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 303,
+    "total_tokens": 342
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "cb3de54d8792f03c",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.415,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Dallas\", \"firm_state\": \"TX\", \"firm_zip_code\": \"75227\", \"quantity\": 12028, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 330,
+    "total_tokens": 368
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "4817bc620659f469",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.457,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Portage\", \"firm_state\": \"WI\", \"firm_zip_code\": \"53901\", \"quantity\": 263440, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 259,
+    "total_tokens": 298
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "174416b3185ec457",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.4,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"East Brunswick\", \"firm_state\": \"NJ\", \"firm_zip_code\": \"08816\", \"quantity\": 60000, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 324,
+    "total_tokens": 363
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "42b61ba7d7fe369d",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.45,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Chandler\", \"firm_state\": \"AZ\", \"firm_zip_code\": \"85225\", \"quantity\": 25, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 312,
+    "total_tokens": 350
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "c726165d03c4a66a",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.451,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"SHIRLEY\", \"firm_state\": \"NY\", \"firm_zip_code\": \"11967\", \"quantity\": 89775, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 334,
+    "total_tokens": 374
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "6daa25e558bb6151",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.401,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Omaha\", \"firm_state\": \"Nebraska\", \"firm_zip_code\": \"68107\", \"quantity\": 370, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 309,
+    "total_tokens": 348
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "869695a72e1445a4",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.412,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Portage\", \"firm_state\": \"WI\", \"firm_zip_code\": \"53901\", \"quantity\": 7840, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 266,
+    "total_tokens": 305
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "05c91a3e31e67f4c",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.477,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Raleigh\", \"firm_state\": \"NC\", \"firm_zip_code\": \"27606\", \"quantity\": 9932, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 342,
+    "total_tokens": 381
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "049368f28cdd6271",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "every notice, eight at a time",
+   "seconds": 0.266,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"firm_city\": \"Beloit\", \"firm_state\": \"WI\", \"firm_zip_code\": \"53511\", \"quantity\": 6970, \"fda_classification\": null}",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 296,
+    "total_tokens": 336
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "89f94d74a09a277d",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

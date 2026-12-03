@@ -1,0 +1,5674 @@
+{
+ "slug": "classify-voice-commands",
+ "task": "massive_intent",
+ "question": "Which intent does this voice-assistant command express?",
+ "labels": [
+  "add calendar event or reminder",
+  "ask date or time",
+  "check calendar",
+  "check email",
+  "check weather",
+  "chit-chat or odd request",
+  "factual question",
+  "find recipe",
+  "get news",
+  "play music",
+  "post on social media",
+  "send email"
+ ],
+ "descriptions": null,
+ "measured": "2026-12-02T20:23:10Z",
+ "recipe": {
+  "all": {
+   "n": 250,
+   "right": 196,
+   "accuracy": 78.4
+  },
+  "at_least": {
+   "0.5": {
+    "n": 229,
+    "right": 190,
+    "accuracy": 83.0,
+    "kept": 91.6
+   },
+   "0.7": {
+    "n": 201,
+    "right": 177,
+    "accuracy": 88.1,
+    "kept": 80.4
+   },
+   "0.8": {
+    "n": 176,
+    "right": 159,
+    "accuracy": 90.3,
+    "kept": 70.4
+   },
+   "0.9": {
+    "n": 143,
+    "right": 133,
+    "accuracy": 93.0,
+    "kept": 57.2
+   },
+   "0.95": {
+    "n": 115,
+    "right": 109,
+    "accuracy": 94.8,
+    "kept": 46.0
+   },
+   "0.99": {
+    "n": 73,
+    "right": 72,
+    "accuracy": 98.6,
+    "kept": 29.2
+   }
+  },
+  "by_label": {
+   "add calendar event or reminder": {
+    "n": 27,
+    "right": 23,
+    "accuracy": 85.2
+   },
+   "ask date or time": {
+    "n": 20,
+    "right": 18,
+    "accuracy": 90.0
+   },
+   "check calendar": {
+    "n": 20,
+    "right": 10,
+    "accuracy": 50.0
+   },
+   "check email": {
+    "n": 20,
+    "right": 18,
+    "accuracy": 90.0
+   },
+   "check weather": {
+    "n": 20,
+    "right": 17,
+    "accuracy": 85.0
+   },
+   "chit-chat or odd request": {
+    "n": 21,
+    "right": 14,
+    "accuracy": 66.7
+   },
+   "factual question": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   },
+   "find recipe": {
+    "n": 20,
+    "right": 15,
+    "accuracy": 75.0
+   },
+   "get news": {
+    "n": 20,
+    "right": 19,
+    "accuracy": 95.0
+   },
+   "play music": {
+    "n": 22,
+    "right": 18,
+    "accuracy": 81.8
+   },
+   "post on social media": {
+    "n": 20,
+    "right": 13,
+    "accuracy": 65.0
+   },
+   "send email": {
+    "n": 20,
+    "right": 17,
+    "accuracy": 85.0
+   }
+  },
+  "said_instead": [
+   [
+    "check calendar",
+    "ask date or time",
+    7
+   ],
+   [
+    "play music",
+    "chit-chat or odd request",
+    4
+   ],
+   [
+    "factual question",
+    "ask date or time",
+    3
+   ],
+   [
+    "chit-chat or odd request",
+    "find recipe",
+    3
+   ],
+   [
+    "post on social media",
+    "send email",
+    3
+   ],
+   [
+    "add calendar event or reminder",
+    "check calendar",
+    3
+   ],
+   [
+    "find recipe",
+    "ask date or time",
+    2
+   ],
+   [
+    "factual question",
+    "chit-chat or odd request",
+    2
+   ],
+   [
+    "send email",
+    "check email",
+    2
+   ],
+   [
+    "ask date or time",
+    "check calendar",
+    2
+   ],
+   [
+    "check calendar",
+    "get news",
+    2
+   ],
+   [
+    "post on social media",
+    "chit-chat or odd request",
+    2
+   ]
+  ],
+  "answers": [
+   {
+    "id": "3546",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9975,
+    "right": true
+   },
+   {
+    "id": "17052",
+    "gold": "check email",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9425,
+    "right": false
+   },
+   {
+    "id": "10023",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9396,
+    "right": true
+   },
+   {
+    "id": "360",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9825,
+    "right": true
+   },
+   {
+    "id": "4119",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.7636,
+    "right": true
+   },
+   {
+    "id": "14033",
+    "gold": "factual question",
+    "label": "ask date or time",
+    "confidence": 0.6384,
+    "right": false
+   },
+   {
+    "id": "13636",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.5443,
+    "right": true
+   },
+   {
+    "id": "9966",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9628,
+    "right": true
+   },
+   {
+    "id": "6785",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.4635,
+    "right": false
+   },
+   {
+    "id": "2545",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9976,
+    "right": true
+   },
+   {
+    "id": "14440",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9875,
+    "right": true
+   },
+   {
+    "id": "16089",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9962,
+    "right": true
+   },
+   {
+    "id": "7100",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.8941,
+    "right": true
+   },
+   {
+    "id": "15275",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9963,
+    "right": true
+   },
+   {
+    "id": "15647",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9838,
+    "right": true
+   },
+   {
+    "id": "9918",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9757,
+    "right": true
+   },
+   {
+    "id": "3214",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9426,
+    "right": true
+   },
+   {
+    "id": "2605",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "6596",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.8437,
+    "right": true
+   },
+   {
+    "id": "6663",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.7086,
+    "right": true
+   },
+   {
+    "id": "12951",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.8894,
+    "right": true
+   },
+   {
+    "id": "14545",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.4573,
+    "right": true
+   },
+   {
+    "id": "13854",
+    "gold": "factual question",
+    "label": "ask date or time",
+    "confidence": 0.814,
+    "right": false
+   },
+   {
+    "id": "16248",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9963,
+    "right": true
+   },
+   {
+    "id": "2824",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.8599,
+    "right": true
+   },
+   {
+    "id": "8466",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9317,
+    "right": true
+   },
+   {
+    "id": "7693",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.8437,
+    "right": true
+   },
+   {
+    "id": "8320",
+    "gold": "chit-chat or odd request",
+    "label": "get news",
+    "confidence": 0.5643,
+    "right": false
+   },
+   {
+    "id": "1513",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9969,
+    "right": true
+   },
+   {
+    "id": "15587",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9866,
+    "right": true
+   },
+   {
+    "id": "6370",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.8657,
+    "right": true
+   },
+   {
+    "id": "3586",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9973,
+    "right": true
+   },
+   {
+    "id": "15845",
+    "gold": "send email",
+    "label": "chit-chat or odd request",
+    "confidence": 0.8909,
+    "right": false
+   },
+   {
+    "id": "16401",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9883,
+    "right": true
+   },
+   {
+    "id": "9156",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9903,
+    "right": true
+   },
+   {
+    "id": "15933",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.995,
+    "right": true
+   },
+   {
+    "id": "7971",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.997,
+    "right": true
+   },
+   {
+    "id": "7397",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9483,
+    "right": true
+   },
+   {
+    "id": "14967",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.967,
+    "right": true
+   },
+   {
+    "id": "13188",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.826,
+    "right": true
+   },
+   {
+    "id": "16145",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.892,
+    "right": true
+   },
+   {
+    "id": "16385",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9454,
+    "right": true
+   },
+   {
+    "id": "9923",
+    "gold": "find recipe",
+    "label": "ask date or time",
+    "confidence": 0.4482,
+    "right": false
+   },
+   {
+    "id": "279",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9584,
+    "right": true
+   },
+   {
+    "id": "5721",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9969,
+    "right": true
+   },
+   {
+    "id": "614",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9975,
+    "right": true
+   },
+   {
+    "id": "7718",
+    "gold": "add calendar event or reminder",
+    "label": "send email",
+    "confidence": 0.5451,
+    "right": false
+   },
+   {
+    "id": "3507",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9952,
+    "right": true
+   },
+   {
+    "id": "6438",
+    "gold": "chit-chat or odd request",
+    "label": "find recipe",
+    "confidence": 0.6301,
+    "right": false
+   },
+   {
+    "id": "8730",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "15721",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9975,
+    "right": true
+   },
+   {
+    "id": "4477",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "8767",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.7495,
+    "right": true
+   },
+   {
+    "id": "10217",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "7879",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.6861,
+    "right": true
+   },
+   {
+    "id": "3995",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.6378,
+    "right": true
+   },
+   {
+    "id": "10072",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9258,
+    "right": true
+   },
+   {
+    "id": "13616",
+    "gold": "factual question",
+    "label": "chit-chat or odd request",
+    "confidence": 0.5557,
+    "right": false
+   },
+   {
+    "id": "16593",
+    "gold": "send email",
+    "label": "check email",
+    "confidence": 0.4875,
+    "right": false
+   },
+   {
+    "id": "13297",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.7845,
+    "right": true
+   },
+   {
+    "id": "16162",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.8511,
+    "right": true
+   },
+   {
+    "id": "5297",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9985,
+    "right": true
+   },
+   {
+    "id": "13154",
+    "gold": "factual question",
+    "label": "ask date or time",
+    "confidence": 0.378,
+    "right": false
+   },
+   {
+    "id": "15998",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "7449",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.8009,
+    "right": true
+   },
+   {
+    "id": "7596",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.7204,
+    "right": true
+   },
+   {
+    "id": "5118",
+    "gold": "play music",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9855,
+    "right": false
+   },
+   {
+    "id": "4312",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9979,
+    "right": true
+   },
+   {
+    "id": "13926",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.5121,
+    "right": true
+   },
+   {
+    "id": "5997",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9584,
+    "right": true
+   },
+   {
+    "id": "14648",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "15841",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "3605",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9952,
+    "right": true
+   },
+   {
+    "id": "15598",
+    "gold": "post on social media",
+    "label": "check email",
+    "confidence": 0.4076,
+    "right": false
+   },
+   {
+    "id": "6293",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9901,
+    "right": true
+   },
+   {
+    "id": "2146",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.3198,
+    "right": true
+   },
+   {
+    "id": "8667",
+    "gold": "check calendar",
+    "label": "check email",
+    "confidence": 0.4694,
+    "right": false
+   },
+   {
+    "id": "15610",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9988,
+    "right": true
+   },
+   {
+    "id": "7257",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9969,
+    "right": true
+   },
+   {
+    "id": "12999",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.603,
+    "right": true
+   },
+   {
+    "id": "1294",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9984,
+    "right": true
+   },
+   {
+    "id": "2840",
+    "gold": "ask date or time",
+    "label": "check calendar",
+    "confidence": 0.7038,
+    "right": false
+   },
+   {
+    "id": "6045",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.7751,
+    "right": true
+   },
+   {
+    "id": "397",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "6411",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9878,
+    "right": true
+   },
+   {
+    "id": "15995",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9993,
+    "right": true
+   },
+   {
+    "id": "17143",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "2887",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9165,
+    "right": true
+   },
+   {
+    "id": "407",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "4710",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.7273,
+    "right": true
+   },
+   {
+    "id": "15904",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "8260",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9624,
+    "right": true
+   },
+   {
+    "id": "3212",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9834,
+    "right": true
+   },
+   {
+    "id": "4336",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9518,
+    "right": true
+   },
+   {
+    "id": "6568",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.6674,
+    "right": true
+   },
+   {
+    "id": "15789",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9097,
+    "right": true
+   },
+   {
+    "id": "16419",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "15358",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.7048,
+    "right": true
+   },
+   {
+    "id": "1636",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9988,
+    "right": true
+   },
+   {
+    "id": "9942",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9046,
+    "right": true
+   },
+   {
+    "id": "4152",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9975,
+    "right": true
+   },
+   {
+    "id": "8916",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.4832,
+    "right": false
+   },
+   {
+    "id": "17144",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "10182",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.8584,
+    "right": true
+   },
+   {
+    "id": "15359",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.7764,
+    "right": true
+   },
+   {
+    "id": "16318",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.8145,
+    "right": true
+   },
+   {
+    "id": "7467",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.9759,
+    "right": false
+   },
+   {
+    "id": "16559",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9621,
+    "right": true
+   },
+   {
+    "id": "8129",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.8672,
+    "right": true
+   },
+   {
+    "id": "13464",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9416,
+    "right": true
+   },
+   {
+    "id": "10107",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "6593",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.7218,
+    "right": true
+   },
+   {
+    "id": "6856",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "424",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9964,
+    "right": true
+   },
+   {
+    "id": "16413",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.8965,
+    "right": true
+   },
+   {
+    "id": "6992",
+    "gold": "check calendar",
+    "label": "get news",
+    "confidence": 0.6466,
+    "right": false
+   },
+   {
+    "id": "16791",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9908,
+    "right": true
+   },
+   {
+    "id": "3426",
+    "gold": "check weather",
+    "label": "factual question",
+    "confidence": 0.7707,
+    "right": false
+   },
+   {
+    "id": "17142",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9929,
+    "right": true
+   },
+   {
+    "id": "1404",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9949,
+    "right": true
+   },
+   {
+    "id": "13197",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.8615,
+    "right": true
+   },
+   {
+    "id": "6220",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.4744,
+    "right": true
+   },
+   {
+    "id": "3911",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.6699,
+    "right": true
+   },
+   {
+    "id": "3714",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "9941",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9921,
+    "right": true
+   },
+   {
+    "id": "8294",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9946,
+    "right": true
+   },
+   {
+    "id": "5671",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.8933,
+    "right": true
+   },
+   {
+    "id": "15708",
+    "gold": "post on social media",
+    "label": "send email",
+    "confidence": 0.7703,
+    "right": false
+   },
+   {
+    "id": "15651",
+    "gold": "post on social media",
+    "label": "send email",
+    "confidence": 0.9975,
+    "right": false
+   },
+   {
+    "id": "6496",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.7229,
+    "right": true
+   },
+   {
+    "id": "15700",
+    "gold": "post on social media",
+    "label": "get news",
+    "confidence": 0.4267,
+    "right": false
+   },
+   {
+    "id": "4933",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9916,
+    "right": true
+   },
+   {
+    "id": "5703",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9641,
+    "right": true
+   },
+   {
+    "id": "16029",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "13516",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.7685,
+    "right": true
+   },
+   {
+    "id": "7380",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.7609,
+    "right": true
+   },
+   {
+    "id": "3091",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9094,
+    "right": true
+   },
+   {
+    "id": "13150",
+    "gold": "chit-chat or odd request",
+    "label": "find recipe",
+    "confidence": 0.9182,
+    "right": false
+   },
+   {
+    "id": "13400",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.7917,
+    "right": true
+   },
+   {
+    "id": "7004",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "13067",
+    "gold": "chit-chat or odd request",
+    "label": "find recipe",
+    "confidence": 0.6533,
+    "right": false
+   },
+   {
+    "id": "4400",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9927,
+    "right": true
+   },
+   {
+    "id": "7477",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9845,
+    "right": true
+   },
+   {
+    "id": "8336",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.8667,
+    "right": false
+   },
+   {
+    "id": "17147",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9433,
+    "right": true
+   },
+   {
+    "id": "15825",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.716,
+    "right": true
+   },
+   {
+    "id": "1870",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.855,
+    "right": true
+   },
+   {
+    "id": "9971",
+    "gold": "find recipe",
+    "label": "factual question",
+    "confidence": 0.8534,
+    "right": false
+   },
+   {
+    "id": "14917",
+    "gold": "factual question",
+    "label": "get news",
+    "confidence": 0.7341,
+    "right": false
+   },
+   {
+    "id": "2931",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9866,
+    "right": true
+   },
+   {
+    "id": "15231",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9965,
+    "right": true
+   },
+   {
+    "id": "15444",
+    "gold": "post on social media",
+    "label": "chit-chat or odd request",
+    "confidence": 0.8861,
+    "right": false
+   },
+   {
+    "id": "299",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9985,
+    "right": true
+   },
+   {
+    "id": "5339",
+    "gold": "check weather",
+    "label": "chit-chat or odd request",
+    "confidence": 0.4899,
+    "right": false
+   },
+   {
+    "id": "15553",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.7198,
+    "right": true
+   },
+   {
+    "id": "7194",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.874,
+    "right": true
+   },
+   {
+    "id": "2717",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.6173,
+    "right": true
+   },
+   {
+    "id": "9977",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9545,
+    "right": true
+   },
+   {
+    "id": "16356",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.6531,
+    "right": true
+   },
+   {
+    "id": "17123",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9397,
+    "right": true
+   },
+   {
+    "id": "4589",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9835,
+    "right": true
+   },
+   {
+    "id": "13115",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9824,
+    "right": true
+   },
+   {
+    "id": "9043",
+    "gold": "add calendar event or reminder",
+    "label": "check calendar",
+    "confidence": 0.9898,
+    "right": false
+   },
+   {
+    "id": "5919",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9571,
+    "right": true
+   },
+   {
+    "id": "7613",
+    "gold": "check calendar",
+    "label": "get news",
+    "confidence": 0.3951,
+    "right": false
+   },
+   {
+    "id": "15472",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9989,
+    "right": true
+   },
+   {
+    "id": "16131",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9029,
+    "right": true
+   },
+   {
+    "id": "16271",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9446,
+    "right": true
+   },
+   {
+    "id": "7185",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.949,
+    "right": false
+   },
+   {
+    "id": "4449",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9819,
+    "right": true
+   },
+   {
+    "id": "1144",
+    "gold": "play music",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9058,
+    "right": false
+   },
+   {
+    "id": "10197",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "3967",
+    "gold": "play music",
+    "label": "chit-chat or odd request",
+    "confidence": 0.7618,
+    "right": false
+   },
+   {
+    "id": "1467",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.998,
+    "right": true
+   },
+   {
+    "id": "7098",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9852,
+    "right": true
+   },
+   {
+    "id": "4273",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "5301",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9762,
+    "right": true
+   },
+   {
+    "id": "9955",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9451,
+    "right": true
+   },
+   {
+    "id": "10016",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9046,
+    "right": true
+   },
+   {
+    "id": "6434",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9054,
+    "right": true
+   },
+   {
+    "id": "2708",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9491,
+    "right": true
+   },
+   {
+    "id": "16703",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9022,
+    "right": true
+   },
+   {
+    "id": "85",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9869,
+    "right": true
+   },
+   {
+    "id": "9980",
+    "gold": "find recipe",
+    "label": "chit-chat or odd request",
+    "confidence": 0.4797,
+    "right": false
+   },
+   {
+    "id": "6288",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9469,
+    "right": true
+   },
+   {
+    "id": "17119",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9987,
+    "right": true
+   },
+   {
+    "id": "15792",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.5746,
+    "right": false
+   },
+   {
+    "id": "4496",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.8099,
+    "right": true
+   },
+   {
+    "id": "9187",
+    "gold": "add calendar event or reminder",
+    "label": "check calendar",
+    "confidence": 0.2928,
+    "right": false
+   },
+   {
+    "id": "13513",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9676,
+    "right": true
+   },
+   {
+    "id": "16146",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9943,
+    "right": true
+   },
+   {
+    "id": "16890",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.7805,
+    "right": true
+   },
+   {
+    "id": "5678",
+    "gold": "ask date or time",
+    "label": "check calendar",
+    "confidence": 0.5778,
+    "right": false
+   },
+   {
+    "id": "319",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9892,
+    "right": true
+   },
+   {
+    "id": "8079",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9946,
+    "right": true
+   },
+   {
+    "id": "540",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "41",
+    "gold": "chit-chat or odd request",
+    "label": "check weather",
+    "confidence": 0.6657,
+    "right": false
+   },
+   {
+    "id": "366",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "8442",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.951,
+    "right": true
+   },
+   {
+    "id": "10105",
+    "gold": "find recipe",
+    "label": "ask date or time",
+    "confidence": 0.2991,
+    "right": false
+   },
+   {
+    "id": "8013",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9867,
+    "right": true
+   },
+   {
+    "id": "6815",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9853,
+    "right": true
+   },
+   {
+    "id": "5370",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9733,
+    "right": true
+   },
+   {
+    "id": "7292",
+    "gold": "add calendar event or reminder",
+    "label": "check calendar",
+    "confidence": 0.585,
+    "right": false
+   },
+   {
+    "id": "15672",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9319,
+    "right": true
+   },
+   {
+    "id": "13867",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.388,
+    "right": true
+   },
+   {
+    "id": "16801",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.8806,
+    "right": true
+   },
+   {
+    "id": "13591",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9581,
+    "right": true
+   },
+   {
+    "id": "15966",
+    "gold": "check email",
+    "label": "send email",
+    "confidence": 0.8884,
+    "right": false
+   },
+   {
+    "id": "5411",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9918,
+    "right": true
+   },
+   {
+    "id": "8044",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.5462,
+    "right": true
+   },
+   {
+    "id": "9912",
+    "gold": "find recipe",
+    "label": "chit-chat or odd request",
+    "confidence": 0.3534,
+    "right": false
+   },
+   {
+    "id": "15736",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.8484,
+    "right": true
+   },
+   {
+    "id": "4780",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.4752,
+    "right": true
+   },
+   {
+    "id": "10081",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9982,
+    "right": true
+   },
+   {
+    "id": "779",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9857,
+    "right": true
+   },
+   {
+    "id": "5131",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9688,
+    "right": true
+   },
+   {
+    "id": "1722",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.8663,
+    "right": true
+   },
+   {
+    "id": "16120",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.8352,
+    "right": true
+   },
+   {
+    "id": "15382",
+    "gold": "post on social media",
+    "label": "chit-chat or odd request",
+    "confidence": 0.7843,
+    "right": false
+   },
+   {
+    "id": "16989",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.946,
+    "right": true
+   },
+   {
+    "id": "7455",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.8688,
+    "right": true
+   },
+   {
+    "id": "7319",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.4486,
+    "right": false
+   },
+   {
+    "id": "4402",
+    "gold": "check weather",
+    "label": "chit-chat or odd request",
+    "confidence": 0.8656,
+    "right": false
+   },
+   {
+    "id": "2198",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.761,
+    "right": true
+   },
+   {
+    "id": "15565",
+    "gold": "post on social media",
+    "label": "send email",
+    "confidence": 0.7528,
+    "right": false
+   },
+   {
+    "id": "2594",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9972,
+    "right": true
+   },
+   {
+    "id": "16591",
+    "gold": "send email",
+    "label": "check email",
+    "confidence": 0.5497,
+    "right": false
+   },
+   {
+    "id": "4487",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9924,
+    "right": true
+   },
+   {
+    "id": "13223",
+    "gold": "chit-chat or odd request",
+    "label": "factual question",
+    "confidence": 0.6548,
+    "right": false
+   },
+   {
+    "id": "250",
+    "gold": "play music",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9529,
+    "right": false
+   },
+   {
+    "id": "197",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9904,
+    "right": true
+   },
+   {
+    "id": "6417",
+    "gold": "chit-chat or odd request",
+    "label": "add calendar event or reminder",
+    "confidence": 0.5884,
+    "right": false
+   },
+   {
+    "id": "14449",
+    "gold": "factual question",
+    "label": "chit-chat or odd request",
+    "confidence": 0.5158,
+    "right": false
+   },
+   {
+    "id": "1124",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.579,
+    "right": true
+   },
+   {
+    "id": "2438",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9942,
+    "right": true
+   },
+   {
+    "id": "17098",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9984,
+    "right": true
+   },
+   {
+    "id": "7767",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9967,
+    "right": true
+   },
+   {
+    "id": "6424",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9725,
+    "right": true
+   },
+   {
+    "id": "1202",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.828,
+    "right": true
+   },
+   {
+    "id": "6267",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.8039,
+    "right": true
+   },
+   {
+    "id": "14912",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.6147,
+    "right": true
+   },
+   {
+    "id": "1120",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.6333,
+    "right": true
+   },
+   {
+    "id": "5758",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9985,
+    "right": true
+   },
+   {
+    "id": "9198",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9897,
+    "right": true
+   },
+   {
+    "id": "974",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9462,
+    "right": true
+   },
+   {
+    "id": "16677",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "8598",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "1084",
+    "gold": "get news",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9757,
+    "right": false
+   },
+   {
+    "id": "13473",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.4579,
+    "right": true
+   }
+  ],
+  "what": "the cookbook's request: label names only"
+ },
+ "compare": {
+  "all": {
+   "n": 250,
+   "right": 204,
+   "accuracy": 81.6
+  },
+  "at_least": {
+   "0.5": {
+    "n": 234,
+    "right": 199,
+    "accuracy": 85.0,
+    "kept": 93.6
+   },
+   "0.7": {
+    "n": 201,
+    "right": 180,
+    "accuracy": 89.6,
+    "kept": 80.4
+   },
+   "0.8": {
+    "n": 179,
+    "right": 167,
+    "accuracy": 93.3,
+    "kept": 71.6
+   },
+   "0.9": {
+    "n": 165,
+    "right": 155,
+    "accuracy": 93.9,
+    "kept": 66.0
+   },
+   "0.95": {
+    "n": 153,
+    "right": 145,
+    "accuracy": 94.8,
+    "kept": 61.2
+   },
+   "0.99": {
+    "n": 104,
+    "right": 101,
+    "accuracy": 97.1,
+    "kept": 41.6
+   }
+  },
+  "by_label": {
+   "add calendar event or reminder": {
+    "n": 27,
+    "right": 24,
+    "accuracy": 88.9
+   },
+   "ask date or time": {
+    "n": 20,
+    "right": 16,
+    "accuracy": 80.0
+   },
+   "check calendar": {
+    "n": 20,
+    "right": 14,
+    "accuracy": 70.0
+   },
+   "check email": {
+    "n": 20,
+    "right": 18,
+    "accuracy": 90.0
+   },
+   "check weather": {
+    "n": 20,
+    "right": 18,
+    "accuracy": 90.0
+   },
+   "chit-chat or odd request": {
+    "n": 21,
+    "right": 9,
+    "accuracy": 42.9
+   },
+   "factual question": {
+    "n": 20,
+    "right": 18,
+    "accuracy": 90.0
+   },
+   "find recipe": {
+    "n": 20,
+    "right": 19,
+    "accuracy": 95.0
+   },
+   "get news": {
+    "n": 20,
+    "right": 19,
+    "accuracy": 95.0
+   },
+   "play music": {
+    "n": 22,
+    "right": 18,
+    "accuracy": 81.8
+   },
+   "post on social media": {
+    "n": 20,
+    "right": 13,
+    "accuracy": 65.0
+   },
+   "send email": {
+    "n": 20,
+    "right": 18,
+    "accuracy": 90.0
+   }
+  },
+  "said_instead": [
+   [
+    "check calendar",
+    "ask date or time",
+    6
+   ],
+   [
+    "chit-chat or odd request",
+    "factual question",
+    5
+   ],
+   [
+    "play music",
+    "chit-chat or odd request",
+    4
+   ],
+   [
+    "post on social media",
+    "send email",
+    4
+   ],
+   [
+    "chit-chat or odd request",
+    "find recipe",
+    3
+   ],
+   [
+    "ask date or time",
+    "check calendar",
+    3
+   ],
+   [
+    "add calendar event or reminder",
+    "check calendar",
+    3
+   ],
+   [
+    "factual question",
+    "get news",
+    2
+   ],
+   [
+    "chit-chat or odd request",
+    "add calendar event or reminder",
+    2
+   ],
+   [
+    "check email",
+    "chit-chat or odd request",
+    1
+   ],
+   [
+    "send email",
+    "chit-chat or odd request",
+    1
+   ],
+   [
+    "post on social media",
+    "check email",
+    1
+   ]
+  ],
+  "answers": [
+   {
+    "id": "3546",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9993,
+    "right": true
+   },
+   {
+    "id": "17052",
+    "gold": "check email",
+    "label": "chit-chat or odd request",
+    "confidence": 0.5082,
+    "right": false
+   },
+   {
+    "id": "10023",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9774,
+    "right": true
+   },
+   {
+    "id": "360",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9983,
+    "right": true
+   },
+   {
+    "id": "4119",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.6568,
+    "right": true
+   },
+   {
+    "id": "14033",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.7369,
+    "right": true
+   },
+   {
+    "id": "13636",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.8547,
+    "right": true
+   },
+   {
+    "id": "9966",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9977,
+    "right": true
+   },
+   {
+    "id": "6785",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.594,
+    "right": true
+   },
+   {
+    "id": "2545",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9989,
+    "right": true
+   },
+   {
+    "id": "14440",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.996,
+    "right": true
+   },
+   {
+    "id": "16089",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9987,
+    "right": true
+   },
+   {
+    "id": "7100",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.8875,
+    "right": true
+   },
+   {
+    "id": "15275",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9869,
+    "right": true
+   },
+   {
+    "id": "15647",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9983,
+    "right": true
+   },
+   {
+    "id": "9918",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9932,
+    "right": true
+   },
+   {
+    "id": "3214",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9733,
+    "right": true
+   },
+   {
+    "id": "2605",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "6596",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.5279,
+    "right": true
+   },
+   {
+    "id": "6663",
+    "gold": "chit-chat or odd request",
+    "label": "factual question",
+    "confidence": 0.2168,
+    "right": false
+   },
+   {
+    "id": "12951",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9676,
+    "right": true
+   },
+   {
+    "id": "14545",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9634,
+    "right": true
+   },
+   {
+    "id": "13854",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.5988,
+    "right": true
+   },
+   {
+    "id": "16248",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "2824",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.7959,
+    "right": true
+   },
+   {
+    "id": "8466",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.963,
+    "right": true
+   },
+   {
+    "id": "7693",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9496,
+    "right": true
+   },
+   {
+    "id": "8320",
+    "gold": "chit-chat or odd request",
+    "label": "factual question",
+    "confidence": 0.4052,
+    "right": false
+   },
+   {
+    "id": "1513",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.996,
+    "right": true
+   },
+   {
+    "id": "15587",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9738,
+    "right": true
+   },
+   {
+    "id": "6370",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9534,
+    "right": true
+   },
+   {
+    "id": "3586",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9979,
+    "right": true
+   },
+   {
+    "id": "15845",
+    "gold": "send email",
+    "label": "chit-chat or odd request",
+    "confidence": 0.6476,
+    "right": false
+   },
+   {
+    "id": "16401",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9962,
+    "right": true
+   },
+   {
+    "id": "9156",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9333,
+    "right": true
+   },
+   {
+    "id": "15933",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9993,
+    "right": true
+   },
+   {
+    "id": "7971",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9811,
+    "right": true
+   },
+   {
+    "id": "7397",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9894,
+    "right": true
+   },
+   {
+    "id": "14967",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.7438,
+    "right": true
+   },
+   {
+    "id": "13188",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.7901,
+    "right": true
+   },
+   {
+    "id": "16145",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9964,
+    "right": true
+   },
+   {
+    "id": "16385",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.997,
+    "right": true
+   },
+   {
+    "id": "9923",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.4043,
+    "right": true
+   },
+   {
+    "id": "279",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9947,
+    "right": true
+   },
+   {
+    "id": "5721",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "614",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "7718",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.8428,
+    "right": true
+   },
+   {
+    "id": "3507",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9993,
+    "right": true
+   },
+   {
+    "id": "6438",
+    "gold": "chit-chat or odd request",
+    "label": "find recipe",
+    "confidence": 0.6747,
+    "right": false
+   },
+   {
+    "id": "8730",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9988,
+    "right": true
+   },
+   {
+    "id": "15721",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "4477",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "8767",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.7414,
+    "right": true
+   },
+   {
+    "id": "10217",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "7879",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.8709,
+    "right": true
+   },
+   {
+    "id": "3995",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.6294,
+    "right": true
+   },
+   {
+    "id": "10072",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9932,
+    "right": true
+   },
+   {
+    "id": "13616",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.7592,
+    "right": true
+   },
+   {
+    "id": "16593",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.545,
+    "right": true
+   },
+   {
+    "id": "13297",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9806,
+    "right": true
+   },
+   {
+    "id": "16162",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9992,
+    "right": true
+   },
+   {
+    "id": "5297",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "13154",
+    "gold": "factual question",
+    "label": "get news",
+    "confidence": 0.3298,
+    "right": false
+   },
+   {
+    "id": "15998",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "7449",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9921,
+    "right": true
+   },
+   {
+    "id": "7596",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9809,
+    "right": true
+   },
+   {
+    "id": "5118",
+    "gold": "play music",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9578,
+    "right": false
+   },
+   {
+    "id": "4312",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "13926",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.8231,
+    "right": true
+   },
+   {
+    "id": "5997",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9947,
+    "right": true
+   },
+   {
+    "id": "14648",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "15841",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "3605",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "15598",
+    "gold": "post on social media",
+    "label": "check email",
+    "confidence": 0.4057,
+    "right": false
+   },
+   {
+    "id": "6293",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9918,
+    "right": true
+   },
+   {
+    "id": "2146",
+    "gold": "ask date or time",
+    "label": "factual question",
+    "confidence": 0.3973,
+    "right": false
+   },
+   {
+    "id": "8667",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.5025,
+    "right": true
+   },
+   {
+    "id": "15610",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "7257",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9934,
+    "right": true
+   },
+   {
+    "id": "12999",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.8662,
+    "right": true
+   },
+   {
+    "id": "1294",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "2840",
+    "gold": "ask date or time",
+    "label": "check calendar",
+    "confidence": 0.5715,
+    "right": false
+   },
+   {
+    "id": "6045",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.775,
+    "right": true
+   },
+   {
+    "id": "397",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "6411",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9983,
+    "right": true
+   },
+   {
+    "id": "15995",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9986,
+    "right": true
+   },
+   {
+    "id": "17143",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "2887",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.8965,
+    "right": true
+   },
+   {
+    "id": "407",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "4710",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.7387,
+    "right": true
+   },
+   {
+    "id": "15904",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "8260",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9279,
+    "right": true
+   },
+   {
+    "id": "3212",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9733,
+    "right": true
+   },
+   {
+    "id": "4336",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.99,
+    "right": true
+   },
+   {
+    "id": "6568",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.5993,
+    "right": true
+   },
+   {
+    "id": "15789",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9908,
+    "right": true
+   },
+   {
+    "id": "16419",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "15358",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9883,
+    "right": true
+   },
+   {
+    "id": "1636",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "9942",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.971,
+    "right": true
+   },
+   {
+    "id": "4152",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "8916",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.5545,
+    "right": true
+   },
+   {
+    "id": "17144",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "10182",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9691,
+    "right": true
+   },
+   {
+    "id": "15359",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9684,
+    "right": true
+   },
+   {
+    "id": "16318",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.6717,
+    "right": true
+   },
+   {
+    "id": "7467",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.9713,
+    "right": false
+   },
+   {
+    "id": "16559",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9978,
+    "right": true
+   },
+   {
+    "id": "8129",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9779,
+    "right": true
+   },
+   {
+    "id": "13464",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.6342,
+    "right": true
+   },
+   {
+    "id": "10107",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "6593",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.963,
+    "right": true
+   },
+   {
+    "id": "6856",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9909,
+    "right": true
+   },
+   {
+    "id": "424",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9981,
+    "right": true
+   },
+   {
+    "id": "16413",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9758,
+    "right": true
+   },
+   {
+    "id": "6992",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.6446,
+    "right": true
+   },
+   {
+    "id": "16791",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9971,
+    "right": true
+   },
+   {
+    "id": "3426",
+    "gold": "check weather",
+    "label": "factual question",
+    "confidence": 0.8521,
+    "right": false
+   },
+   {
+    "id": "17142",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9983,
+    "right": true
+   },
+   {
+    "id": "1404",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9992,
+    "right": true
+   },
+   {
+    "id": "13197",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.4459,
+    "right": true
+   },
+   {
+    "id": "6220",
+    "gold": "chit-chat or odd request",
+    "label": "check email",
+    "confidence": 0.7097,
+    "right": false
+   },
+   {
+    "id": "3911",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.876,
+    "right": true
+   },
+   {
+    "id": "3714",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "9941",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9993,
+    "right": true
+   },
+   {
+    "id": "8294",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9958,
+    "right": true
+   },
+   {
+    "id": "5671",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9701,
+    "right": true
+   },
+   {
+    "id": "15708",
+    "gold": "post on social media",
+    "label": "send email",
+    "confidence": 0.6511,
+    "right": false
+   },
+   {
+    "id": "15651",
+    "gold": "post on social media",
+    "label": "send email",
+    "confidence": 0.998,
+    "right": false
+   },
+   {
+    "id": "6496",
+    "gold": "chit-chat or odd request",
+    "label": "add calendar event or reminder",
+    "confidence": 0.4895,
+    "right": false
+   },
+   {
+    "id": "15700",
+    "gold": "post on social media",
+    "label": "check weather",
+    "confidence": 0.3159,
+    "right": false
+   },
+   {
+    "id": "4933",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.997,
+    "right": true
+   },
+   {
+    "id": "5703",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9956,
+    "right": true
+   },
+   {
+    "id": "16029",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "13516",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9281,
+    "right": true
+   },
+   {
+    "id": "7380",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9503,
+    "right": true
+   },
+   {
+    "id": "3091",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9876,
+    "right": true
+   },
+   {
+    "id": "13150",
+    "gold": "chit-chat or odd request",
+    "label": "find recipe",
+    "confidence": 0.9956,
+    "right": false
+   },
+   {
+    "id": "13400",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.5429,
+    "right": true
+   },
+   {
+    "id": "7004",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "13067",
+    "gold": "chit-chat or odd request",
+    "label": "find recipe",
+    "confidence": 0.7662,
+    "right": false
+   },
+   {
+    "id": "4400",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9973,
+    "right": true
+   },
+   {
+    "id": "7477",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9625,
+    "right": true
+   },
+   {
+    "id": "8336",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.7642,
+    "right": false
+   },
+   {
+    "id": "17147",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9684,
+    "right": true
+   },
+   {
+    "id": "15825",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.988,
+    "right": true
+   },
+   {
+    "id": "1870",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9925,
+    "right": true
+   },
+   {
+    "id": "9971",
+    "gold": "find recipe",
+    "label": "factual question",
+    "confidence": 0.7209,
+    "right": false
+   },
+   {
+    "id": "14917",
+    "gold": "factual question",
+    "label": "get news",
+    "confidence": 0.8262,
+    "right": false
+   },
+   {
+    "id": "2931",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9875,
+    "right": true
+   },
+   {
+    "id": "15231",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9951,
+    "right": true
+   },
+   {
+    "id": "15444",
+    "gold": "post on social media",
+    "label": "chit-chat or odd request",
+    "confidence": 0.7984,
+    "right": false
+   },
+   {
+    "id": "299",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9989,
+    "right": true
+   },
+   {
+    "id": "5339",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.5538,
+    "right": true
+   },
+   {
+    "id": "15553",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9875,
+    "right": true
+   },
+   {
+    "id": "7194",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9179,
+    "right": true
+   },
+   {
+    "id": "2717",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.6115,
+    "right": true
+   },
+   {
+    "id": "9977",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9887,
+    "right": true
+   },
+   {
+    "id": "16356",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.7971,
+    "right": true
+   },
+   {
+    "id": "17123",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9602,
+    "right": true
+   },
+   {
+    "id": "4589",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9483,
+    "right": true
+   },
+   {
+    "id": "13115",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9933,
+    "right": true
+   },
+   {
+    "id": "9043",
+    "gold": "add calendar event or reminder",
+    "label": "check calendar",
+    "confidence": 0.9921,
+    "right": false
+   },
+   {
+    "id": "5919",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9695,
+    "right": true
+   },
+   {
+    "id": "7613",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.6518,
+    "right": true
+   },
+   {
+    "id": "15472",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.9986,
+    "right": true
+   },
+   {
+    "id": "16131",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.7571,
+    "right": true
+   },
+   {
+    "id": "16271",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9881,
+    "right": true
+   },
+   {
+    "id": "7185",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.7277,
+    "right": false
+   },
+   {
+    "id": "4449",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9967,
+    "right": true
+   },
+   {
+    "id": "1144",
+    "gold": "play music",
+    "label": "chit-chat or odd request",
+    "confidence": 0.5885,
+    "right": false
+   },
+   {
+    "id": "10197",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "3967",
+    "gold": "play music",
+    "label": "chit-chat or odd request",
+    "confidence": 0.6511,
+    "right": false
+   },
+   {
+    "id": "1467",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9984,
+    "right": true
+   },
+   {
+    "id": "7098",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9946,
+    "right": true
+   },
+   {
+    "id": "4273",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "5301",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.998,
+    "right": true
+   },
+   {
+    "id": "9955",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9928,
+    "right": true
+   },
+   {
+    "id": "10016",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9809,
+    "right": true
+   },
+   {
+    "id": "6434",
+    "gold": "chit-chat or odd request",
+    "label": "factual question",
+    "confidence": 0.6075,
+    "right": false
+   },
+   {
+    "id": "2708",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.968,
+    "right": true
+   },
+   {
+    "id": "16703",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9693,
+    "right": true
+   },
+   {
+    "id": "85",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9961,
+    "right": true
+   },
+   {
+    "id": "9980",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.3998,
+    "right": true
+   },
+   {
+    "id": "6288",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.945,
+    "right": true
+   },
+   {
+    "id": "17119",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "15792",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.6267,
+    "right": false
+   },
+   {
+    "id": "4496",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.7677,
+    "right": true
+   },
+   {
+    "id": "9187",
+    "gold": "add calendar event or reminder",
+    "label": "check calendar",
+    "confidence": 0.3856,
+    "right": false
+   },
+   {
+    "id": "13513",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9725,
+    "right": true
+   },
+   {
+    "id": "16146",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9938,
+    "right": true
+   },
+   {
+    "id": "16890",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9353,
+    "right": true
+   },
+   {
+    "id": "5678",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.4722,
+    "right": true
+   },
+   {
+    "id": "319",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "8079",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9781,
+    "right": true
+   },
+   {
+    "id": "540",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "41",
+    "gold": "chit-chat or odd request",
+    "label": "check weather",
+    "confidence": 0.7387,
+    "right": false
+   },
+   {
+    "id": "366",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "8442",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9944,
+    "right": true
+   },
+   {
+    "id": "10105",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9398,
+    "right": true
+   },
+   {
+    "id": "8013",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9953,
+    "right": true
+   },
+   {
+    "id": "6815",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9518,
+    "right": true
+   },
+   {
+    "id": "5370",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9891,
+    "right": true
+   },
+   {
+    "id": "7292",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.5517,
+    "right": true
+   },
+   {
+    "id": "15672",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.998,
+    "right": true
+   },
+   {
+    "id": "13867",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.816,
+    "right": true
+   },
+   {
+    "id": "16801",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9968,
+    "right": true
+   },
+   {
+    "id": "13591",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9883,
+    "right": true
+   },
+   {
+    "id": "15966",
+    "gold": "check email",
+    "label": "send email",
+    "confidence": 0.9848,
+    "right": false
+   },
+   {
+    "id": "5411",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9978,
+    "right": true
+   },
+   {
+    "id": "8044",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.4944,
+    "right": false
+   },
+   {
+    "id": "9912",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.3927,
+    "right": true
+   },
+   {
+    "id": "15736",
+    "gold": "post on social media",
+    "label": "post on social media",
+    "confidence": 0.8795,
+    "right": true
+   },
+   {
+    "id": "4780",
+    "gold": "ask date or time",
+    "label": "check calendar",
+    "confidence": 0.5177,
+    "right": false
+   },
+   {
+    "id": "10081",
+    "gold": "find recipe",
+    "label": "find recipe",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "779",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9968,
+    "right": true
+   },
+   {
+    "id": "5131",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9821,
+    "right": true
+   },
+   {
+    "id": "1722",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.7316,
+    "right": true
+   },
+   {
+    "id": "16120",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.8694,
+    "right": true
+   },
+   {
+    "id": "15382",
+    "gold": "post on social media",
+    "label": "send email",
+    "confidence": 0.5679,
+    "right": false
+   },
+   {
+    "id": "16989",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.938,
+    "right": true
+   },
+   {
+    "id": "7455",
+    "gold": "add calendar event or reminder",
+    "label": "check calendar",
+    "confidence": 0.5257,
+    "right": false
+   },
+   {
+    "id": "7319",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.4997,
+    "right": false
+   },
+   {
+    "id": "4402",
+    "gold": "check weather",
+    "label": "chit-chat or odd request",
+    "confidence": 0.7335,
+    "right": false
+   },
+   {
+    "id": "2198",
+    "gold": "ask date or time",
+    "label": "check calendar",
+    "confidence": 0.5556,
+    "right": false
+   },
+   {
+    "id": "15565",
+    "gold": "post on social media",
+    "label": "send email",
+    "confidence": 0.9539,
+    "right": false
+   },
+   {
+    "id": "2594",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9988,
+    "right": true
+   },
+   {
+    "id": "16591",
+    "gold": "send email",
+    "label": "check email",
+    "confidence": 0.4899,
+    "right": false
+   },
+   {
+    "id": "4487",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9984,
+    "right": true
+   },
+   {
+    "id": "13223",
+    "gold": "chit-chat or odd request",
+    "label": "factual question",
+    "confidence": 0.9147,
+    "right": false
+   },
+   {
+    "id": "250",
+    "gold": "play music",
+    "label": "chit-chat or odd request",
+    "confidence": 0.904,
+    "right": false
+   },
+   {
+    "id": "197",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9993,
+    "right": true
+   },
+   {
+    "id": "6417",
+    "gold": "chit-chat or odd request",
+    "label": "add calendar event or reminder",
+    "confidence": 0.5927,
+    "right": false
+   },
+   {
+    "id": "14449",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.8526,
+    "right": true
+   },
+   {
+    "id": "1124",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.5896,
+    "right": true
+   },
+   {
+    "id": "2438",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9976,
+    "right": true
+   },
+   {
+    "id": "17098",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "7767",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9985,
+    "right": true
+   },
+   {
+    "id": "6424",
+    "gold": "chit-chat or odd request",
+    "label": "chit-chat or odd request",
+    "confidence": 0.9583,
+    "right": true
+   },
+   {
+    "id": "1202",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9706,
+    "right": true
+   },
+   {
+    "id": "6267",
+    "gold": "chit-chat or odd request",
+    "label": "factual question",
+    "confidence": 0.7969,
+    "right": false
+   },
+   {
+    "id": "14912",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.9644,
+    "right": true
+   },
+   {
+    "id": "1120",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.6193,
+    "right": true
+   },
+   {
+    "id": "5758",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.999,
+    "right": true
+   },
+   {
+    "id": "9198",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9961,
+    "right": true
+   },
+   {
+    "id": "974",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9951,
+    "right": true
+   },
+   {
+    "id": "16677",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9995,
+    "right": true
+   },
+   {
+    "id": "8598",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9936,
+    "right": true
+   },
+   {
+    "id": "1084",
+    "gold": "get news",
+    "label": "chit-chat or odd request",
+    "confidence": 0.971,
+    "right": false
+   },
+   {
+    "id": "13473",
+    "gold": "factual question",
+    "label": "factual question",
+    "confidence": 0.7773,
+    "right": true
+   }
+  ],
+  "what": "the same request with a description after each label",
+  "descriptions": {
+   "add calendar event or reminder": "put a new event, meeting or reminder on the calendar",
+   "ask date or time": "ask what the time or the date is now",
+   "check calendar": "ask what is on the calendar, or when an event is",
+   "check email": "ask about emails that have arrived",
+   "check weather": "ask about the weather or the forecast",
+   "chit-chat or odd request": "small talk, or a request that is not a task",
+   "factual question": "ask for a fact about the world, a person or a place",
+   "find recipe": "ask how to cook or prepare a dish",
+   "get news": "ask for news or headlines",
+   "play music": "play a song, an artist, an album or a playlist",
+   "post on social media": "post, tweet or complain publicly on a social network",
+   "send email": "write or send an email or a reply"
+  }
+ },
+ "none": {
+  "what": "eight of the twelve intents offered, allow_none=True; a command of another intent is \"none\"",
+  "offered": [
+   "add calendar event or reminder",
+   "ask date or time",
+   "check calendar",
+   "check email",
+   "check weather",
+   "get news",
+   "play music",
+   "send email"
+  ],
+  "answers": [
+   {
+    "id": "3546",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9975,
+    "right": true
+   },
+   {
+    "id": "17052",
+    "gold": "check email",
+    "label": "none",
+    "confidence": 0.7701,
+    "right": false
+   },
+   {
+    "id": "10023",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.799,
+    "right": true
+   },
+   {
+    "id": "360",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9969,
+    "right": true
+   },
+   {
+    "id": "4119",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9627,
+    "right": true
+   },
+   {
+    "id": "14033",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.7663,
+    "right": false
+   },
+   {
+    "id": "13636",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.6695,
+    "right": false
+   },
+   {
+    "id": "9966",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.7627,
+    "right": true
+   },
+   {
+    "id": "6785",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.4713,
+    "right": false
+   },
+   {
+    "id": "2545",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9976,
+    "right": true
+   },
+   {
+    "id": "14440",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.4655,
+    "right": false
+   },
+   {
+    "id": "16089",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9938,
+    "right": true
+   },
+   {
+    "id": "7100",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.7589,
+    "right": true
+   },
+   {
+    "id": "15275",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.5229,
+    "right": true
+   },
+   {
+    "id": "15647",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.81,
+    "right": false
+   },
+   {
+    "id": "9918",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.8356,
+    "right": true
+   },
+   {
+    "id": "3214",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9795,
+    "right": true
+   },
+   {
+    "id": "2605",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 1.0,
+    "right": true
+   },
+   {
+    "id": "6596",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.8824,
+    "right": true
+   },
+   {
+    "id": "6663",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.8495,
+    "right": true
+   },
+   {
+    "id": "12951",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.5318,
+    "right": true
+   },
+   {
+    "id": "14545",
+    "gold": "none",
+    "label": "get news",
+    "confidence": 0.9097,
+    "right": false
+   },
+   {
+    "id": "13854",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.8478,
+    "right": false
+   },
+   {
+    "id": "16248",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9975,
+    "right": true
+   },
+   {
+    "id": "2824",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9315,
+    "right": true
+   },
+   {
+    "id": "8466",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.8279,
+    "right": true
+   },
+   {
+    "id": "7693",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.8496,
+    "right": true
+   },
+   {
+    "id": "8320",
+    "gold": "none",
+    "label": "get news",
+    "confidence": 0.8631,
+    "right": false
+   },
+   {
+    "id": "1513",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9968,
+    "right": true
+   },
+   {
+    "id": "15587",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.6846,
+    "right": true
+   },
+   {
+    "id": "6370",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.927,
+    "right": true
+   },
+   {
+    "id": "3586",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9987,
+    "right": true
+   },
+   {
+    "id": "15845",
+    "gold": "send email",
+    "label": "ask date or time",
+    "confidence": 0.338,
+    "right": false
+   },
+   {
+    "id": "16401",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9868,
+    "right": true
+   },
+   {
+    "id": "9156",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9632,
+    "right": true
+   },
+   {
+    "id": "15933",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9957,
+    "right": true
+   },
+   {
+    "id": "7971",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9866,
+    "right": true
+   },
+   {
+    "id": "7397",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9548,
+    "right": true
+   },
+   {
+    "id": "14967",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.8559,
+    "right": true
+   },
+   {
+    "id": "13188",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.8299,
+    "right": true
+   },
+   {
+    "id": "16145",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9697,
+    "right": true
+   },
+   {
+    "id": "16385",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9755,
+    "right": true
+   },
+   {
+    "id": "9923",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.6478,
+    "right": true
+   },
+   {
+    "id": "279",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9793,
+    "right": true
+   },
+   {
+    "id": "5721",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9967,
+    "right": true
+   },
+   {
+    "id": "614",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9969,
+    "right": true
+   },
+   {
+    "id": "7718",
+    "gold": "add calendar event or reminder",
+    "label": "send email",
+    "confidence": 0.7145,
+    "right": false
+   },
+   {
+    "id": "3507",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9947,
+    "right": true
+   },
+   {
+    "id": "6438",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.7389,
+    "right": true
+   },
+   {
+    "id": "8730",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9941,
+    "right": true
+   },
+   {
+    "id": "15721",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9668,
+    "right": true
+   },
+   {
+    "id": "4477",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "8767",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.6106,
+    "right": true
+   },
+   {
+    "id": "10217",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9495,
+    "right": true
+   },
+   {
+    "id": "7879",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.7001,
+    "right": true
+   },
+   {
+    "id": "3995",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.5484,
+    "right": true
+   },
+   {
+    "id": "10072",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.8634,
+    "right": true
+   },
+   {
+    "id": "13616",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.7996,
+    "right": true
+   },
+   {
+    "id": "16593",
+    "gold": "send email",
+    "label": "check email",
+    "confidence": 0.5988,
+    "right": false
+   },
+   {
+    "id": "13297",
+    "gold": "none",
+    "label": "get news",
+    "confidence": 0.8779,
+    "right": false
+   },
+   {
+    "id": "16162",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.8998,
+    "right": true
+   },
+   {
+    "id": "5297",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "13154",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.6946,
+    "right": true
+   },
+   {
+    "id": "15998",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "7449",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.8183,
+    "right": true
+   },
+   {
+    "id": "7596",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.6266,
+    "right": true
+   },
+   {
+    "id": "5118",
+    "gold": "play music",
+    "label": "none",
+    "confidence": 0.9365,
+    "right": false
+   },
+   {
+    "id": "4312",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9982,
+    "right": true
+   },
+   {
+    "id": "13926",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.8072,
+    "right": false
+   },
+   {
+    "id": "5997",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9861,
+    "right": true
+   },
+   {
+    "id": "14648",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9735,
+    "right": true
+   },
+   {
+    "id": "15841",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9989,
+    "right": true
+   },
+   {
+    "id": "3605",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9988,
+    "right": true
+   },
+   {
+    "id": "15598",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.498,
+    "right": true
+   },
+   {
+    "id": "6293",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.907,
+    "right": true
+   },
+   {
+    "id": "2146",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.728,
+    "right": true
+   },
+   {
+    "id": "8667",
+    "gold": "check calendar",
+    "label": "check email",
+    "confidence": 0.5068,
+    "right": false
+   },
+   {
+    "id": "15610",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.8069,
+    "right": false
+   },
+   {
+    "id": "7257",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9901,
+    "right": true
+   },
+   {
+    "id": "12999",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.7711,
+    "right": false
+   },
+   {
+    "id": "1294",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "2840",
+    "gold": "ask date or time",
+    "label": "check calendar",
+    "confidence": 0.4619,
+    "right": false
+   },
+   {
+    "id": "6045",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.6081,
+    "right": true
+   },
+   {
+    "id": "397",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "6411",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9906,
+    "right": true
+   },
+   {
+    "id": "15995",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9972,
+    "right": true
+   },
+   {
+    "id": "17143",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "2887",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9193,
+    "right": true
+   },
+   {
+    "id": "407",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "4710",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9075,
+    "right": true
+   },
+   {
+    "id": "15904",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9997,
+    "right": true
+   },
+   {
+    "id": "8260",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.8861,
+    "right": true
+   },
+   {
+    "id": "3212",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9666,
+    "right": true
+   },
+   {
+    "id": "4336",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9914,
+    "right": true
+   },
+   {
+    "id": "6568",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9748,
+    "right": true
+   },
+   {
+    "id": "15789",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9384,
+    "right": true
+   },
+   {
+    "id": "16419",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9986,
+    "right": true
+   },
+   {
+    "id": "15358",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.4891,
+    "right": false
+   },
+   {
+    "id": "1636",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "9942",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9079,
+    "right": true
+   },
+   {
+    "id": "4152",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9985,
+    "right": true
+   },
+   {
+    "id": "8916",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.602,
+    "right": false
+   },
+   {
+    "id": "17144",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9994,
+    "right": true
+   },
+   {
+    "id": "10182",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9411,
+    "right": true
+   },
+   {
+    "id": "15359",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.928,
+    "right": true
+   },
+   {
+    "id": "16318",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.6738,
+    "right": true
+   },
+   {
+    "id": "7467",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.9743,
+    "right": false
+   },
+   {
+    "id": "16559",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9559,
+    "right": true
+   },
+   {
+    "id": "8129",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.8306,
+    "right": true
+   },
+   {
+    "id": "13464",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.8226,
+    "right": true
+   },
+   {
+    "id": "10107",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.6724,
+    "right": true
+   },
+   {
+    "id": "6593",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.8214,
+    "right": true
+   },
+   {
+    "id": "6856",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9943,
+    "right": true
+   },
+   {
+    "id": "424",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "16413",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9736,
+    "right": true
+   },
+   {
+    "id": "6992",
+    "gold": "check calendar",
+    "label": "get news",
+    "confidence": 0.5731,
+    "right": false
+   },
+   {
+    "id": "16791",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9917,
+    "right": true
+   },
+   {
+    "id": "3426",
+    "gold": "check weather",
+    "label": "none",
+    "confidence": 0.7285,
+    "right": false
+   },
+   {
+    "id": "17142",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9935,
+    "right": true
+   },
+   {
+    "id": "1404",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9947,
+    "right": true
+   },
+   {
+    "id": "13197",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.542,
+    "right": true
+   },
+   {
+    "id": "6220",
+    "gold": "none",
+    "label": "check email",
+    "confidence": 0.646,
+    "right": false
+   },
+   {
+    "id": "3911",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.6893,
+    "right": true
+   },
+   {
+    "id": "3714",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "9941",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.7809,
+    "right": false
+   },
+   {
+    "id": "8294",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.985,
+    "right": true
+   },
+   {
+    "id": "5671",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9854,
+    "right": true
+   },
+   {
+    "id": "15708",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.8102,
+    "right": false
+   },
+   {
+    "id": "15651",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.9887,
+    "right": false
+   },
+   {
+    "id": "6496",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.7279,
+    "right": true
+   },
+   {
+    "id": "15700",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.739,
+    "right": true
+   },
+   {
+    "id": "4933",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9793,
+    "right": true
+   },
+   {
+    "id": "5703",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9624,
+    "right": true
+   },
+   {
+    "id": "16029",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "13516",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9275,
+    "right": true
+   },
+   {
+    "id": "7380",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.8533,
+    "right": true
+   },
+   {
+    "id": "3091",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9697,
+    "right": true
+   },
+   {
+    "id": "13150",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.6608,
+    "right": true
+   },
+   {
+    "id": "13400",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.8083,
+    "right": false
+   },
+   {
+    "id": "7004",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9955,
+    "right": true
+   },
+   {
+    "id": "13067",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.5024,
+    "right": true
+   },
+   {
+    "id": "4400",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9977,
+    "right": true
+   },
+   {
+    "id": "7477",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9465,
+    "right": true
+   },
+   {
+    "id": "8336",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.8297,
+    "right": false
+   },
+   {
+    "id": "17147",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9329,
+    "right": true
+   },
+   {
+    "id": "15825",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.6753,
+    "right": true
+   },
+   {
+    "id": "1870",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9642,
+    "right": true
+   },
+   {
+    "id": "9971",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.735,
+    "right": true
+   },
+   {
+    "id": "14917",
+    "gold": "none",
+    "label": "get news",
+    "confidence": 0.8169,
+    "right": false
+   },
+   {
+    "id": "2931",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9834,
+    "right": true
+   },
+   {
+    "id": "15231",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.5841,
+    "right": true
+   },
+   {
+    "id": "15444",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.5689,
+    "right": true
+   },
+   {
+    "id": "299",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9984,
+    "right": true
+   },
+   {
+    "id": "5339",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.5502,
+    "right": true
+   },
+   {
+    "id": "15553",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.7541,
+    "right": true
+   },
+   {
+    "id": "7194",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.7761,
+    "right": true
+   },
+   {
+    "id": "2717",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.7435,
+    "right": true
+   },
+   {
+    "id": "9977",
+    "gold": "none",
+    "label": "get news",
+    "confidence": 0.4525,
+    "right": false
+   },
+   {
+    "id": "16356",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.5725,
+    "right": true
+   },
+   {
+    "id": "17123",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9258,
+    "right": true
+   },
+   {
+    "id": "4589",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9238,
+    "right": true
+   },
+   {
+    "id": "13115",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.4541,
+    "right": false
+   },
+   {
+    "id": "9043",
+    "gold": "add calendar event or reminder",
+    "label": "check calendar",
+    "confidence": 0.9895,
+    "right": false
+   },
+   {
+    "id": "5919",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9803,
+    "right": true
+   },
+   {
+    "id": "7613",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.477,
+    "right": false
+   },
+   {
+    "id": "15472",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.5563,
+    "right": false
+   },
+   {
+    "id": "16131",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.7809,
+    "right": true
+   },
+   {
+    "id": "16271",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9862,
+    "right": true
+   },
+   {
+    "id": "7185",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.9178,
+    "right": false
+   },
+   {
+    "id": "4449",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9793,
+    "right": true
+   },
+   {
+    "id": "1144",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.6484,
+    "right": true
+   },
+   {
+    "id": "10197",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.6409,
+    "right": true
+   },
+   {
+    "id": "3967",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.8727,
+    "right": true
+   },
+   {
+    "id": "1467",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9953,
+    "right": true
+   },
+   {
+    "id": "7098",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9388,
+    "right": true
+   },
+   {
+    "id": "4273",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9998,
+    "right": true
+   },
+   {
+    "id": "5301",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9922,
+    "right": true
+   },
+   {
+    "id": "9955",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.4833,
+    "right": true
+   },
+   {
+    "id": "10016",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9054,
+    "right": true
+   },
+   {
+    "id": "6434",
+    "gold": "none",
+    "label": "get news",
+    "confidence": 0.5445,
+    "right": false
+   },
+   {
+    "id": "2708",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9958,
+    "right": true
+   },
+   {
+    "id": "16703",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.847,
+    "right": true
+   },
+   {
+    "id": "85",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9933,
+    "right": true
+   },
+   {
+    "id": "9980",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.7668,
+    "right": true
+   },
+   {
+    "id": "6288",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9887,
+    "right": true
+   },
+   {
+    "id": "17119",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9979,
+    "right": true
+   },
+   {
+    "id": "15792",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.9517,
+    "right": false
+   },
+   {
+    "id": "4496",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.8987,
+    "right": true
+   },
+   {
+    "id": "9187",
+    "gold": "add calendar event or reminder",
+    "label": "none",
+    "confidence": 0.453,
+    "right": false
+   },
+   {
+    "id": "13513",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9773,
+    "right": true
+   },
+   {
+    "id": "16146",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9954,
+    "right": true
+   },
+   {
+    "id": "16890",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.8707,
+    "right": true
+   },
+   {
+    "id": "5678",
+    "gold": "ask date or time",
+    "label": "check calendar",
+    "confidence": 0.5876,
+    "right": false
+   },
+   {
+    "id": "319",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9784,
+    "right": true
+   },
+   {
+    "id": "8079",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9193,
+    "right": true
+   },
+   {
+    "id": "540",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9999,
+    "right": true
+   },
+   {
+    "id": "41",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.8138,
+    "right": true
+   },
+   {
+    "id": "366",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9996,
+    "right": true
+   },
+   {
+    "id": "8442",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9311,
+    "right": true
+   },
+   {
+    "id": "10105",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.7609,
+    "right": true
+   },
+   {
+    "id": "8013",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9785,
+    "right": true
+   },
+   {
+    "id": "6815",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9587,
+    "right": true
+   },
+   {
+    "id": "5370",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9953,
+    "right": true
+   },
+   {
+    "id": "7292",
+    "gold": "add calendar event or reminder",
+    "label": "check calendar",
+    "confidence": 0.5299,
+    "right": false
+   },
+   {
+    "id": "15672",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.7505,
+    "right": false
+   },
+   {
+    "id": "13867",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.5934,
+    "right": true
+   },
+   {
+    "id": "16801",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9151,
+    "right": true
+   },
+   {
+    "id": "13591",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.4674,
+    "right": true
+   },
+   {
+    "id": "15966",
+    "gold": "check email",
+    "label": "send email",
+    "confidence": 0.8466,
+    "right": false
+   },
+   {
+    "id": "5411",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9984,
+    "right": true
+   },
+   {
+    "id": "8044",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.5458,
+    "right": false
+   },
+   {
+    "id": "9912",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.6905,
+    "right": false
+   },
+   {
+    "id": "15736",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.725,
+    "right": true
+   },
+   {
+    "id": "4780",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.7149,
+    "right": true
+   },
+   {
+    "id": "10081",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.5885,
+    "right": true
+   },
+   {
+    "id": "779",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.9858,
+    "right": true
+   },
+   {
+    "id": "5131",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.992,
+    "right": true
+   },
+   {
+    "id": "1722",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9334,
+    "right": true
+   },
+   {
+    "id": "16120",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.6716,
+    "right": true
+   },
+   {
+    "id": "15382",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.4578,
+    "right": false
+   },
+   {
+    "id": "16989",
+    "gold": "send email",
+    "label": "send email",
+    "confidence": 0.9107,
+    "right": true
+   },
+   {
+    "id": "7455",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.7579,
+    "right": true
+   },
+   {
+    "id": "7319",
+    "gold": "check calendar",
+    "label": "ask date or time",
+    "confidence": 0.7339,
+    "right": false
+   },
+   {
+    "id": "4402",
+    "gold": "check weather",
+    "label": "none",
+    "confidence": 0.7301,
+    "right": false
+   },
+   {
+    "id": "2198",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.8935,
+    "right": true
+   },
+   {
+    "id": "15565",
+    "gold": "none",
+    "label": "send email",
+    "confidence": 0.945,
+    "right": false
+   },
+   {
+    "id": "2594",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9991,
+    "right": true
+   },
+   {
+    "id": "16591",
+    "gold": "send email",
+    "label": "check email",
+    "confidence": 0.7558,
+    "right": false
+   },
+   {
+    "id": "4487",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9889,
+    "right": true
+   },
+   {
+    "id": "13223",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.9085,
+    "right": true
+   },
+   {
+    "id": "250",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.4922,
+    "right": true
+   },
+   {
+    "id": "197",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.9949,
+    "right": true
+   },
+   {
+    "id": "6417",
+    "gold": "none",
+    "label": "add calendar event or reminder",
+    "confidence": 0.7,
+    "right": false
+   },
+   {
+    "id": "14449",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.6274,
+    "right": true
+   },
+   {
+    "id": "1124",
+    "gold": "play music",
+    "label": "play music",
+    "confidence": 0.7732,
+    "right": true
+   },
+   {
+    "id": "2438",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.9939,
+    "right": true
+   },
+   {
+    "id": "17098",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9982,
+    "right": true
+   },
+   {
+    "id": "7767",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9881,
+    "right": true
+   },
+   {
+    "id": "6424",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.4531,
+    "right": true
+   },
+   {
+    "id": "1202",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.8668,
+    "right": true
+   },
+   {
+    "id": "6267",
+    "gold": "none",
+    "label": "none",
+    "confidence": 0.7802,
+    "right": true
+   },
+   {
+    "id": "14912",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.4654,
+    "right": false
+   },
+   {
+    "id": "1120",
+    "gold": "get news",
+    "label": "get news",
+    "confidence": 0.7352,
+    "right": true
+   },
+   {
+    "id": "5758",
+    "gold": "check weather",
+    "label": "check weather",
+    "confidence": 0.9974,
+    "right": true
+   },
+   {
+    "id": "9198",
+    "gold": "check calendar",
+    "label": "check calendar",
+    "confidence": 0.9917,
+    "right": true
+   },
+   {
+    "id": "974",
+    "gold": "ask date or time",
+    "label": "ask date or time",
+    "confidence": 0.987,
+    "right": true
+   },
+   {
+    "id": "16677",
+    "gold": "check email",
+    "label": "check email",
+    "confidence": 0.9986,
+    "right": true
+   },
+   {
+    "id": "8598",
+    "gold": "add calendar event or reminder",
+    "label": "add calendar event or reminder",
+    "confidence": 0.9917,
+    "right": true
+   },
+   {
+    "id": "1084",
+    "gold": "get news",
+    "label": "none",
+    "confidence": 0.9106,
+    "right": false
+   },
+   {
+    "id": "13473",
+    "gold": "none",
+    "label": "ask date or time",
+    "confidence": 0.5903,
+    "right": false
+   }
+  ],
+  "offered_intent": {
+   "n": 169,
+   "right": 143,
+   "accuracy": 84.6,
+   "said_none": 6
+  },
+  "other_intent": {
+   "n": 81,
+   "said_none": 52,
+   "caught_by_none_or_under": {
+    "0.7": 64,
+    "0.8": 69,
+    "0.9": 78
+   }
+  },
+  "offered_intent_kept_at": {
+   "0.7": {
+    "kept": 140,
+    "right": 131
+   },
+   "0.8": {
+    "kept": 127,
+    "right": 121
+   },
+   "0.9": {
+    "kept": 111,
+    "right": 107
+   }
+  }
+ },
+ "seconds": 106.9
+}

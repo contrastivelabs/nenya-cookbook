@@ -1,0 +1,775 @@
+{
+ "slug": "extract-complaint-details",
+ "source": "nhtsa",
+ "kind": "vehicle safety complaint",
+ "fields": [
+  {
+   "name": "make",
+   "type": "string",
+   "description": "Vehicle make (brand)"
+  },
+  {
+   "name": "model",
+   "type": "string",
+   "description": "Vehicle model name, without the make"
+  },
+  {
+   "name": "model_year",
+   "type": "integer",
+   "description": "Vehicle model year"
+  },
+  {
+   "name": "mileage",
+   "type": "integer",
+   "description": "Odometer reading in miles when the problem happened"
+  },
+  {
+   "name": "repair_cost_usd",
+   "type": "number",
+   "description": "Cost of the repair in US dollars"
+  }
+ ],
+ "measured": "2026-12-02T20:44:35Z",
+ "documents": 26,
+ "of_the_source": 125,
+ "what": "the cookbook's request (the same fields for every document) on every document of the source whose own field list in the test set has all of them",
+ "documents_all_right": 24,
+ "fields_right": 128,
+ "fields_asked": 130,
+ "stated_right": 102,
+ "stated": 104,
+ "absent_left_null": 26,
+ "absent": 26,
+ "by_field": {
+  "make": {
+   "right": 26,
+   "n": 26,
+   "stated_in": 26
+  },
+  "model": {
+   "right": 24,
+   "n": 26,
+   "stated_in": 26
+  },
+  "model_year": {
+   "right": 26,
+   "n": 26,
+   "stated_in": 26
+  },
+  "mileage": {
+   "right": 26,
+   "n": 26,
+   "stated_in": 26
+  },
+  "repair_cost_usd": {
+   "right": 26,
+   "n": 26,
+   "stated_in": 0
+  }
+ },
+ "seconds": 6.4,
+ "answers": [
+  {
+   "id": "nhtsa-11719092",
+   "gold": {
+    "make": "Jeep",
+    "model": "Wrangler 4XE",
+    "model_year": 2024,
+    "mileage": 14317,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Jeep",
+    "model": "Wrangler 4XE",
+    "model_year": 2024,
+    "mileage": 14317,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 180
+  },
+  {
+   "id": "nhtsa-11759127",
+   "gold": {
+    "make": "Ram",
+    "model": "2500",
+    "model_year": 2018,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Ram",
+    "model": "2500",
+    "model_year": 2018,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 147
+  },
+  {
+   "id": "nhtsa-11736261",
+   "gold": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2018,
+    "mileage": 110000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2018,
+    "mileage": 110000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 142
+  },
+  {
+   "id": "nhtsa-11729012",
+   "gold": {
+    "make": "Dodge",
+    "model": "Ram 1500",
+    "model_year": 2012,
+    "mileage": 165353,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Dodge",
+    "model": "Ram 1500",
+    "model_year": 2012,
+    "mileage": 165353,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 134
+  },
+  {
+   "id": "nhtsa-11737767",
+   "gold": {
+    "make": "Honda",
+    "model": "Pilot",
+    "model_year": 2021,
+    "mileage": 75670,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Honda",
+    "model": "Pilot",
+    "model_year": 2021,
+    "mileage": 75670,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 134
+  },
+  {
+   "id": "nhtsa-11763715",
+   "gold": {
+    "make": "Nissan",
+    "model": "Ariya",
+    "model_year": 2023,
+    "mileage": 21000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Nissan",
+    "model": "Ariya",
+    "model_year": 2023,
+    "mileage": 21000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 130
+  },
+  {
+   "id": "nhtsa-11751856",
+   "gold": {
+    "make": "Yamaha",
+    "model": "XMAX",
+    "model_year": 2021,
+    "mileage": 2900,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Yamaha",
+    "model": "XMAX 300",
+    "model_year": 2021,
+    "mileage": 2900,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": false,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 179
+  },
+  {
+   "id": "nhtsa-11777097",
+   "gold": {
+    "make": "Kia",
+    "model": "Sportage",
+    "model_year": 2025,
+    "mileage": 39753,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Kia",
+    "model": "Sportage",
+    "model_year": 2025,
+    "mileage": 39753,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 98
+  },
+  {
+   "id": "nhtsa-11749011",
+   "gold": {
+    "make": "Chrysler",
+    "model": "Pacifica",
+    "model_year": 2017,
+    "mileage": 123630,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Chrysler",
+    "model": "Pacifica",
+    "model_year": 2017,
+    "mileage": 123630,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 107
+  },
+  {
+   "id": "nhtsa-11761689",
+   "gold": {
+    "make": "Honda",
+    "model": "Civic",
+    "model_year": 2016,
+    "mileage": 1000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Honda",
+    "model": "Civic",
+    "model_year": 2016,
+    "mileage": 1000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 89
+  },
+  {
+   "id": "nhtsa-11757023",
+   "gold": {
+    "make": "Ford",
+    "model": "Expedition",
+    "model_year": 2019,
+    "mileage": 128270,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Ford",
+    "model": "Expedition",
+    "model_year": 2019,
+    "mileage": 128270,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 137
+  },
+  {
+   "id": "nhtsa-11709065",
+   "gold": {
+    "make": "Ram",
+    "model": "Promaster",
+    "model_year": 2021,
+    "mileage": 59000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Ram",
+    "model": "Promaster 3500",
+    "model_year": 2021,
+    "mileage": 59000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": false,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 144
+  },
+  {
+   "id": "nhtsa-11728374",
+   "gold": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2022,
+    "mileage": 30000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2022,
+    "mileage": 30000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 151
+  },
+  {
+   "id": "nhtsa-11728986",
+   "gold": {
+    "make": "Hyundai",
+    "model": "Ioniq 6",
+    "model_year": 2025,
+    "mileage": 6112,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Hyundai",
+    "model": "Ioniq 6",
+    "model_year": 2025,
+    "mileage": 6112,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 170
+  },
+  {
+   "id": "nhtsa-11728837",
+   "gold": {
+    "make": "Hyundai",
+    "model": "Palisade",
+    "model_year": 2025,
+    "mileage": 13500,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Hyundai",
+    "model": "Palisade",
+    "model_year": 2025,
+    "mileage": 13500,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 162
+  },
+  {
+   "id": "nhtsa-11721691",
+   "gold": {
+    "make": "Kia",
+    "model": "Soul",
+    "model_year": 2015,
+    "mileage": 200900,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Kia",
+    "model": "Soul",
+    "model_year": 2015,
+    "mileage": 200900,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 178
+  },
+  {
+   "id": "nhtsa-11777842",
+   "gold": {
+    "make": "BMW",
+    "model": "X3",
+    "model_year": 2024,
+    "mileage": 24000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "BMW",
+    "model": "X3",
+    "model_year": 2024,
+    "mileage": 24000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 282
+  },
+  {
+   "id": "nhtsa-11727877",
+   "gold": {
+    "make": "Dodge",
+    "model": "Dart",
+    "model_year": 2013,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Dodge",
+    "model": "Dart",
+    "model_year": 2013,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 294
+  },
+  {
+   "id": "nhtsa-11715955",
+   "gold": {
+    "make": "Honda",
+    "model": "Pilot",
+    "model_year": 2017,
+    "mileage": 120000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Honda",
+    "model": "Pilot",
+    "model_year": 2017,
+    "mileage": 120000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 194
+  },
+  {
+   "id": "nhtsa-11764185",
+   "gold": {
+    "make": "Honda",
+    "model": "CR-V",
+    "model_year": 2010,
+    "mileage": 192000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Honda",
+    "model": "CR-V",
+    "model_year": 2010,
+    "mileage": 192000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 111
+  },
+  {
+   "id": "nhtsa-11766520",
+   "gold": {
+    "make": "Honda",
+    "model": "Accord",
+    "model_year": 2018,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Honda",
+    "model": "Accord",
+    "model_year": 2018,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 104
+  },
+  {
+   "id": "nhtsa-11719123",
+   "gold": {
+    "make": "Ram",
+    "model": "1500",
+    "model_year": 2021,
+    "mileage": 40000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Ram",
+    "model": "1500",
+    "model_year": 2021,
+    "mileage": 40000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 122
+  },
+  {
+   "id": "nhtsa-11731060",
+   "gold": {
+    "make": "Nissan",
+    "model": "Rogue",
+    "model_year": 2018,
+    "mileage": 82000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Nissan",
+    "model": "Rogue",
+    "model_year": 2018,
+    "mileage": 82000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 102
+  },
+  {
+   "id": "nhtsa-11760251",
+   "gold": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2015,
+    "mileage": 144233,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2015,
+    "mileage": 144233,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 147
+  },
+  {
+   "id": "nhtsa-11752409",
+   "gold": {
+    "make": "Volvo",
+    "model": "V60CC",
+    "model_year": 2023,
+    "mileage": 48000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Volvo",
+    "model": "V60CC",
+    "model_year": 2023,
+    "mileage": 48000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 125
+  },
+  {
+   "id": "nhtsa-11756512",
+   "gold": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2017,
+    "mileage": 185000,
+    "repair_cost_usd": null
+   },
+   "record": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2017,
+    "mileage": 185000,
+    "repair_cost_usd": null
+   },
+   "right": {
+    "make": true,
+    "model": true,
+    "model_year": true,
+    "mileage": true,
+    "repair_cost_usd": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 218
+  }
+ ]
+}

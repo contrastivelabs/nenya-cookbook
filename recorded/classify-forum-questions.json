@@ -1,0 +1,1948 @@
+{
+ "slug": "classify-forum-questions",
+ "built": "2026-12-02T20:36:32Z",
+ "seconds": 2.6,
+ "recipe_sha": "79f577e2f4350cd0",
+ "data_sha": "489b3704dc951088",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 67,
+ "prompt_tokens": 19647,
+ "completion_tokens": 238,
+ "seconds_per_request": 0.304,
+ "checks": [
+  {
+   "what": "the first question's community is the one it was asked on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the six communities are the ones the questions were asked on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "many at once: 60 answers came back, the ones the API gave",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "measure it: the table printed is the answers'",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "the data": "Which of these Q&A communities was this question asked in?\n- Bicycles\n- Cooking\n- English language and usage\n- Gardening and landscaping\n- Home improvement\n- Law\n- Motor vehicle maintenance and repair\n- Personal finance and money\n- Photography\n- Travel",
+  "the request": "How can I disable one of two doorbells if the transformer is with it?\nI have a second doorbell in the basement and the transformer is in the same location. I'd like to\nremove this doorbell but also not sure if this will affect the upstairs doorbell. (Is the\ntransformer in question for both the upstairs and basement doorbells?)  This basement doorbell is\nnot needed. In the interest of future homeowners, I am OK with leaving everything in place, I just\nwant it disconnected.  [image]\n(asked by Christian: https://diy.stackexchange.com/questions/330183/how-can-i-disable-one-of-two-doorbells-if-the-transformer-is-with-it)\n\nmodel:    Home improvement (99% sure)\nasked on: Home improvement",
+  "six questions": "Home improvement                        99%   How can I disable one of two doorbells if the transfor (Christian)\nEnglish language and usage              99%   How should -dom words be capitalized? (DumbNerd)\nPersonal finance and money              91%   How can a European invest in Swiss stocks using Swiss  (user1868607)\nLaw                                     98%   Bankruptcy & Show Dogs II: no-breeding clause (In Hoc Signo)\nCooking                                 97%   Fried Tofu with Silk Tofu? (Trish)\nMotor vehicle maintenance and repair    94%   2004 Honda Accord without preset bottons: How do I put (Donald Williams)",
+  "many at once": "60 questions in 1.3 s: 46 a second",
+  "measure it": "confidence at least 0.00: 60 of 60 kept, 55 right (92%)\nconfidence at least 0.80: 53 of 60 kept, 52 right (98%)\nconfidence at least 0.90: 48 of 60 kept, 48 right (100%)\nconfidence at least 0.95: 35 of 60 kept, 35 right (100%)"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.306,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 222,
+    "total_tokens": 225
+   },
+   "confidence": 0.9853272227169007,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Home improvement",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "Home",
+         "logprob": -0.0148
+        },
+        {
+         "token": " improvement",
+         "logprob": -0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 222,
+     "total_tokens": 225
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which of these Q&A communities was this question asked in?\n\nTitle:\nHow can I disable one of two doorbells if the transformer is with it?\n\nQuestion:\nI have a second doorbell in the basement and the transformer is in the same location. I'd like to remove this doorbell but also not sure if this will affect the upstairs doorbell. (Is the transformer in question for both the upstairs and basement doorbells?)\n\nThis basement doorbell is not needed. In the interest of future homeowners, I am OK with leaving everything in place, I just want it disconnected.\n\n[image]\n\nOptions:\n- Bicycles\n- Cooking\n- English language and usage\n- Gardening and landscaping\n- Home improvement\n- Law\n- Motor vehicle maintenance and repair\n- Personal finance and money\n- Photography\n- Travel\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Bicycles",
+      "Cooking",
+      "English language and usage",
+      "Gardening and landscaping",
+      "Home improvement",
+      "Law",
+      "Motor vehicle maintenance and repair",
+      "Personal finance and money",
+      "Photography",
+      "Travel"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "14e2f4e5e9d8ff08",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six questions",
+   "seconds": 0.154,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 222,
+    "total_tokens": 225
+   },
+   "confidence": 0.9853272227169007,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Home improvement",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "Home",
+         "logprob": -0.0148
+        },
+        {
+         "token": " improvement",
+         "logprob": -0.0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 222,
+     "total_tokens": 225
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which of these Q&A communities was this question asked in?\n\nTitle:\nHow can I disable one of two doorbells if the transformer is with it?\n\nQuestion:\nI have a second doorbell in the basement and the transformer is in the same location. I'd like to remove this doorbell but also not sure if this will affect the upstairs doorbell. (Is the transformer in question for both the upstairs and basement doorbells?)\n\nThis basement doorbell is not needed. In the interest of future homeowners, I am OK with leaving everything in place, I just want it disconnected.\n\n[image]\n\nOptions:\n- Bicycles\n- Cooking\n- English language and usage\n- Gardening and landscaping\n- Home improvement\n- Law\n- Motor vehicle maintenance and repair\n- Personal finance and money\n- Photography\n- Travel\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Bicycles",
+      "Cooking",
+      "English language and usage",
+      "Gardening and landscaping",
+      "Home improvement",
+      "Law",
+      "Motor vehicle maintenance and repair",
+      "Personal finance and money",
+      "Photography",
+      "Travel"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "14e2f4e5e9d8ff08",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six questions",
+   "seconds": 0.156,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "English language and usage",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 246,
+    "total_tokens": 251
+   },
+   "confidence": 0.9851352436169322,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6a3906def18d0f7f",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six questions",
+   "seconds": 0.162,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Personal finance and money",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 201,
+    "total_tokens": 206
+   },
+   "confidence": 0.908996418888322,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "745b48d25949f69d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six questions",
+   "seconds": 0.149,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Law",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 238,
+    "total_tokens": 240
+   },
+   "confidence": 0.9835986141373928,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d1e58c9759b1b6d2",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six questions",
+   "seconds": 0.157,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Cooking",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 247,
+    "total_tokens": 250
+   },
+   "confidence": 0.9698451625957213,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "c02295ea53cceb95",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "six questions",
+   "seconds": 0.159,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Motor vehicle maintenance and repair",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 158,
+    "total_tokens": 164
+   },
+   "confidence": 0.9357859446610959,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "df70575f48de3c50",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.221,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Law",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 385,
+    "total_tokens": 387
+   },
+   "confidence": 0.9987574776557276,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "Law",
+       "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "logprobs": {
+       "content": [
+        {
+         "token": "Law",
+         "logprob": -0.0012
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "completion_tokens": 2,
+     "prompt_tokens": 385,
+     "total_tokens": 387
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Which of these Q&A communities was this question asked in?\n\nTitle:\nDoes Indian law recognize or protect the educational autonomy of adult students against parental or familial coercion?\n\nQuestion:\nDoes Indian law provides any legal protection for the educational autonomy of adults (i.e., individuals who have reached the age of 18)?\n\nIn some situations, adult students may face strong parental or familial pressure to pursue a particular degree program, stream, or college. This pressure may include:\n\n- Threats of financial withdrawal (e.g., refusal to pay tuition or living expenses),\n\n- Emotional pressure or sustained intimidation,\n\n- Restrictions on mobility or communication,\n\n- Social or familial consequences tied to non-compliance.\n\nWhile this may not involve physical violence, it can raise questions about voluntariness and meaningful consent in choosing one’s educational path.\n\nDoes Indian law provide any enforceable right or legal remedy that protects an adult’s independent choice of educational program or institution in such circumstances—whether under statutory law, doctrines such as coercion or undue influence, or constitutional protections of personal liberty under the Constitution of India?\n\nThis question is not about whether there is a right to unconditional support for adult children, but about when (if ever) conditions on such support would amount to improper coercion, undue influence, or other improper influences that can be remedied in law.\n\nI am asking specifically about legally enforceable rights and remedies under Indian law, not institutional policies or ethical norms.\n\nOptions:\n- Bicycles\n- Cooking\n- English language and usage\n- Gardening and landscaping\n- Home improvement\n- Law\n- Motor vehicle maintenance and repair\n- Personal finance and money\n- Photography\n- Travel\n\nAnswer with the label only."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 24,
+    "logprobs": true,
+    "structured_outputs": {
+     "choice": [
+      "Bicycles",
+      "Cooking",
+      "English language and usage",
+      "Gardening and landscaping",
+      "Home improvement",
+      "Law",
+      "Motor vehicle maintenance and repair",
+      "Personal finance and money",
+      "Photography",
+      "Travel"
+     ]
+    }
+   },
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "41cddd4c6e3ea9b4",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.354,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 222,
+    "total_tokens": 225
+   },
+   "confidence": 0.9860907488044061,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "14e2f4e5e9d8ff08",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.354,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Law",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 200,
+    "total_tokens": 202
+   },
+   "confidence": 0.7232006248482228,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "667ea0655783dab5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.351,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Law",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 238,
+    "total_tokens": 240
+   },
+   "confidence": 0.9814178245561201,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d1e58c9759b1b6d2",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.367,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Cooking",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 247,
+    "total_tokens": 250
+   },
+   "confidence": 0.9697554679154117,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "c02295ea53cceb95",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.394,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Personal finance and money",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 318,
+    "total_tokens": 323
+   },
+   "confidence": 0.8779168609944946,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6c8d8ab17e8d8683",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.391,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Cooking",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 309,
+    "total_tokens": 312
+   },
+   "confidence": 0.9340421150027005,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "518b7dbcce13bbb6",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.389,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 220,
+    "total_tokens": 223
+   },
+   "confidence": 0.9957356681920532,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2cc75be792034609",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.399,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "English language and usage",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 246,
+    "total_tokens": 251
+   },
+   "confidence": 0.9863869983865147,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6a3906def18d0f7f",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.405,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "English language and usage",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 189,
+    "total_tokens": 194
+   },
+   "confidence": 0.8837894636978981,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "77b5e59363c1762d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.405,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "English language and usage",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 313,
+    "total_tokens": 318
+   },
+   "confidence": 0.9708632401267367,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "827312180cc36b40",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.402,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Personal finance and money",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 201,
+    "total_tokens": 206
+   },
+   "confidence": 0.9086911703221128,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "745b48d25949f69d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.408,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "English language and usage",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 402,
+    "total_tokens": 407
+   },
+   "confidence": 0.9952349994716134,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2166a59f768d21e7",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.194,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 192,
+    "total_tokens": 195
+   },
+   "confidence": 0.7570901856763059,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "50e0243cc2b6c6e0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.408,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Photography",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 634,
+    "total_tokens": 637
+   },
+   "confidence": 0.9086010056839379,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6a0a3757a1281a5b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.411,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 288,
+    "total_tokens": 291
+   },
+   "confidence": 0.874670957578391,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "6c212465d8fe1967",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.426,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Bicycles",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 177,
+    "total_tokens": 181
+   },
+   "confidence": 0.7476742706001953,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "56eff4009193255e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.24,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Cooking",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 270,
+    "total_tokens": 273
+   },
+   "confidence": 0.9927515917792318,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "05932e22e3c6f5cb",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.335,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Motor vehicle maintenance and repair",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 204,
+    "total_tokens": 210
+   },
+   "confidence": 0.5723168577831554,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "26aa4b1fff020937",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.297,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 262,
+    "total_tokens": 265
+   },
+   "confidence": 0.9849697324385271,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "cc8246dcc02e3214",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.32,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Photography",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 178,
+    "total_tokens": 181
+   },
+   "confidence": 0.9970563917423707,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "15f590132a1f7582",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.286,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Law",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 423,
+    "total_tokens": 425
+   },
+   "confidence": 0.9952416234742276,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d3d88b926a5bbc81",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.306,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Cooking",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 506,
+    "total_tokens": 509
+   },
+   "confidence": 0.9295016966020173,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2e64fc2dfa52ada2",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.3,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Law",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 499,
+    "total_tokens": 501
+   },
+   "confidence": 0.9934664303521094,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d308469deef118a5",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.298,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Cooking",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 276,
+    "total_tokens": 279
+   },
+   "confidence": 0.9581246908334087,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "b58cc6e3b7e0c2cc",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.299,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Law",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 208,
+    "total_tokens": 210
+   },
+   "confidence": 0.9861812958373656,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "898ce12b3a9b62cc",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.353,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Motor vehicle maintenance and repair",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 158,
+    "total_tokens": 164
+   },
+   "confidence": 0.935962293885846,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "df70575f48de3c50",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.318,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 497,
+    "total_tokens": 500
+   },
+   "confidence": 0.9910885293343051,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9cea82387aadaf20",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.305,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "English language and usage",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 179,
+    "total_tokens": 184
+   },
+   "confidence": 0.9976289593413454,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "fedba056f4060225",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.313,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Motor vehicle maintenance and repair",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 209,
+    "total_tokens": 215
+   },
+   "confidence": 0.903747012753924,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8630a699b27f5b24",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.304,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 525,
+    "total_tokens": 528
+   },
+   "confidence": 0.9937584213737699,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "7222093669071cc3",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.292,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 265,
+    "total_tokens": 268
+   },
+   "confidence": 0.8995962172007146,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "2ebec77bb20c6b20",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.309,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 223,
+    "total_tokens": 226
+   },
+   "confidence": 0.9782429009248739,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "f2506c47ca27aeec",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.143,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Travel",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 341,
+    "total_tokens": 343
+   },
+   "confidence": 0.9505541424912474,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "619b4162e292f624",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.309,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Travel",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 275,
+    "total_tokens": 277
+   },
+   "confidence": 0.9461992524465344,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "1f0bc7afd2afae4a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.307,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Law",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 388,
+    "total_tokens": 390
+   },
+   "confidence": 0.9726730907062328,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "16290b6b034d6697",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.326,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Cooking",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 277,
+    "total_tokens": 280
+   },
+   "confidence": 0.9391086761200884,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d4056d1cbdaa34f2",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.315,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 382,
+    "total_tokens": 385
+   },
+   "confidence": 0.9939630717017195,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "3b86a3d58c6e7ace",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.322,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 266,
+    "total_tokens": 269
+   },
+   "confidence": 0.9924594861999857,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "592d21c226fc84a7",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.331,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Travel",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 301,
+    "total_tokens": 303
+   },
+   "confidence": 0.942242942151622,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "a25f71f3f61bc5a7",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.328,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 234,
+    "total_tokens": 237
+   },
+   "confidence": 0.997544728691674,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5ca056b40d0af604",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.317,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Photography",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 331,
+    "total_tokens": 334
+   },
+   "confidence": 0.9900997444913774,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "feb2dfae59945f1a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.322,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Cooking",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 206,
+    "total_tokens": 209
+   },
+   "confidence": 0.9861473256049185,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "fcbafd46a8cbd849",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.316,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 252,
+    "total_tokens": 255
+   },
+   "confidence": 0.9959476354544512,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "39358969d2575ad0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.342,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "English language and usage",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 340,
+    "total_tokens": 345
+   },
+   "confidence": 0.9197485354060106,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5ab24682aa7c64f4",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.319,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 404,
+    "total_tokens": 407
+   },
+   "confidence": 0.9027811997574232,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8138752141ec8ed0",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.301,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "English language and usage",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 300,
+    "total_tokens": 305
+   },
+   "confidence": 0.4793873138417291,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "9f73ccd77a6cad74",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.331,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Gardening and landscaping",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 391,
+    "total_tokens": 397
+   },
+   "confidence": 0.970055018489515,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "ca482fde8979944c",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.33,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 240,
+    "total_tokens": 243
+   },
+   "confidence": 0.9964325596589597,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5a4f2ed265c1fe1d",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.343,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Motor vehicle maintenance and repair",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 328,
+    "total_tokens": 334
+   },
+   "confidence": 0.7328843815336409,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "8c6f3a007a329f53",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.241,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Travel",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 202,
+    "total_tokens": 204
+   },
+   "confidence": 0.9636359495656759,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "3122a27332debc47",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.258,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 383,
+    "total_tokens": 386
+   },
+   "confidence": 0.9804322768258777,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "80f8048fd7529646",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.249,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Home improvement",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 241,
+    "total_tokens": 244
+   },
+   "confidence": 0.9446499614761111,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "dbccdbbecb6644b9",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.266,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Photography",
+   "usage": {
+    "completion_tokens": 3,
+    "prompt_tokens": 428,
+    "total_tokens": 431
+   },
+   "confidence": 0.9740441909972759,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "d97cb3c9bd4a4863",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.255,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Travel",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 397,
+    "total_tokens": 399
+   },
+   "confidence": 0.9993937117287399,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "df5a179ce8dd5a1a",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.257,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Travel",
+   "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 195,
+    "total_tokens": 197
+   },
+   "confidence": 0.9923487741848938,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "c07153f8c4c5c8f6",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.278,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Bicycles",
+   "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 288,
+    "total_tokens": 292
+   },
+   "confidence": 0.893925168768285,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "adb56f0e3cc043de",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.289,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Gardening and landscaping",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 315,
+    "total_tokens": 321
+   },
+   "confidence": 0.9841326994189892,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "4d8064720bd0c85b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.275,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Motor vehicle maintenance and repair",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 356,
+    "total_tokens": 362
+   },
+   "confidence": 0.9175045160962273,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "c85af5a89bc4ce0e",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "many at once",
+   "seconds": 0.288,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "Motor vehicle maintenance and repair",
+   "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 389,
+    "total_tokens": 395
+   },
+   "confidence": 0.47686468677908816,
+   "tool_calls": null,
+   "request": {
+    "messages": 1,
+    "last_role": "user",
+    "last_sha": "5f03a8c330d50e2b",
+    "tools": 0,
+    "keys": [
+     "extra_body",
+     "logprobs",
+     "max_tokens",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1857 @@
+{
+ "what": "Real complaints of the test set benchmarks/data/extraction_real/nhtsa.jsonl that name a recall campaign and state their vehicle, copied unchanged, each with the vehicle of its form (the test set's answer). `recalls` holds NHTSA's recall records for those vehicles (campaign, date, component, remedy) as its public service api.nhtsa.gov/recalls/recallsByVehicle returned them on 2026-12-02; whether a recall is on record for a vehicle is read from there.",
+ "licence": "US federal government records (NHTSA), public domain",
+ "recalls": {
+  "2019 ford flex": [
+   {
+    "NHTSACampaignNumber": "18V548000",
+    "ReportReceivedDate": "20/08/2018",
+    "Component": "ELECTRICAL SYSTEM:ALTERNATOR/GENERATOR/REGULATOR",
+    "Remedy": "Ford will notify owners, and dealers will inspect the alternator and starter motor power supply cables to verify that they are properly secured, correcting them as necessary, free of charge.  The recall began September 26, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S25."
+   },
+   {
+    "NHTSACampaignNumber": "24V951000",
+    "ReportReceivedDate": "20/12/2024",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Dealers will replace the rearview camera as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed January 22, 2025.  A second notice will be sent once the final remedy is available, anticipated March 2027. Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24S75."
+   },
+   {
+    "NHTSACampaignNumber": "25V695000",
+    "ReportReceivedDate": "14/10/2025",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were mailed on October 25, 2025. Additional letters will be mailed once the final remedy is available on each phase. Mustang owner notification letters were mailed January 2, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA9. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 14, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "25V732000",
+    "ReportReceivedDate": "24/10/2025",
+    "Component": "STRUCTURE:BODY",
+    "Remedy": "Dealers will repair or replace the B-pillar trim as necessary, free of charge. Owner notification letters were mailed November 17, 2026.  Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SB8. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 28, 2025."
+   }
+  ],
+  "2022 nissan leaf": [
+   {
+    "NHTSACampaignNumber": "23V048000",
+    "ReportReceivedDate": "02/02/2023",
+    "Component": "EQUIPMENT:OTHER:OWNERS/SERVICE/OTHER MANUAL",
+    "Remedy": "Nissan will mail an addendum with updated instructions on how to operate the defroster, free of charge.  Owner notification letters are expected to be mailed April 1, 2023.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is R22C5."
+   },
+   {
+    "NHTSACampaignNumber": "23V494000",
+    "ReportReceivedDate": "17/07/2023",
+    "Component": "VEHICLE SPEED CONTROL",
+    "Remedy": "Dealers will reprogram the vehicle control module (VCM), free of charge.  Owner notification letters are expected to be mailed August 30, 2023.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is R23A6."
+   },
+   {
+    "NHTSACampaignNumber": "24V071000",
+    "ReportReceivedDate": "02/02/2024",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Dealers will inspect the rearview camera and harness for damage and replace them as necessary.  If no damage is found, the dealer will apply protective tape and reroute the rearview camera harness.  Repairs will be performed free of charge.  Owner notification letters were mailed August 9, 2024.  Owners may contact Nissan customer service at 1-800-867-7669.  Nissan's number for this recall is R23D7."
+   },
+   {
+    "NHTSACampaignNumber": "25V655000",
+    "ReportReceivedDate": "01/10/2025",
+    "Component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "Remedy": "Owners are advised not to use Level 3 quick charging until the remedy is completed. Dealers will update the battery software, free of charge. Owner letters were mailed June 16, 2026. Owners may contact Nissan's Customer Service at 1-800-867-7669. Nissan's number for this recall is R25C8. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 4, 2025."
+   }
+  ],
+  "2017 ford f-150": [
+   {
+    "NHTSACampaignNumber": "18V894000",
+    "ReportReceivedDate": "18/12/2018",
+    "Component": "ENGINE",
+    "Remedy": "Ford will notify owners, and dealers will disable the block heater cable, free of charge.  Once parts are available, Dealers will replace the engine block heater cable, free of charge.  The recall began June 3, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S45."
+   },
+   {
+    "NHTSACampaignNumber": "19V278000",
+    "ReportReceivedDate": "08/04/2019",
+    "Component": "ENGINE",
+    "Remedy": "Ford will notify owners, and dealers will disable the engine block heater from being used.  When replacement cables become available, a second notice will be mailed and dealers will replace the engine block heater cord, free of charge.  The recall began May 31, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 19S11."
+   },
+   {
+    "NHTSACampaignNumber": "18V568000",
+    "ReportReceivedDate": "31/08/2018",
+    "Component": "SEAT BELTS:PRETENSIONER",
+    "Remedy": "Ford will notify owners, and dealers will remove the B-pillar insulation material and wiring harness tape, and install heat resistant tape, free of charge. The recall began September 28, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S27."
+   },
+   {
+    "NHTSACampaignNumber": "17V652000",
+    "ReportReceivedDate": "16/10/2017",
+    "Component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+    "Remedy": "Ford will notify owners, and dealers will inspect the door latch actuation cables and repair if necessary, and install water shields over the door latches, free of charge.  The recall began October 12, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17S33."
+   },
+   {
+    "NHTSACampaignNumber": "17V529000",
+    "ReportReceivedDate": "28/08/2017",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Ford will notify owners, and dealers will replace the passenger frontal air bag module, free of charge.  The recall began October 11, 2017.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17S26."
+   },
+   {
+    "NHTSACampaignNumber": "17V526000",
+    "ReportReceivedDate": "28/08/2017",
+    "Component": "SEAT BELTS:REAR/OTHER",
+    "Remedy": "Ford will notify owners, and dealers will inspect the seat belt assembly, replacing the attaching rivet as necessary, free of charge.  Interim notices informing owners of the safety risk were mailed October 18, 2017.  Owners will receive a second notice when the remedy becomes available.  Owners may contact Ford Customer Service at 1-866-436-7332.  Ford's number for this recall is 17C12."
+   },
+   {
+    "NHTSACampaignNumber": "17V331000",
+    "ReportReceivedDate": "22/05/2017",
+    "Component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+    "Remedy": "Ford will notify owners, and dealers will remove the accessory covers and refund the purchase price.  The recall began July 13, 2017.  Owners may contact Ford at 1-866-436-7332.  Ford's number for the recall is 17C09."
+   },
+   {
+    "NHTSACampaignNumber": "17V053000",
+    "ReportReceivedDate": "25/01/2017",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "Remedy": "Ford will notify owners, and dealers will reprogram the instrument cluster, free of charge.  The recall began February 20, 2017.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17C01."
+   },
+   {
+    "NHTSACampaignNumber": "17V332000",
+    "ReportReceivedDate": "22/05/2017",
+    "Component": "SEATS:FRONT ASSEMBLY:RECLINER",
+    "Remedy": "Ford will notify owners, and dealers will inspect and, if necessary, replace the seat back frame, free of charge.  The recall began on June 7, 2017.  Owners may contact Ford at 1-866-436-7332.  Ford's number for this recall is 17C08."
+   },
+   {
+    "NHTSACampaignNumber": "17V671000",
+    "ReportReceivedDate": "24/10/2017",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:LEVER AND LINKAGE:COLUMN SHIFT",
+    "Remedy": "Ford will notify owners, and dealers will replace the roll pin with an updated part, free of charge.  The recall is expected to begin December 2017.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17S36."
+   },
+   {
+    "NHTSACampaignNumber": "18V213000",
+    "ReportReceivedDate": "04/04/2018",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Ford will notify owners, and dealers will inspect the transmission to make sure it has the roll pin, installing one if it is missing, free of charge.  The recall began on April 13, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S09."
+   },
+   {
+    "NHTSACampaignNumber": "17V599000",
+    "ReportReceivedDate": "25/09/2017",
+    "Component": "SEATS",
+    "Remedy": "Ford will notify owners, and dealers will replace the front passenger manual seat track, free of charge.  The recall is expected to begin November 6, 2017.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17C17."
+   },
+   {
+    "NHTSACampaignNumber": "20V332000",
+    "ReportReceivedDate": "08/06/2020",
+    "Component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+    "Remedy": "Ford will notify owners, and dealers will replace the brake master cylinder and inspect the brake booster, replacing it as necessary, free of charge.  Ford issued owners an interim notification on June 30, 2020.  The recall began on October 28, 2020.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 20S31."
+   },
+   {
+    "NHTSACampaignNumber": "21E027000",
+    "ReportReceivedDate": "12/04/2021",
+    "Component": "SUSPENSION:FRONT:CONTROL ARM:UPPER BALL JOINT",
+    "Remedy": "DRiV will notify owners, and dealers will inspect, and if necessary replace the ball joint, free of charge.  Owner letters were mailed May 5, 2021.  Owners may contact Tenneco Automotive customer service at 1-877-489-6659."
+   },
+   {
+    "NHTSACampaignNumber": "22V150000",
+    "ReportReceivedDate": "11/03/2022",
+    "Component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST",
+    "Remedy": "Dealers will replace the brake master cylinder.  If the master cylinder is leaking, the brake booster will also be replaced.  Repairs will be performed free of charge.  An interim owner notification letter notifying customers of the safety defect were mailed on April 29, 2022.  Owner notification letters were mailed April 29, 2022.  This recall is an expansion of NHTSA recall number 20V-332.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S11."
+   },
+   {
+    "NHTSACampaignNumber": "25V236000",
+    "ReportReceivedDate": "11/04/2025",
+    "Component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+    "Remedy": "Dealers will replace the brake master cylinder.  If the master cylinder is leaking, the brake booster will also be replaced. Repairs will be performed free of charge. Owner notification letters were mailed September 25, 2025. Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 25S37. This recall is an expansion of NHTSA recall number 22V-150."
+   },
+   {
+    "NHTSACampaignNumber": "26V237000",
+    "ReportReceivedDate": "14/04/2026",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Dealers will update the powertrain control module software, free of charge. Owner notification letters were mailed July 24, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S28. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on April 15, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V370000",
+    "ReportReceivedDate": "09/06/2026",
+    "Component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "Remedy": "Dealers will update the Instrument Panel Cluster Assembly (IPC) software, free of charge. Owner notification letters were mailed July 17, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C26. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov on July 6, 2026."
+   }
+  ],
+  "2023 nissan ariya": [
+   {
+    "NHTSACampaignNumber": "23V131000",
+    "ReportReceivedDate": "28/02/2023",
+    "Component": "STEERING:CRITICAL FASTENERS",
+    "Remedy": "Owners are advised to contact their dealer for transport and immediate repair if the steering wheel feels loose when gently rocking the wheel forward and back with their hands.  Dealers will replace the steering wheel bolt, free of charge.  Nissan began notifying owners on March 2, 2023 via phone and will follow up with owner notification letters beginning on March 30, 2023.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is PC956."
+   },
+   {
+    "NHTSACampaignNumber": "23V657000",
+    "ReportReceivedDate": "28/09/2023",
+    "Component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:INVERTER",
+    "Remedy": "Dealers will reprogram the inverter software, free of charge.  Owner notification letters were mailed October 20, 2023.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is R23C6."
+   },
+   {
+    "NHTSACampaignNumber": "24V391000",
+    "ReportReceivedDate": "03/06/2024",
+    "Component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION MOTOR",
+    "Remedy": "Dealers will replace the front traction motor assembly, free of charge.  Owner notification letters were mailed July 26, 2024.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is R24A3."
+   },
+   {
+    "NHTSACampaignNumber": "24V560000",
+    "ReportReceivedDate": "25/07/2024",
+    "Component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:INVERTER",
+    "Remedy": "Dealers will inspect the vehicle's inverter software version and update the software, if necessary, free of charge.  Owner notification letters were mailed September 12, 2024.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is R24A8."
+   }
+  ],
+  "2010 honda cr-v": [
+   {
+    "NHTSACampaignNumber": "18V661000",
+    "ReportReceivedDate": "27/09/2018",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the passenger frontal air bag inflator, free of charge. The recall began November 6, 2018.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are M2J and S2K."
+   },
+   {
+    "NHTSACampaignNumber": "19V182000",
+    "ReportReceivedDate": "06/03/2019",
+    "Component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the driver's air bag inflator with an alternate inflator, free of charge.  The recall began April 10, 2019.  Honda owners may contact customer service at 1-888-234-2138.  Honda's number for this recall is O41.  Acura owners may contact customer service at 1-888-234-2138.  Acura's number for this recall is U40."
+   },
+   {
+    "NHTSACampaignNumber": "18V268000",
+    "ReportReceivedDate": "26/04/2018",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will inspect and, if necessary, replace the passenger frontal air bag module assembly, free of charge.  The recall began June 22, 2018.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are K1P, and M1O."
+   },
+   {
+    "NHTSACampaignNumber": "19V500000",
+    "ReportReceivedDate": "27/06/2019",
+    "Component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the driver frontal air bag inflator, free of charge.  The recall began August 12, 2019.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are S5B and W59."
+   },
+   {
+    "NHTSACampaignNumber": "19V502000",
+    "ReportReceivedDate": "27/06/2019",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the passenger frontal air bag inflator, free of charge.  The recall began August 12, 2019.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are F5F and Q5E."
+   },
+   {
+    "NHTSACampaignNumber": "19V378000",
+    "ReportReceivedDate": "16/05/2019",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will inspect the inflator installation and, if necessary, replace the passenger frontal air bag module assembly, free of charge.  The recall began July 5, 2019.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are M4O, P4R, T4Q, and W4P."
+   },
+   {
+    "NHTSACampaignNumber": "17V417000",
+    "ReportReceivedDate": "29/06/2017",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will inspect and, if necessary, replace the passenger frontal air bag inflator, free of charge.  The recall began on August 3, 2017.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is KF9."
+   },
+   {
+    "NHTSACampaignNumber": "17V545000",
+    "ReportReceivedDate": "31/08/2017",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the passenger frontal air bag module assembly, free of charge.  The recall began October 30, 2017.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are O07, Y0A, N06, G05, M04, Y01, and O09."
+   },
+   {
+    "NHTSACampaignNumber": "17V030000",
+    "ReportReceivedDate": "10/01/2017",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the front passenger side air bag inflator, free of charge.  The manufacturer has mailed an interim notification, and will send a second notification when parts are available.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are KE1 and KE2."
+   },
+   {
+    "NHTSACampaignNumber": "18V042000",
+    "ReportReceivedDate": "09/01/2018",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the passenger frontal air bag inflator, free of charge.  The recall began February 16, 2018.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are B0K and L0J."
+   },
+   {
+    "NHTSACampaignNumber": "16V061000",
+    "ReportReceivedDate": "03/02/2016",
+    "Component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the inflator, free of charge. The recall began March 2017.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are JY0, JY1, and JY2."
+   },
+   {
+    "NHTSACampaignNumber": "16V346000",
+    "ReportReceivedDate": "24/05/2016",
+    "Component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "Remedy": "Honda will notify owners, and dealers will replace the inflator, free of charge. The recall began March 2017.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall is KA4, KA5, KA6, and KA7."
+   },
+   {
+    "NHTSACampaignNumber": "11V395000",
+    "ReportReceivedDate": "04/08/2011",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+    "Remedy": "HONDA WILL NOTIFY OWNERS AND DEALERS WILL UPDATE THE AUTOMATIC TRANSMISSION CONTROL MODULE SOFTWARE FREE OF CHARGE.  THE SAFETY RECALL BEGAN ON AUGUST 27, 2011.  OWNERS MAY CONTACT HONDA AUTOMOBILE CUSTOMER SERVICE AT 1-800-999-1009."
+   },
+   {
+    "NHTSACampaignNumber": "11V004000",
+    "ReportReceivedDate": "06/01/2011",
+    "Component": "ELECTRICAL SYSTEM",
+    "Remedy": "DEALER WILL INSPECT AND REPLACE THE IGNITION WIRING HARNESS CONNECTOR FREE OF CHARGE.  THE SAFETY RECALL IS EXPECTED TO BEGIN ON OR BEFORE JANUARY 24, 2011.  OWNERS MAY CONTACT HONDA AT 1-800-999-1009."
+   },
+   {
+    "NHTSACampaignNumber": "23V228000",
+    "ReportReceivedDate": "30/03/2023",
+    "Component": "STRUCTURE:FRAME AND MEMBERS",
+    "Remedy": "Dealers will inspect and install a support brace or repair the rear frame, as necessary, free of charge.  Depending on the extent of any corrosion damage, Honda may offer to repurchase the vehicle.  Owner notification letters were mailed May 22, 2023.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is UE3."
+   }
+  ],
+  "2022 chevrolet equinox": [
+   {
+    "NHTSACampaignNumber": "21V612000",
+    "ReportReceivedDate": "05/08/2021",
+    "Component": "TIRES",
+    "Remedy": "Dealers will inspect the tire DOT numbers, and replace any affected tires, free of charge.  Owner notification letters were mailed on August 31, 2021.  Owners may contact GMC customer service at 1-800-462-8782; and Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is N212343560."
+   },
+   {
+    "NHTSACampaignNumber": "22V359000",
+    "ReportReceivedDate": "19/05/2022",
+    "Component": "SEATS",
+    "Remedy": "Dealers will inspect the driver's seat and replace the cushion frame, as necessary, free of charge.  Owner notification letters were mailed June 23, 2022.  Owners may contact Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006.  GM's number for this recall is N212356050."
+   },
+   {
+    "NHTSACampaignNumber": "22V724000",
+    "ReportReceivedDate": "29/09/2022",
+    "Component": "SEATS",
+    "Remedy": "Dealers will inspect the driver's seat and replace the seat cushion frame, if necessary, free of charge.  Owner notification letters were mailed on November 4, 2022.  Owners may contact Chevrolet customer service at 1-800-222-1020 or GMC customer service at 1-800-462-8782.  GMC's number for this recall is N222377890."
+   },
+   {
+    "NHTSACampaignNumber": "23V013000",
+    "ReportReceivedDate": "19/01/2023",
+    "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP:CONTROL/DRIVE MODULE",
+    "Remedy": "Dealers will replace the fuel pump module, free of charge.  Owner notification letters were mailed June 5, 2023.  Owners may contact Chevrolet customer service at 1-800-222-1020 or GMC customer service at 1-800-462-8782.  GM's number for this recall is N222372310."
+   },
+   {
+    "NHTSACampaignNumber": "23V339000",
+    "ReportReceivedDate": "11/05/2023",
+    "Component": "CHILD SEAT:VEHICLE LATCH ANCHOR",
+    "Remedy": "Owners are advised to install child seats using the vehicle's rear seat belts until the remedy is complete.  Dealers will inspect the latch anchorage bars, and remove and replace the finish, as necessary, free of charge.  Owner notification letters were mailed June 2, 2023.  Owners may contact Chevrolet customer service at 1-800-222-1020 or GMC customer service at 1-800-462-8782.  GM's number for this recall is N232403240."
+   }
+  ],
+  "2018 ford explorer": [
+   {
+    "NHTSACampaignNumber": "19V633000",
+    "ReportReceivedDate": "28/08/2019",
+    "Component": "SEATS:FRONT ASSEMBLY:RECLINER",
+    "Remedy": "Ford will notify owners, and Ford and Lincoln dealers will inspect the seat structure and replace them, as necessary, free of charge.  The recall began October 21, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 19C07."
+   },
+   {
+    "NHTSACampaignNumber": "18V807000",
+    "ReportReceivedDate": "14/11/2018",
+    "Component": "FUEL SYSTEM, GASOLINE",
+    "Remedy": "Ford will notify owners, and dealers will replace the fuel line assembly, free of charge.  The recall began December 7, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S35."
+   },
+   {
+    "NHTSACampaignNumber": "21V316000",
+    "ReportReceivedDate": "05/05/2021",
+    "Component": "STRUCTURE:BODY",
+    "Remedy": "Dealers will install push-pins and replace any damaged rail clips and roof rail covers, as necessary, free of charge.  The interim owner notification letter was mailed on June 22, 2021.  Owner notification letters (remedy available) were mailed on October 1, 2021.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 21S22."
+   },
+   {
+    "NHTSACampaignNumber": "24V031000",
+    "ReportReceivedDate": "19/01/2024",
+    "Component": "STRUCTURE:BODY:ROOF AND PILLARS",
+    "Remedy": "Dealers will inspect and replace the A-pillar trim as necessary, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model years. Owner notification letters were mailed between July 18, 2024 and December 16, 2025. Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24S02."
+   },
+   {
+    "NHTSACampaignNumber": "25V685000",
+    "ReportReceivedDate": "10/10/2025",
+    "Component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+    "Remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded blanking plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed December 3, 2025. Additional letters will be sent once the final remedy is available, anticipated December 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA4. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 15, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "26V101000",
+    "ReportReceivedDate": "20/02/2026",
+    "Component": "SUSPENSION:REAR",
+    "Remedy": "Dealers will replace the toe links, free of charge. Owner notification letters were mailed on March 16, 2026. Owners may contact Ford Customer Service at 1-866-436-7332. Ford's number for this recall is 26S08. This recall is an expansion of previous NHTSA recall number 21V537. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning February 25, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V448000",
+    "ReportReceivedDate": "14/07/2026",
+    "Component": "STRUCTURE:BODY",
+    "Remedy": "Dealers will inspect the roof rail covers and as necessary, repair or replace the push-pins, rail clips, or roof rail covers, free of charge. Interim letters, notifying owners of the safety risk, were mailed August 28, 2026. Additional letters will be sent once the remedy is available, anticipated in January 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S54. This recall expands previous NHTSA recall number 21V316. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on July 16, 2026."
+   }
+  ],
+  "2023 ford f-150": [
+   {
+    "NHTSACampaignNumber": "23V070000",
+    "ReportReceivedDate": "10/02/2023",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Dealers will inspect and, if necessary, replace the transmissions, free of charge.  Owner notification letters were mailed April 25, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S06."
+   },
+   {
+    "NHTSACampaignNumber": "23V072000",
+    "ReportReceivedDate": "10/02/2023",
+    "Component": "AIR BAGS:FRONTAL",
+    "Remedy": "Dealers will replace the passenger instrument panel top cover, free of charge.  Owner notification letters were mailed March 16, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23C01."
+   },
+   {
+    "NHTSACampaignNumber": "23V128000",
+    "ReportReceivedDate": "24/02/2023",
+    "Component": "POWER TRAIN:AXLE ASSEMBLY",
+    "Remedy": "Dealers will replace the front axle pinion gear set.  If there is a broken front axle pinion, the entire axle assembly will be replaced.  Repairs will be performed free of charge.  Owner notification letters were mailed April 21, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S07."
+   },
+   {
+    "NHTSACampaignNumber": "23V509000",
+    "ReportReceivedDate": "21/07/2023",
+    "Component": "PARKING BRAKE:ELECTRICAL",
+    "Remedy": "Dealers will install a protective tie strap, tape wrap, and replace the harness as necessary, free of charge. Owner notification letters were mailed February 12, 2024.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S35."
+   },
+   {
+    "NHTSACampaignNumber": "23V847000",
+    "ReportReceivedDate": "15/12/2023",
+    "Component": "STEERING:COLUMN",
+    "Remedy": "Dealers will inspect and replace the clock spring as necessary, free of charge.  Owner notification letters were mailed on May 3, 2024.  Owners may contact Ford customer service at 1-866-436-7332."
+   },
+   {
+    "NHTSACampaignNumber": "23V896000",
+    "ReportReceivedDate": "22/12/2023",
+    "Component": "POWER TRAIN:AXLE HUBS",
+    "Remedy": "Dealers will replace the left and right rear axle shaft assemblies, free of charge.  Owner notification letters were mailed on May 9, 2025.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S65."
+   },
+   {
+    "NHTSACampaignNumber": "24V852000",
+    "ReportReceivedDate": "08/11/2024",
+    "Component": "EQUIPMENT:OTHER:LABELS",
+    "Remedy": "Ford will mail owners the warning labels, free of charge.  Owner notification letters were mailed December 19, 2024.  Owners may call Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24C39."
+   },
+   {
+    "NHTSACampaignNumber": "25V315000",
+    "ReportReceivedDate": "09/05/2025",
+    "Component": "BACK OVER PREVENTION:SOFTWARE",
+    "Remedy": "The accessory protocol interface module (APIM) software will be updated by a dealer or through an over-the-air update, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were mailed on June 26, 2025. Additional letters will be mailed once the final remedy is available on each phase. Owner notification letters were sent on October 8, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S49."
+   },
+   {
+    "NHTSACampaignNumber": "25V512000",
+    "ReportReceivedDate": "08/08/2025",
+    "Component": "POWER TRAIN:AXLE HUBS",
+    "Remedy": "Dealers will replace the left and right rear axle shaft assemblies, free of charge. This is a phased recall.  Ford owners will receive letters in multiple phases, beginning August 2025 through Winter 2025. Phase 1 will include 2023 F-150 model year vehicles. Phase 2 will include 2025 F-150 model year vehicles and Phase 3 will include 2024  F-150 model year vehicles. Interim owner notification letters informing owners of the safety risk were mailed August 22, 2025. Owner notification letters were mailed August 22, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S82. This recall expands previous NHTSA recall number 23V896."
+   },
+   {
+    "NHTSACampaignNumber": "25V729000",
+    "ReportReceivedDate": "24/10/2025",
+    "Component": "VISIBILITY:SUN/MOON ROOF ASSEMBLY",
+    "Remedy": "Dealers will inspect and repair the moonroof wind deflector as necessary, free of charge. Owner notification letters were mailed November 10, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SB7. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 30, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "26V104000",
+    "ReportReceivedDate": "21/02/2026",
+    "Component": "ELECTRICAL SYSTEM: INTEGRATED TRAILER BRAKE CONTROL",
+    "Remedy": "The integrated trailer module software will be updated by a dealer, or through an over-the-air (OTA) update, free of charge. Owner notification letters were mailed March 25, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C10. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning March 17, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V489000",
+    "ReportReceivedDate": "28/07/2026",
+    "Component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "Remedy": "The accessory protocol interface module (APIM) software will be updated by a dealer or through an over-the-air (OTA) update, free of charge. Owner notification letters were mailed October 9, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C37. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on July 31, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V578000",
+    "ReportReceivedDate": "09/09/2026",
+    "Component": "FUEL SYSTEM, GASOLINE:STORAGE:TANK ASSEMBLY:MOUNTING",
+    "Remedy": "Dealers will inspect and replace the fuel tank straps, as necessary, free of charge. Owner notification letters were mailed September 21, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S69. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning September 14, 2026."
+   }
+  ],
+  "2024 jeep wrangler 4xe": [
+   {
+    "NHTSACampaignNumber": "24V720000",
+    "ReportReceivedDate": "27/09/2024",
+    "Component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "Remedy": "This recall is replaced by NHTSA recall number 25V741. Vehicles already repaired under this recall will need to have the new remedy completed. Owners are advised to park outside and away from structures, and not to recharge their vehicles until they are repaired.  Dealers will update the high voltage battery pack software and replace the battery pack assembly, if necessary, free of charge.  Interim notification letters, notifying owners of the safety risk, were mailed October 11, 2024.  Owner notification letters were mailed beginning December 2024.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is 95B.  Vehicles in this recall that were previously recalled for the same issue under NHTSA Recall 23V-787 will need to have the new remedy performed."
+   },
+   {
+    "NHTSACampaignNumber": "25V710000",
+    "ReportReceivedDate": "17/10/2025",
+    "Component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:HYBRID MANAGEMENT:POWER CONTROL UNIT/MODULE (HPCU):SOFTWARE",
+    "Remedy": "Dealers will update the telematics box module software, free or charge. Interim notification letters, notifying owners of the safety risk, were mailed November 20, 2025. Additional letters will be sent once the final remedy is available. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is A7C. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 23, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "25V766000",
+    "ReportReceivedDate": "06/11/2025",
+    "Component": "ENGINE",
+    "Remedy": "Dealers will install a software update and replace the block or engine as necessary, free of charge. Owner notification letters were mailed beginning May 7, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 78C. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov beginning November 13, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "26V363000",
+    "ReportReceivedDate": "04/06/2026",
+    "Component": "STEERING:HYDRAULIC POWER ASSIST:PUMP",
+    "Remedy": "Owners are advised to park outside and away from structures, until their vehicle is repaired. Dealers will inspect and replace the wiring and electric hydraulic power steering pump, as necessary, free of charge. Owner notification letters are expected to be mailed July 9, 2026. Owners may contact FCA US LLC customer service at 1-800-853-1403. FCA US LLC's number for this recall is 21D. The Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov on June 11, 2026."
+   }
+  ],
+  "2022 jeep grand cherokee": [
+   {
+    "NHTSACampaignNumber": "23V577000",
+    "ReportReceivedDate": "14/08/2023",
+    "Component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "Remedy": "Dealers will update the Central Vision Park Assist Module software, free of charge.  Owner notification letters were mailed August 31, 2023.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 56A."
+   },
+   {
+    "NHTSACampaignNumber": "24V111000",
+    "ReportReceivedDate": "15/02/2024",
+    "Component": "VISIBILITY:DEFROSTER/DEFOGGER/HVAC SYSTEM",
+    "Remedy": "Dealers will update the HCP software, free of charge.  Owner notification letters were mailed February 29, 2024.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is 04B."
+   },
+   {
+    "NHTSACampaignNumber": "24V132000",
+    "ReportReceivedDate": "22/02/2024",
+    "Component": "SUSPENSION:FRONT:CONTROL ARM:UPPER BALL JOINT",
+    "Remedy": "Dealers will replace the upper control arm pinch bolts, free of charge.  Owner notification letters were mailed April 2, 2024.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA's number for this recall is 10B."
+   },
+   {
+    "NHTSACampaignNumber": "24V289000",
+    "ReportReceivedDate": "25/04/2024",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Dealers will secure the coaxial cable connection, free of charge.  All affected vehicles have been remedied.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 40B."
+   },
+   {
+    "NHTSACampaignNumber": "24V436000",
+    "ReportReceivedDate": "13/06/2024",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Dealers will update the radio software or the software will be OTA, \"Over-The-Air,\" free of charge.  Owner notification letters were mailed beginning July 9, 2024.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's numbers for this recall are 66B and 79B."
+   },
+   {
+    "NHTSACampaignNumber": "24V897000",
+    "ReportReceivedDate": "27/11/2024",
+    "Component": "AIR BAGS:SIDE/WINDOW",
+    "Remedy": "Dealers secured the connector, free of charge.  All affected vehicles have been remedied.  Owner notification letters were mailed December 17, 2024.  Owners may contact FCA customer service at 1-800-853-1403.  FCA's number for this recall is B3B."
+   },
+   {
+    "NHTSACampaignNumber": "25V083000",
+    "ReportReceivedDate": "13/02/2025",
+    "Component": "EQUIPMENT:ELECTRICAL:INFOTAINMENT:VIDEO (TOUCH)SCREEN/MONITOR/UNIT",
+    "Remedy": "Dealers replaced the DCSD, free of charge.  All affected vehicles have been repaired.  Owner notification letters were mailed February 27, 2025.  Owners may contact Chrysler customer service at 800-853-1403.  Chrysler's number for this recall is 11C."
+   },
+   {
+    "NHTSACampaignNumber": "25V576000",
+    "ReportReceivedDate": "04/09/2025",
+    "Component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM",
+    "Remedy": "Dealers will update the hybrid control processer software, free of charge. Owner notification letters were mailed October 14, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 73C. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning September 11, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "25V741000",
+    "ReportReceivedDate": "30/10/2025",
+    "Component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "Remedy": "Owners are advised to park outside and away from structures and not to charge their vehicles until the remedy is completed. Dealers will update the high voltage battery software, and replace the high voltage battery, as necessary, free of charge. Some owner notification letters were mailed beginning December 17, 2025. The remaining owner notification letters will be mailed at a later date.  Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 68C. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 6, 2025. Vehicles that were previously recalled for the same issue under NHTSA Recalls 24V720 and 23V787 will need to have the new remedy performed."
+   },
+   {
+    "NHTSACampaignNumber": "26V051000",
+    "ReportReceivedDate": "29/01/2026",
+    "Component": "SUSPENSION:REAR:SPRINGS:COIL SPRINGS",
+    "Remedy": "Dealers will inspect and repair the rear coil spring assembly, as necessary, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed February 12, 2026. Additional letters will be sent once the final remedy is available, anticipated in March 2026. Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 20D. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on January 30, 2026. This recall replaces NHTSA recall number 23V413. Vehicles already repaired under the previous recall will need to have the new remedy completed."
+   },
+   {
+    "NHTSACampaignNumber": "26V328000",
+    "ReportReceivedDate": "21/05/2026",
+    "Component": "AIR BAGS: AIR BAG/RESTRAINT CONTROL MODULE:SOFTWARE",
+    "Remedy": "Dealers will update the occupant restraint controller module software, free of charge. Some owner notification letters are expected to be mailed June 18, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 01D. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov on May 28, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V413000",
+    "ReportReceivedDate": "30/06/2026",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "Remedy": "Dealers will update the shifter module software, free of charge. Owner notification letters were mailed August 20, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 30D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning July 9, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V562000",
+    "ReportReceivedDate": "01/09/2026",
+    "Component": "SUSPENSION:REAR:SPRINGS:COIL SPRINGS",
+    "Remedy": "Dealers will replace the rear coil spring lower isolators, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed September 29, 2026. Additional letters will be sent once the final remedy is available. Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 89D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov on September 9, 2026. This recall replaces NHTSA recall numbers 26V051 and 23V413. Vehicles already repaired under the previous recalls will need to have the new remedy completed."
+   }
+  ],
+  "2021 yamaha xmax": [
+   {
+    "NHTSACampaignNumber": "25V778000",
+    "ReportReceivedDate": "13/11/2025",
+    "Component": "ENGINE AND ENGINE COOLING:CRITICAL FASTENERS",
+    "Remedy": "Owners are advised not to ride their scooter until the remedy has been completed.  Dealers will install a new camshaft plate kit, free of charge. Owner notification letters are expected to be mailed November 20, 2025.  Owners may contact Yamaha's customer service at 1-800-962-7926.  Yamaha's number for this recall is 990184. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 24, 2025."
+   }
+  ],
+  "2018 ram 2500": [
+   {
+    "NHTSACampaignNumber": "18E096000",
+    "ReportReceivedDate": "16/10/2018",
+    "Component": "STEERING:LINKAGES",
+    "Remedy": "Streetcar will notify owners and dealers will inspect and install a new steering knuckle, free of charge.  The recall began December 3, 2018.   Owners may contact AEV customer service at 1-248-926-0256, extension 500."
+   },
+   {
+    "NHTSACampaignNumber": "19V347000",
+    "ReportReceivedDate": "09/05/2019",
+    "Component": "LATCHES/LOCKS/LINKAGES:TAILGATE:LATCH",
+    "Remedy": "Chrysler will notify owners, and dealers will repair the tailgate latch, free of charge.  The recall began May 23, 2019.  Chrysler is expected to notify owners of the expanded population on October 18, 2019.  Owners may contact FCA US customer service at 1-800-853-1403.  FCA US's number for this recall is V44.  Note: 2015-2017 MY Ram 1500 pickup trucks with truck beds other than 8 foot, are currently covered under NHTSA recall 18V-486 for this issue."
+   },
+   {
+    "NHTSACampaignNumber": "18V398000",
+    "ReportReceivedDate": "14/06/2018",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Chrysler will notify owners, and dealers will replace the rearview mirror, free of charge.  The recall began August 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U56."
+   },
+   {
+    "NHTSACampaignNumber": "18V332000",
+    "ReportReceivedDate": "17/05/2018",
+    "Component": "ELECTRICAL SYSTEM:WIRING",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect the software, and perform a software flash on the engine or powertrain control module, free of charge.  The recall began June 4, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Note: Owners are advised to stop using cruise control until the software update has been performed.  In the event that cruise control cannot be disengaged while driving, owners should firmly and steadily apply the brakes and shift the transmission to neutral, placing the vehicle in park once it has stopped."
+   },
+   {
+    "NHTSACampaignNumber": "19V021000",
+    "ReportReceivedDate": "25/01/2019",
+    "Component": "STEERING:LINKAGES:DRAG:LINK:CONNECTION",
+    "Remedy": "Chrysler will notify owners, and dealers will check the steering linkage jam nut tightness, replacing the drag link assembly or welding the nut to the adjuster sleeve, free of charge.  The recall began March 22, 2019.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is V06."
+   },
+   {
+    "NHTSACampaignNumber": "17V824000",
+    "ReportReceivedDate": "21/12/2017",
+    "Component": "EQUIPMENT",
+    "Remedy": "Chrysler will notify owners instructing them to contact Kidde for a replacement fire extinguisher, free of charge.  The recall began February 14, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403 or Kidde customer service service toll-free at 1-855-262-3540, or online at www.kidde.com and click on \"Product Safety Recall\" for more information. Chrysler's number for this recall is T82."
+   },
+   {
+    "NHTSACampaignNumber": "18V100000",
+    "ReportReceivedDate": "08/02/2018",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Chrysler will notify owners and dealers will update the Body Control Module software.  Dealers will also test the BTSI operation, replacing the solenoid as necessary.  The recall began February 26, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U11."
+   },
+   {
+    "NHTSACampaignNumber": "24V896000",
+    "ReportReceivedDate": "27/11/2024",
+    "Component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE",
+    "Remedy": "Dealers will replace the brake HCU, or replace the HCU motor, free of charge.  Owner notification letters were mailed beginning January 9, 2025.  Owners may contact FCA customer service at 1-800-853-1403.  FCA's number for this recall is C4B."
+   },
+   {
+    "NHTSACampaignNumber": "25V010000",
+    "ReportReceivedDate": "16/01/2025",
+    "Component": "AIR BAGS:SIDE/WINDOW:CURTAIN:INFLATOR",
+    "Remedy": "Dealers will replace one or both side curtain air bags, as necessary, free of charge.  Owner notification letters were mailed February 13, 2025.  Owners may contact FCA customer service at 1-800-853-1403.  FCA's numbers for this recall are 05C, 09C, and 10C."
+   },
+   {
+    "NHTSACampaignNumber": "25V592000",
+    "ReportReceivedDate": "11/09/2025",
+    "Component": "AIR BAGS:SIDE/WINDOW:CURTAIN:INFLATOR",
+    "Remedy": "Dealers will replace one or both side curtain air bags, as necessary, free of charge. Owner notification letters were mailed September 25, 2025. Owners may contact FCA customer service at 1-800-853-1403. FCA's numbers for this recall are 83C, 91C, and 92C. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning September 18, 2025."
+   }
+  ],
+  "2018 ford expedition": [
+   {
+    "NHTSACampaignNumber": "18V392000",
+    "ReportReceivedDate": "12/06/2018",
+    "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "Remedy": "Ford will notify owners, and dealers will replace the high pressure fuel pump and associated components, free of charge.  The recall began July 17, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S17."
+   },
+   {
+    "NHTSACampaignNumber": "18V805000",
+    "ReportReceivedDate": "14/11/2018",
+    "Component": "SEATS:MID/REAR ASSEMBLY",
+    "Remedy": "Ford will notify owners, and dealers will inspect the second row center seat for any missing J-channel reinforcement brackets,  replacing the center seat frame assembly as necessary, free of charge.  An interim owner notification was sent on December 21, 2018.  A second letter will be mailed once the remedy is available.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S37"
+   },
+   {
+    "NHTSACampaignNumber": "17V775000",
+    "ReportReceivedDate": "01/12/2017",
+    "Component": "SEATS:MID/REAR ASSEMBLY",
+    "Remedy": "Ford will notify owners, and dealers will inspect the second row outboard seats for proper seat adjustment travel, replacing the seat frame assembly if necessary.  Dealers will also inspect the bolts attaching the seat back to the seat base for the proper installation, correcting it as necessary.  These repairs will be made free of charge.  The recall began on January 10, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17C20."
+   },
+   {
+    "NHTSACampaignNumber": "18V213000",
+    "ReportReceivedDate": "04/04/2018",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Ford will notify owners, and dealers will inspect the transmission to make sure it has the roll pin, installing one if it is missing, free of charge.  The recall began on April 13, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S09."
+   },
+   {
+    "NHTSACampaignNumber": "18V058000",
+    "ReportReceivedDate": "16/01/2018",
+    "Component": "VISIBILITY:POWER WINDOW DEVICES AND CONTROLS",
+    "Remedy": "Ford will notify owners, and dealers will inspect the second row window electronic control modules, and replace them as necessary based on their build date codes, free of charge.  The recall began on February 16, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18C01."
+   },
+   {
+    "NHTSACampaignNumber": "18V214000",
+    "ReportReceivedDate": "04/04/2018",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "Remedy": "Ford will notify owners, and dealers will inspect the shift cable locking clip and properly seat it, if necessary, free of charge.  The recall began on April 13, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for the recall is 18S10."
+   },
+   {
+    "NHTSACampaignNumber": "23V420000",
+    "ReportReceivedDate": "09/06/2023",
+    "Component": "EQUIPMENT:OTHER:OWNERS/SERVICE/OTHER MANUAL",
+    "Remedy": "Ford will mail the Owner's Manual addendums that describe how to adjust and remove the head restraints for the center seating positions, free of charge.  Owner notification letters were mailed July 21, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23C20."
+   },
+   {
+    "NHTSACampaignNumber": "24V099000",
+    "ReportReceivedDate": "10/02/2024",
+    "Component": "SEAT BELTS:PRETENSIONER",
+    "Remedy": "Dealers will replace the seat belt retractors, as necessary.  Additionally, dealers will install an HVAC drain tube elbow if it is missing.  Repairs will be performed free of charge.  Owner notification letters were mailed on July 8, 2024.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24S06."
+   },
+   {
+    "NHTSACampaignNumber": "24V852000",
+    "ReportReceivedDate": "08/11/2024",
+    "Component": "EQUIPMENT:OTHER:LABELS",
+    "Remedy": "Ford will mail owners the warning labels, free of charge.  Owner notification letters were mailed December 19, 2024.  Owners may call Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24C39."
+   },
+   {
+    "NHTSACampaignNumber": "25V197000",
+    "ReportReceivedDate": "23/05/2025",
+    "Component": "SEAT BELTS:PRETENSIONER",
+    "Remedy": "Dealers will replace the seat belt retractors as necessary, free of charge. Owner notification letters were mailed October 22, 2025. Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 25S31. Some vehicles in this recall that were previously inspected under recall 24V-099 and did not have parts replaced will need to have this new recall remedy completed."
+   },
+   {
+    "NHTSACampaignNumber": "25V236000",
+    "ReportReceivedDate": "11/04/2025",
+    "Component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+    "Remedy": "Dealers will replace the brake master cylinder.  If the master cylinder is leaking, the brake booster will also be replaced. Repairs will be performed free of charge. Owner notification letters were mailed September 25, 2025. Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 25S37. This recall is an expansion of NHTSA recall number 22V-150."
+   },
+   {
+    "NHTSACampaignNumber": "26V344000",
+    "ReportReceivedDate": "27/05/2026",
+    "Component": "SEAT BELTS:PRETENSIONER",
+    "Remedy": "Dealers will inspect and replace the seat belt retractors as necessary, free of charge.Owner notification letters were mailed November 24, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S34. This recall replaces and expands previous NHTSA recalls 24V099 and 25V197. Vehicles previously inspected or repaired under the prior recalls will need the new repair completed."
+   },
+   {
+    "NHTSACampaignNumber": "26V368000",
+    "ReportReceivedDate": "09/06/2026",
+    "Component": "STRUCTURE:INTERIOR PANELS:CENTER CONSOLE",
+    "Remedy": "Dealers will inspect and replace the center consoles as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed June 16, 2026. Additional letters will be sent once the remedy is available, anticipated in January 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S38. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on June 10, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V402000",
+    "ReportReceivedDate": "24/06/2026",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Dealers will update the powertrain control module software, and inspect and replace any damaged transmission components as necessary, free of charge. Owner notification letters were mailed November 20, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S48. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on June 26, 2026."
+   }
+  ],
+  "2015 kia soul": [
+   {
+    "NHTSACampaignNumber": "20V750000",
+    "ReportReceivedDate": "02/12/2020",
+    "Component": "ENGINE",
+    "Remedy": "Kia will notify owners, and dealers will inspect the engine compartment for fuel and/or engine oil leaks, perform an engine test and make any repairs, including engine replacement, as necessary, free of charge.  In addition, Kia dealers will update the Knock Sensor Detection System (KSDS) software, free of charge.  The recall began January 27, 2021.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC200."
+   },
+   {
+    "NHTSACampaignNumber": "19V120000",
+    "ReportReceivedDate": "23/02/2019",
+    "Component": "ENGINE",
+    "Remedy": "Kia will notify owners, and dealers will upgrade the Catalytic Overheating Protection Engine Control Unit logic to prevent overheating of the catalytic converter.  In addition, the catalytic converter will also be replaced if it has been damaged.  Depending on the extent of any damage, the engine may also be replaced, free of charge.  The recall began April 17, 2019.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC176."
+   },
+   {
+    "NHTSACampaignNumber": "17V608000",
+    "ReportReceivedDate": "29/09/2017",
+    "Component": "STEERING",
+    "Remedy": "Kia will notify owners, and dealers will inspect and secure the pinion plug or replace the steering gear assembly, as necessary, free of charge.  The recall began November 16, 2017.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC155.  Note: This recall supersedes campaigns 14V-332 and 15V-736.  Vehicles previously remedied under those numbers are being recalled again under this campaign."
+   },
+   {
+    "NHTSACampaignNumber": "15V123000",
+    "ReportReceivedDate": "02/03/2015",
+    "Component": "VEHICLE SPEED CONTROL:ACCELERATOR PEDAL",
+    "Remedy": "Kia will notify owners, and dealers will add a supporting rubber underneath the pedal stopper, free of charge.  The recall began on March 24, 2015.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC116."
+   }
+  ],
+  "2021 honda pilot": [
+   {
+    "NHTSACampaignNumber": "20V440000",
+    "ReportReceivedDate": "28/07/2020",
+    "Component": "ELECTRICAL SYSTEM:SOFTWARE",
+    "Remedy": "Honda will notify owners that updated software is available.  Owners have the option to either follow the mailed instructions to download and update the software for free, or visit a dealer to have the software update performed, free of charge.  The recall began September 23, 2020.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is Y7Y."
+   },
+   {
+    "NHTSACampaignNumber": "20V439000",
+    "ReportReceivedDate": "28/07/2020",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Honda will notify owners, and dealers will reprogram the instrument panel control module software, free of charge.  The recall began September 23, 2020.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is T89."
+   },
+   {
+    "NHTSACampaignNumber": "20V725000",
+    "ReportReceivedDate": "20/11/2020",
+    "Component": "TIRES",
+    "Remedy": "Honda will notify owners, and dealers will inspect all four tires and replace the tires that have the affected DOT serial number and mold number, free of charge.  The recall began January 11, 2021.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is U8Y."
+   },
+   {
+    "NHTSACampaignNumber": "23V174000",
+    "ReportReceivedDate": "16/03/2023",
+    "Component": "VISIBILITY:REARVIEW MIRRORS/DEVICES:EXTERIOR",
+    "Remedy": "Dealers will replace both left and right side-view mirrors, free of charge.  Owner letters were mailed January 17, 2024.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is FE5."
+   },
+   {
+    "NHTSACampaignNumber": "23V431000",
+    "ReportReceivedDate": "15/06/2023",
+    "Component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "Remedy": "Dealers will replace the MOST cable harness and install a straightening cover over the vehicle cable connector, free of charge.  Owner notification letters were mailed July 24, 2023.  Owners may contact Honda customer service at 1-888-234-2138. Honda's numbers for this recall are EEL, ZEM, and SFC."
+   },
+   {
+    "NHTSACampaignNumber": "23V458000",
+    "ReportReceivedDate": "29/06/2023",
+    "Component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+    "Remedy": "Dealers will inspect and repair the brake booster assembly as necessary, free of charge.  Owner notification letters were mailed August 7, 2023.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are VEU, AEV, and ZET."
+   },
+   {
+    "NHTSACampaignNumber": "24V064000",
+    "ReportReceivedDate": "01/02/2024",
+    "Component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER",
+    "Remedy": "Dealers will replace the seat weight sensors, free of charge.  Owner notification letters were mailed March 28, 2024.  This is a phased recall.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for these recalls are XHP and VHQ."
+   },
+   {
+    "NHTSACampaignNumber": "23V858000",
+    "ReportReceivedDate": "19/12/2023",
+    "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "Remedy": "Dealers will replace the fuel pump module, free of charge.  Owner letters were mailed September 6, 2024.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are KGC and KGD.  This recall is an expansion of NHTSA recall numbers 21V-215 and 20V-314."
+   },
+   {
+    "NHTSACampaignNumber": "26V332000",
+    "ReportReceivedDate": "22/05/2026",
+    "Component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER",
+    "Remedy": "Dealers will replace the seat weight sensors, free of charge. Owner notification letters were mailed July 7, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are BOL, WO9, OOA, WOM, XOH, NOC, POD, BOE, UOF, POB, EOG, AOI, QO8, TOJ, DO7, and SOK. This recall expands previous NHTSA recall number 24V064. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning May 29, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V365000",
+    "ReportReceivedDate": "04/06/2026",
+    "Component": "STRUCTURE:FRAME AND MEMBERS",
+    "Remedy": "Dealers will inspect the rear subframe and install a rear subframe reinforcement kit and, as necessary, repair or replace the rear subframe components, free of charge. Owner letters were mailed November 5, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are AOU and AOT. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning June 10, 2026."
+   }
+  ],
+  "2019 ford expedition": [
+   {
+    "NHTSACampaignNumber": "20V263000",
+    "ReportReceivedDate": "09/05/2020",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "Remedy": "Ford will notify owners, and dealers will reprogram the instrument cluster, free of charge.  The recall began May 26, 2020.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 20S21."
+   },
+   {
+    "NHTSACampaignNumber": "19V633000",
+    "ReportReceivedDate": "28/08/2019",
+    "Component": "SEATS:FRONT ASSEMBLY:RECLINER",
+    "Remedy": "Ford will notify owners, and Ford and Lincoln dealers will inspect the seat structure and replace them, as necessary, free of charge.  The recall began October 21, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 19C07."
+   },
+   {
+    "NHTSACampaignNumber": "19V773000",
+    "ReportReceivedDate": "28/10/2019",
+    "Component": "SUSPENSION:REAR",
+    "Remedy": "Ford has notified owners, and dealers will inspect and tighten the rear toe link fasteners, check and adjust the rear toe alignment, and inspect the rear tires for abnormal tire wear, replacing them if necessary.  Repairs will be performed free of charge.  The recall began November 14, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 19S36."
+   },
+   {
+    "NHTSACampaignNumber": "23V420000",
+    "ReportReceivedDate": "09/06/2023",
+    "Component": "EQUIPMENT:OTHER:OWNERS/SERVICE/OTHER MANUAL",
+    "Remedy": "Ford will mail the Owner's Manual addendums that describe how to adjust and remove the head restraints for the center seating positions, free of charge.  Owner notification letters were mailed July 21, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23C20."
+   },
+   {
+    "NHTSACampaignNumber": "24V099000",
+    "ReportReceivedDate": "10/02/2024",
+    "Component": "SEAT BELTS:PRETENSIONER",
+    "Remedy": "Dealers will replace the seat belt retractors, as necessary.  Additionally, dealers will install an HVAC drain tube elbow if it is missing.  Repairs will be performed free of charge.  Owner notification letters were mailed on July 8, 2024.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24S06."
+   },
+   {
+    "NHTSACampaignNumber": "24V852000",
+    "ReportReceivedDate": "08/11/2024",
+    "Component": "EQUIPMENT:OTHER:LABELS",
+    "Remedy": "Ford will mail owners the warning labels, free of charge.  Owner notification letters were mailed December 19, 2024.  Owners may call Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24C39."
+   },
+   {
+    "NHTSACampaignNumber": "25V197000",
+    "ReportReceivedDate": "23/05/2025",
+    "Component": "SEAT BELTS:PRETENSIONER",
+    "Remedy": "Dealers will replace the seat belt retractors as necessary, free of charge. Owner notification letters were mailed October 22, 2025. Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 25S31. Some vehicles in this recall that were previously inspected under recall 24V-099 and did not have parts replaced will need to have this new recall remedy completed."
+   },
+   {
+    "NHTSACampaignNumber": "25V886000",
+    "ReportReceivedDate": "18/12/2025",
+    "Component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "Remedy": "Dealers will update the instrument cluster panel software, free of charge. Owner notification letters were mailed January 30, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25C71. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning January 15, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V344000",
+    "ReportReceivedDate": "27/05/2026",
+    "Component": "SEAT BELTS:PRETENSIONER",
+    "Remedy": "Dealers will inspect and replace the seat belt retractors as necessary, free of charge.Owner notification letters were mailed November 24, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S34. This recall replaces and expands previous NHTSA recalls 24V099 and 25V197. Vehicles previously inspected or repaired under the prior recalls will need the new repair completed."
+   },
+   {
+    "NHTSACampaignNumber": "26V368000",
+    "ReportReceivedDate": "09/06/2026",
+    "Component": "STRUCTURE:INTERIOR PANELS:CENTER CONSOLE",
+    "Remedy": "Dealers will inspect and replace the center consoles as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed June 16, 2026. Additional letters will be sent once the remedy is available, anticipated in January 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S38. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on June 10, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V402000",
+    "ReportReceivedDate": "24/06/2026",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Dealers will update the powertrain control module software, and inspect and replace any damaged transmission components as necessary, free of charge. Owner notification letters were mailed November 20, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S48. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on June 26, 2026."
+   }
+  ],
+  "2015 jeep cherokee": [
+   {
+    "NHTSACampaignNumber": "18V332000",
+    "ReportReceivedDate": "17/05/2018",
+    "Component": "ELECTRICAL SYSTEM:WIRING",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect the software, and perform a software flash on the engine or powertrain control module, free of charge.  The recall began June 4, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Note: Owners are advised to stop using cruise control until the software update has been performed.  In the event that cruise control cannot be disengaged while driving, owners should firmly and steadily apply the brakes and shift the transmission to neutral, placing the vehicle in park once it has stopped."
+   },
+   {
+    "NHTSACampaignNumber": "15V393000",
+    "ReportReceivedDate": "22/06/2015",
+    "Component": "STRUCTURE:BODY:HATCHBACK/LIFTGATE",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect the power liftgate control module and connectors for corrosion, substitute a bolt for the threaded grommet installed to seal an attachment point used in non-power liftgate vehicles and cover the power liftgate control module in a foam water shield, free of charge.  The recall began on October 26, 2015.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R27. This recall is superseded by NHTSA recall 23V-338."
+   },
+   {
+    "NHTSACampaignNumber": "17V824000",
+    "ReportReceivedDate": "21/12/2017",
+    "Component": "EQUIPMENT",
+    "Remedy": "Chrysler will notify owners instructing them to contact Kidde for a replacement fire extinguisher, free of charge.  The recall began February 14, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403 or Kidde customer service service toll-free at 1-855-262-3540, or online at www.kidde.com and click on \"Product Safety Recall\" for more information. Chrysler's number for this recall is T82."
+   },
+   {
+    "NHTSACampaignNumber": "16V590000",
+    "ReportReceivedDate": "10/08/2016",
+    "Component": "SEATS",
+    "Remedy": "Chrysler will notify owners, and dealers will replace the seats or seat sets, free of charge.  The recall is expected to begin during September 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall S63."
+   },
+   {
+    "NHTSACampaignNumber": "16V529000",
+    "ReportReceivedDate": "12/07/2016",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Chrysler will notify owners, dealers will reprogram the Powertrain Control Module and the Transmission Control Module and if necessary replace the transaxle range sensor wire harness, free of charge.  The recall began on November 7, 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is S55."
+   },
+   {
+    "NHTSACampaignNumber": "15V461000",
+    "ReportReceivedDate": "23/07/2015",
+    "Component": "EQUIPMENT:ELECTRICAL:RADIO/TAPE DECK/CD ETC.",
+    "Remedy": "Chrysler will notify and mail affected owners a USB drive that includes a software update that eliminates the vulnerability, free of charge.  Optionally, owners may download the update to their own USB drive from http://www.driveuconnect.com/software-update/ or take their vehicle to a Chrysler dealer for immediate installation.  In an effort to mitigate the effects of this security vulnerability, Chrysler has had the wireless service provider close the open cellular connection to the vehicle that provided unauthorized access to the vehicle network.   This measure may not have been implemented on all vehicles and does not address access by other means that will be remedied by the software update.  The recall began on August 25, 2015.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R40."
+   },
+   {
+    "NHTSACampaignNumber": "15V041000",
+    "ReportReceivedDate": "28/01/2015",
+    "Component": "AIR BAGS:SIDE/WINDOW",
+    "Remedy": "Chrysler will notify owners, and dealers will re-flash the occupant restraint control module software, free of charge. The recall began on March 4, 2015. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is R05."
+   },
+   {
+    "NHTSACampaignNumber": "15V826000",
+    "ReportReceivedDate": "09/12/2015",
+    "Component": "ELECTRICAL SYSTEM:WIRING: REAR COMPARTMENT/TRUNK",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect the module and connectors for corrosion, replacing the damaged components as necessary.  The mastic shield will be removed and the module will be covered with a water shield.  These repairs will be performed free of charge.  The recall began on February 1, 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R67.  This recall is superseded by NHTSA recall 23V-338."
+   },
+   {
+    "NHTSACampaignNumber": "15V676000",
+    "ReportReceivedDate": "19/10/2015",
+    "Component": "ENGINE AND ENGINE COOLING:EXHAUST SYSTEM",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect the routing of the air conditioning hose.  Any hose that is misrouted will be replaced and installed correctly.  This work will be performed free of charge.  The recall began on November 23, 2015.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R57."
+   },
+   {
+    "NHTSACampaignNumber": "20V343000",
+    "ReportReceivedDate": "11/06/2020",
+    "Component": "POWER TRAIN:DRIVELINE:DIFFERENTIAL UNIT",
+    "Remedy": "FCA US LLC will notify owners, and dealers will perform a software update that will maintain vehicle propulsion by engaging rear wheel drive and prevent rolling in Park by activating the electronic parking brake if a failed input spline occurs.  This recall began July 14, 2020.  Owners may contact FCA USA LLC customer service at 1-800-853-1403.  FCA's number for this recall is W47."
+   },
+   {
+    "NHTSACampaignNumber": "23V338000",
+    "ReportReceivedDate": "11/05/2023",
+    "Component": "ELECTRICAL SYSTEM:WIRING: REAR COMPARTMENT/TRUNK",
+    "Remedy": "Owners are advised to park outside and away from structures until the recall repair is complete.  Dealers will relocate the power liftgate module and add a water shield.  In addition, dealers will inspect for corrosion and replace the module and electrical connectors, if necessary.  Repairs will be performed free of charge.  Owner letters were mailed March 1, 2024.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 49A.  This recall supersedes recalls 15V-393 and 15V-826.  Vehicles repaired under the prior recalls will still need to have the new remedy performed."
+   }
+  ],
+  "2025 toyota sienna hybrid": [
+   {
+    "NHTSACampaignNumber": "25V086000",
+    "ReportReceivedDate": "13/02/2025",
+    "Component": "SEATS:MID/REAR ASSEMBLY:RECLINER",
+    "Remedy": "Dealers will tighten the seat assembly bolts, free of charge.  Owner notification letters were mailed April 1, 2025.  Owners may contact Toyota's customer service at 1-800-331-4331.  Toyota's number for this recall is 25TA05."
+   },
+   {
+    "NHTSACampaignNumber": "25V668000",
+    "ReportReceivedDate": "07/10/2025",
+    "Component": "SEATS:MID/REAR ASSEMBLY",
+    "Remedy": "Dealers will replace the second-row seat rails, free of charge. Owner letters were mailed May 15, 2026. This is a phased recall. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 25TB12 and 25TA12."
+   },
+   {
+    "NHTSACampaignNumber": "25V744000",
+    "ReportReceivedDate": "30/10/2025",
+    "Component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "Remedy": "Dealers will update the parking assist software, free of charge. Owner letters were mailed January 2, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 25TB13 and 25LB06. Subaru's number for this recall is WRE25."
+   },
+   {
+    "NHTSACampaignNumber": "25V876000",
+    "ReportReceivedDate": "18/12/2025",
+    "Component": "EQUIPMENT ADAPTIVE/MOBILITY:WHEELCHAIR RESTRAINTS/SECUREMENT:LATCH/ANCHOR:",
+    "Remedy": "Rollx will work with Q'Straint to inspect and replace the retractors as necessary, free of charge. Owner notification letters were mailed February 5, 2026. Owners may contact Rollx's customer service at 1-800-956-6668."
+   },
+   {
+    "NHTSACampaignNumber": "25V877000",
+    "ReportReceivedDate": "18/12/2025",
+    "Component": "EQUIPMENT ADAPTIVE/MOBILITY:WHEELCHAIR RESTRAINTS/SECUREMENT:LATCH/ANCHOR:",
+    "Remedy": "Dealers will inspect and replace the retractors, free of charge. Owner notification letters was mailed January 27, 2026. Owners may contact Vantage Mobility customer service at 1-800-488-9082."
+   },
+   {
+    "NHTSACampaignNumber": "26V690000",
+    "ReportReceivedDate": "20/10/2026",
+    "Component": "SEATS:MID/REAR ASSEMBLY:RECLINER",
+    "Remedy": "Dealers will update the supplemental restraint system (SRS) electronic control unit (ECU) software. For vehicles equipped with the \"Mobility as a Service\" (MaaS) package, dealers will replace the two second-row seat backs. Repairs will be performed free of charge. Owner notification letters are expected to be mailed December 7, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB24 and 26TA24."
+   }
+  ],
+  "2023 chevrolet malibu": [
+   {
+    "NHTSACampaignNumber": "22V923000",
+    "ReportReceivedDate": "14/12/2022",
+    "Component": "STRUCTURE:FRAME AND MEMBERS",
+    "Remedy": "Dealers will inspect the right-hand and left-hand side of the vehicle's motor rail for an incomplete weld.  If the condition is found, the vehicle will be repurchased by GM.  Owner notification letters were mailed January 20, 2023.  Owners may contact Chevrolet customer service at 1-800-222-1020."
+   },
+   {
+    "NHTSACampaignNumber": "26V212000",
+    "ReportReceivedDate": "02/04/2026",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Dealers will inspect, and if necessary, replace the rearview camera, free of charge. Owner notification letters were mailed May 20, 2026. Owners may contact Chevrolet customer service at 1-800-222-1020. GM's number for this recall is N262551720. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on April 2, 2026."
+   }
+  ],
+  "2016 ford escape": [
+   {
+    "NHTSACampaignNumber": "17V398000",
+    "ReportReceivedDate": "26/06/2017",
+    "Component": "AIR BAGS:KNEE BOLSTER",
+    "Remedy": "Ford will notify owners, and dealers will replace driver's knee air bag, free of charge.  The recall began on August 8, 2017.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17C11."
+   },
+   {
+    "NHTSACampaignNumber": "22V413000",
+    "ReportReceivedDate": "10/06/2022",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "Remedy": "Dealers will replace the under hood shift bushing and add a protective cap over the shift cable bushing, free of charge.  Interim owner notification letters, informing owners of the safety risk, were mailed July 1, 2022.  Remedy parts are expected to be available in 4th Quarter 2022.  Owner notification letters were mailed October 27, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S43."
+   },
+   {
+    "NHTSACampaignNumber": "25V695000",
+    "ReportReceivedDate": "14/10/2025",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were mailed on October 25, 2025. Additional letters will be mailed once the final remedy is available on each phase. Mustang owner notification letters were mailed January 2, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA9. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 14, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "26V011000",
+    "ReportReceivedDate": "16/01/2026",
+    "Component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+    "Remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed March 6, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S01. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on January 16, 2026."
+   }
+  ],
+  "2014 ford f-150": [
+   {
+    "NHTSACampaignNumber": "17V472000",
+    "ReportReceivedDate": "25/07/2017",
+    "Component": "SEAT BELTS",
+    "Remedy": "Ford will notify owners, and dealers will replace the affected bolts, free of charge.  Interim notices informing owners of the safety risk were mailed September 8, 2017.  Owners will receive a second notice when remedy parts become available in the fourth quarter of 2017.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17S17."
+   },
+   {
+    "NHTSACampaignNumber": "16V345000",
+    "ReportReceivedDate": "24/05/2016",
+    "Component": "SERVICE BRAKES, HYDRAULIC:FLUID",
+    "Remedy": "Ford will notify owners, and dealers will replace the brake master cylinder and, if necessary, the brake booster, free of charge.  The recall began on October 28, 2016.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 16S24."
+   },
+   {
+    "NHTSACampaignNumber": "14V316000",
+    "ReportReceivedDate": "12/06/2014",
+    "Component": "STEERING:ELECTRIC POWER ASSIST SYSTEM",
+    "Remedy": "Ford will notify owners, and dealers will replace the EPAS steering gear, free of charge.  The recall began in July 2014.  Note: Owners are advised not to drive their vehicles until they have been remedied.  Owners may contact Ford customer service at 1-800-392-3673.  Ford's number for this recall is 14S09."
+   },
+   {
+    "NHTSACampaignNumber": "14V710000",
+    "ReportReceivedDate": "07/11/2014",
+    "Component": "SEATS",
+    "Remedy": "Ford will notify owners, and dealers will widen the gap between the seat frame and seat track assembly and recalibrate the seat OCS, free of charge.  The recall began November 25, 2014.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 14C10."
+   },
+   {
+    "NHTSACampaignNumber": "14V709000",
+    "ReportReceivedDate": "05/11/2014",
+    "Component": "EXTERIOR LIGHTING:BRAKE LIGHTS:SWITCH",
+    "Remedy": "Ford has notified owners, and dealers will adjust the brake pedal position switch, free of charge.  The recall began on November 24, 2014.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 14C09.  Note: Until the vehicle has been remedied, owners are advised not to use their cruise control system."
+   },
+   {
+    "NHTSACampaignNumber": "20V332000",
+    "ReportReceivedDate": "08/06/2020",
+    "Component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+    "Remedy": "Ford will notify owners, and dealers will replace the brake master cylinder and inspect the brake booster, replacing it as necessary, free of charge.  Ford issued owners an interim notification on June 30, 2020.  The recall began on October 28, 2020.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 20S31."
+   },
+   {
+    "NHTSACampaignNumber": "24V444000",
+    "ReportReceivedDate": "17/06/2024",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+    "Remedy": "Dealers will update the powertrain control module software, free of charge.  Owner notification letters were mailed July 1, 2024.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24S37."
+   },
+   {
+    "NHTSACampaignNumber": "26V378000",
+    "ReportReceivedDate": "09/06/2026",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+    "Remedy": "Dealers will update the PCM software, free of charge. Owner notification letters were mailed July 8, 2026. Owners may contact customer service at 1-866-436-7332. Ford's number for this recall is 26S45. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov on July 6, 2026."
+   }
+  ],
+  "2013 dodge dart": [
+   {
+    "NHTSACampaignNumber": "25V674000",
+    "ReportReceivedDate": "09/10/2025",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:LEVER AND LINKAGE:FLOOR SHIFT",
+    "Remedy": "Vehicles that were previously repaired under recall 19V293 will need to have the new remedy completed. Dealers will replace the shifter cable assembly and install a cap, free of charge. Interim notification letters, explaining the safety risk, were mailed November 6, 2025. A second notice will be sent once the final remedy is available. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is A0C. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 16, 2025."
+   }
+  ],
+  "2022 ford f-150": [
+   {
+    "NHTSACampaignNumber": "21V986000",
+    "ReportReceivedDate": "16/12/2021",
+    "Component": "POWER TRAIN:DRIVELINE:DRIVESHAFT",
+    "Remedy": "Dealers will inspect and repair the driveshaft as necessary, and properly attach the underbody insulators, free of charge.  Owner notification letters were mailed February 4, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 21S56."
+   },
+   {
+    "NHTSACampaignNumber": "22V193000",
+    "ReportReceivedDate": "25/03/2022",
+    "Component": "ELECTRICAL SYSTEM: INTEGRATED TRAILER BRAKE CONTROL",
+    "Remedy": "Dealers will update the integrated trailer brake control module software, free of charge.  Owner notification letters were mailed April 22, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S17."
+   },
+   {
+    "NHTSACampaignNumber": "22V253000",
+    "ReportReceivedDate": "14/04/2022",
+    "Component": "STEERING:COLUMN",
+    "Remedy": "Dealers will inspect the steering column wiring harness and repair the wiring, as necessary, free of charge.  Interim owner notification letters informing owners of the safety risk, were mailed on May 9, 2022.  Owner notification letters were mailed July 28, 2022.  Remedy parts are expected to be available by the end of July, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S24."
+   },
+   {
+    "NHTSACampaignNumber": "22V623000",
+    "ReportReceivedDate": "12/08/2022",
+    "Component": "POWER TRAIN:DRIVELINE:DRIVESHAFT",
+    "Remedy": "Dealers will inspect and repair the driveshaft, as necessary, and properly attach the underbody insulators, free of charge.  Owner notification letters were mailed September 1, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S53."
+   },
+   {
+    "NHTSACampaignNumber": "22V675000",
+    "ReportReceivedDate": "08/09/2022",
+    "Component": "WHEELS:LUGS/NUTS/BOLTS/STUDS",
+    "Remedy": "Dealers will tighten or replace the wheel lug nuts, as necessary, free of charge.  Owner notification letters were mailed September 26, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S59."
+   },
+   {
+    "NHTSACampaignNumber": "22V686000",
+    "ReportReceivedDate": "14/09/2022",
+    "Component": "EXTERIOR LIGHTING:LIGHTING CONTROL MODULE",
+    "Remedy": "Dealers will replace the LED Driver module, free of charge.  Owner notification letters were mailed March 29, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22C22."
+   },
+   {
+    "NHTSACampaignNumber": "22V684000",
+    "ReportReceivedDate": "14/09/2022",
+    "Component": "AIR BAGS",
+    "Remedy": "Dealers will replace the right-side instrument panel cover, free of charge.  Owner notification letters were mailed October 26, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22C23."
+   },
+   {
+    "NHTSACampaignNumber": "22V842000",
+    "ReportReceivedDate": "15/11/2022",
+    "Component": "VISIBILITY:WINDSHIELD WIPER/WASHER:MOTOR",
+    "Remedy": "Dealers will replace the front windshield wiper motor, free of charge.  Owner notification letters were mailed June 30, 2023.  Remedy parts are expected in the 3rd Quarter of 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S71.  This recall expands previous recall number 22V-142."
+   },
+   {
+    "NHTSACampaignNumber": "23V070000",
+    "ReportReceivedDate": "10/02/2023",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Dealers will inspect and, if necessary, replace the transmissions, free of charge.  Owner notification letters were mailed April 25, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S06."
+   },
+   {
+    "NHTSACampaignNumber": "23V509000",
+    "ReportReceivedDate": "21/07/2023",
+    "Component": "PARKING BRAKE:ELECTRICAL",
+    "Remedy": "Dealers will install a protective tie strap, tape wrap, and replace the harness as necessary, free of charge. Owner notification letters were mailed February 12, 2024.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S35."
+   },
+   {
+    "NHTSACampaignNumber": "23V802000",
+    "ReportReceivedDate": "29/11/2023",
+    "Component": "EXTERIOR LIGHTING:LIGHTING CONTROL MODULE",
+    "Remedy": "Dealers will update the LED driver module software, free of charge.  Owner notification letters were mailed January 19, 2024.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23C36.  Vehicles with high series headlamps previously recalled under recall number 22V-686 that received an incomplete remedy, or have not yet been repaired, will need to have the new remedy completed."
+   },
+   {
+    "NHTSACampaignNumber": "23V896000",
+    "ReportReceivedDate": "22/12/2023",
+    "Component": "POWER TRAIN:AXLE HUBS",
+    "Remedy": "Dealers will replace the left and right rear axle shaft assemblies, free of charge.  Owner notification letters were mailed on May 9, 2025.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S65."
+   },
+   {
+    "NHTSACampaignNumber": "24V635000",
+    "ReportReceivedDate": "24/08/2024",
+    "Component": "ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL",
+    "Remedy": "Dealers will perform an engine cycle test and replace the engine as necessary, free of charge. Owner notification letters were mailed July 3, 2025. Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24S55."
+   },
+   {
+    "NHTSACampaignNumber": "24V682000",
+    "ReportReceivedDate": "13/09/2024",
+    "Component": "EXTERIOR LIGHTING:LIGHTING CONTROL MODULE",
+    "Remedy": "Dealers will replace the LED Driver module, free of charge.  Owner notification letters were mailed on March 10, 2025.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24C30.  These vehicles were previously recalled for this same issue under 22V-686 and will need to have the new remedy performed."
+   },
+   {
+    "NHTSACampaignNumber": "24V852000",
+    "ReportReceivedDate": "08/11/2024",
+    "Component": "EQUIPMENT:OTHER:LABELS",
+    "Remedy": "Ford will mail owners the warning labels, free of charge.  Owner notification letters were mailed December 19, 2024.  Owners may call Ford customer service at 1-866-436-7332.  Ford's number for this recall is 24C39."
+   },
+   {
+    "NHTSACampaignNumber": "25V132000",
+    "ReportReceivedDate": "01/03/2025",
+    "Component": "ELECTRICAL SYSTEM: INTEGRATED TRAILER BRAKE CONTROL",
+    "Remedy": "Dealers will update the integrated trailer brake control module software, free of charge.  Owner notification letters were mailed April 11, 2025.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 25S18."
+   },
+   {
+    "NHTSACampaignNumber": "25V315000",
+    "ReportReceivedDate": "09/05/2025",
+    "Component": "BACK OVER PREVENTION:SOFTWARE",
+    "Remedy": "The accessory protocol interface module (APIM) software will be updated by a dealer or through an over-the-air update, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were mailed on June 26, 2025. Additional letters will be mailed once the final remedy is available on each phase. Owner notification letters were sent on October 8, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S49."
+   },
+   {
+    "NHTSACampaignNumber": "25V455000",
+    "ReportReceivedDate": "07/07/2025",
+    "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "Remedy": "Dealers will replace the low pressure fuel pump on super duty vehicles and update the powertrain control module (PCM) software on all other affected vehicles, free of charge. Owner notification letters were mailed July 27, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S75."
+   },
+   {
+    "NHTSACampaignNumber": "25V515000",
+    "ReportReceivedDate": "08/08/2025",
+    "Component": "EXTERIOR LIGHTING:LIGHTING CONTROL MODULE",
+    "Remedy": "Dealers will replace the light emitting diode control module and update the software, free of charge. Owner notification letters were mailed August 20, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25C38."
+   },
+   {
+    "NHTSACampaignNumber": "25V517000",
+    "ReportReceivedDate": "08/08/2025",
+    "Component": "EXTERIOR LIGHTING:LIGHTING CONTROL MODULE",
+    "Remedy": "Dealers will replace the light emitting diode control module and update the software, free of charge. Owner notification letters were mailed September 12, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25C37."
+   },
+   {
+    "NHTSACampaignNumber": "25V729000",
+    "ReportReceivedDate": "24/10/2025",
+    "Component": "VISIBILITY:SUN/MOON ROOF ASSEMBLY",
+    "Remedy": "Dealers will inspect and repair the moonroof wind deflector as necessary, free of charge. Owner notification letters were mailed November 10, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SB7. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 30, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "26V104000",
+    "ReportReceivedDate": "21/02/2026",
+    "Component": "ELECTRICAL SYSTEM: INTEGRATED TRAILER BRAKE CONTROL",
+    "Remedy": "The integrated trailer module software will be updated by a dealer, or through an over-the-air (OTA) update, free of charge. Owner notification letters were mailed March 25, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C10. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning March 17, 2026."
+   },
+   {
+    "NHTSACampaignNumber": "26V489000",
+    "ReportReceivedDate": "28/07/2026",
+    "Component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "Remedy": "The accessory protocol interface module (APIM) software will be updated by a dealer or through an over-the-air (OTA) update, free of charge. Owner notification letters were mailed October 9, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C37. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on July 31, 2026."
+   }
+  ],
+  "2018 jeep cherokee": [
+   {
+    "NHTSACampaignNumber": "18V282000",
+    "ReportReceivedDate": "01/05/2018",
+    "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect the fuel tube, replacing it as necessary, free of charge.  The recall began May 24, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U39."
+   },
+   {
+    "NHTSACampaignNumber": "18V494000",
+    "ReportReceivedDate": "26/07/2018",
+    "Component": "POWER TRAIN:AXLE ASSEMBLY:AXLE SHAFT",
+    "Remedy": "Chrysler will notify owners, and dealers will replace the front right halfshaft assemblies, free of charge.  The recall began September 20, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U78."
+   },
+   {
+    "NHTSACampaignNumber": "18V332000",
+    "ReportReceivedDate": "17/05/2018",
+    "Component": "ELECTRICAL SYSTEM:WIRING",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect the software, and perform a software flash on the engine or powertrain control module, free of charge.  The recall began June 4, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Note: Owners are advised to stop using cruise control until the software update has been performed.  In the event that cruise control cannot be disengaged while driving, owners should firmly and steadily apply the brakes and shift the transmission to neutral, placing the vehicle in park once it has stopped."
+   },
+   {
+    "NHTSACampaignNumber": "17V543000",
+    "ReportReceivedDate": "31/08/2017",
+    "Component": "EQUIPMENT:OTHER:LABELS",
+    "Remedy": "Chrysler will notify owners and will provide a corrected certification label, free of charge.  The recall began October 13, 2017.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T53."
+   },
+   {
+    "NHTSACampaignNumber": "18V524000",
+    "ReportReceivedDate": "09/08/2018",
+    "Component": "ELECTRICAL SYSTEM:WIRING:FRONT UNDERHOOD",
+    "Remedy": "Chrysler will notify owners, and dealers will replace the powertrain control module, free of charge.  The recall began October 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U87."
+   },
+   {
+    "NHTSACampaignNumber": "17V670000",
+    "ReportReceivedDate": "24/10/2017",
+    "Component": "ENGINE AND ENGINE COOLING:ENGINE",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect the oil pump, replacing it as necessary, free of charge.  The recall began December 5, 2017.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T65."
+   },
+   {
+    "NHTSACampaignNumber": "25V011000",
+    "ReportReceivedDate": "16/01/2025",
+    "Component": "POWER TRAIN",
+    "Remedy": "Dealers will update the drivetrain control module and PTU software and replace the PTU, as necessary free of charge.  Owner notification letters were mailed beginning February 19, 2026. Owners may contact FCA customer service at 1-800-853-1403.  FCA's number for this recall is 01C."
+   }
+  ],
+  "2021 ram promaster": [
+   {
+    "NHTSACampaignNumber": "21V699000",
+    "ReportReceivedDate": "09/09/2021",
+    "Component": "SEAT BELTS",
+    "Remedy": "Dealers will inspect and replace the seat belt retractors as necessary, free of charge.  Owner notification letters were mailed October 28, 2021.  Owners may contact FCA US LLC customer service at 1-800-853- 1403.  FCA US LLC's number for this recall is Y61."
+   },
+   {
+    "NHTSACampaignNumber": "23V301000",
+    "ReportReceivedDate": "27/04/2023",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:INTERNAL:PARK PAWL",
+    "Remedy": "Dealers will update the powertrain control module software, and inspect and replace, as necessary, the transmission or components within the transmission, free of charge.  Owner notification letters were mailed June 22, 2023.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 44A."
+   },
+   {
+    "NHTSACampaignNumber": "24V197000",
+    "ReportReceivedDate": "14/03/2024",
+    "Component": "ELECTRICAL SYSTEM:WIRING",
+    "Remedy": "Dealers will inspect and replace the harness, as necessary free of charge.  Owner notification letters were mailed February 20, 2025.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 21B."
+   },
+   {
+    "NHTSACampaignNumber": "24V290000",
+    "ReportReceivedDate": "25/04/2024",
+    "Component": "ELECTRONIC STABILITY CONTROL (ESC)",
+    "Remedy": "Dealers will tighten the ground nut assembly, free of charge.  All affected vehicles have been remedied.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 43B."
+   },
+   {
+    "NHTSACampaignNumber": "24V416000",
+    "ReportReceivedDate": "06/06/2024",
+    "Component": "STRUCTURE:BODY:DOOR",
+    "Remedy": "Dealers will install a door beam and apply an overlay label, free of charge.  Owner notification letters were mailed August 1, 2024.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 53B."
+   },
+   {
+    "NHTSACampaignNumber": "25V552000",
+    "ReportReceivedDate": "26/08/2025",
+    "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "Remedy": "Dealers will replace the rearview camera, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed beginning September 30, 2025. A second notice will be sent once the final remedy is available, anticipated July 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 59C."
+   },
+   {
+    "NHTSACampaignNumber": "25V720000",
+    "ReportReceivedDate": "23/10/2025",
+    "Component": "ENGINE AND ENGINE COOLING:COOLING SYSTEM:RADIATOR ASSEMBLY",
+    "Remedy": "Dealers will replace the cooling fan module and fuse. In addition dealers will provide an addendum for the manual and label for the power distribution center. All owner notification letters were mailed by July 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's numbers for this recall are 67C, B3C, and C9C. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov beginning October 30, 2025."
+   },
+   {
+    "NHTSACampaignNumber": "25V876000",
+    "ReportReceivedDate": "18/12/2025",
+    "Component": "EQUIPMENT ADAPTIVE/MOBILITY:WHEELCHAIR RESTRAINTS/SECUREMENT:LATCH/ANCHOR:",
+    "Remedy": "Rollx will work with Q'Straint to inspect and replace the retractors as necessary, free of charge. Owner notification letters were mailed February 5, 2026. Owners may contact Rollx's customer service at 1-800-956-6668."
+   }
+  ],
+  "2019 jeep cherokee": [
+   {
+    "NHTSACampaignNumber": "18V917000",
+    "ReportReceivedDate": "20/12/2018",
+    "Component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "Remedy": "Chrysler has notified owners, and dealers will inspect and, as necessary, replace the instrument cluster, free of charge. The recall began February 7, 2019.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is UC4."
+   },
+   {
+    "NHTSACampaignNumber": "18V492000",
+    "ReportReceivedDate": "26/07/2018",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Chrysler will notify owners, and dealers will replace the transmission, free of charge.  The recall is expected to begin September 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U85."
+   },
+   {
+    "NHTSACampaignNumber": "18V739000",
+    "ReportReceivedDate": "19/10/2018",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "Remedy": "Chrysler will notify owners, and dealers will re-flash the transmission controller with a new calibration, free of charge.  The recall began November 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is UA9."
+   },
+   {
+    "NHTSACampaignNumber": "19V449000",
+    "ReportReceivedDate": "13/06/2019",
+    "Component": "AIR BAGS",
+    "Remedy": "Chrysler will notify owners, and dealers will replace the affected sensors, free of charge.  The recall began August 8, 2019.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is V63."
+   },
+   {
+    "NHTSACampaignNumber": "19V637000",
+    "ReportReceivedDate": "29/08/2019",
+    "Component": "STEERING:RACK AND PINION:RACK",
+    "Remedy": "Chrysler will notify owners, and dealers will replace the steering gear, free of charge.  The recall began October 24, 2019.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is V99."
+   },
+   {
+    "NHTSACampaignNumber": "18V344000",
+    "ReportReceivedDate": "25/05/2018",
+    "Component": "ENGINE AND ENGINE COOLING:ENGINE",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect and repair or replace the affected engine components, as necessary, free of charge. The recall began August 9, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U52."
+   },
+   {
+    "NHTSACampaignNumber": "19V248000",
+    "ReportReceivedDate": "28/03/2019",
+    "Component": "SEATS",
+    "Remedy": "Chrysler has notified owners, and dealers will tighten the mounting bolts, free of charge.  The recall began April 11, 2019.  Owners may contact FCA US customer service at 1-800-853-1403.  Chrysler's number for this recall is V31."
+   },
+   {
+    "NHTSACampaignNumber": "18V524000",
+    "ReportReceivedDate": "09/08/2018",
+    "Component": "ELECTRICAL SYSTEM:WIRING:FRONT UNDERHOOD",
+    "Remedy": "Chrysler will notify owners, and dealers will replace the powertrain control module, free of charge.  The recall began October 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U87."
+   },
+   {
+    "NHTSACampaignNumber": "18V523000",
+    "ReportReceivedDate": "09/08/2018",
+    "Component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER",
+    "Remedy": "Chrysler will notify owners, and dealers will bleed the vehicle's brake system, free of charge.  The recall began September 29, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U86."
+   },
+   {
+    "NHTSACampaignNumber": "25V011000",
+    "ReportReceivedDate": "16/01/2025",
+    "Component": "POWER TRAIN",
+    "Remedy": "Dealers will update the drivetrain control module and PTU software and replace the PTU, as necessary free of charge.  Owner notification letters were mailed beginning February 19, 2026. Owners may contact FCA customer service at 1-800-853-1403.  FCA's number for this recall is 01C."
+   },
+   {
+    "NHTSACampaignNumber": "26V290000",
+    "ReportReceivedDate": "07/05/2026",
+    "Component": "POWER TRAIN",
+    "Remedy": "Dealers will update the Drivetrain Control Drivetrain Control Module, PTU, and Electronic Park Brake software, and replace the PTU, as necessary, free of charge. Interim owner notification letters explaining the safety risk were mailed June 25, 2026. Additional letters will be sent once the final remedy becomes available. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is 40D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning May 14, 2026."
+   }
+  ],
+  "2012 ram 1500": [
+   {
+    "NHTSACampaignNumber": "17V821000",
+    "ReportReceivedDate": "20/12/2017",
+    "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:LEVER AND LINKAGE:COLUMN SHIFT",
+    "Remedy": "Chrysler will notify owners, and dealers will update the vehicle software, inspect the BTSI, and, as necessary, replace it, free of charge. The recall began February 26, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T79."
+   },
+   {
+    "NHTSACampaignNumber": "17V824000",
+    "ReportReceivedDate": "21/12/2017",
+    "Component": "EQUIPMENT",
+    "Remedy": "Chrysler will notify owners instructing them to contact Kidde for a replacement fire extinguisher, free of charge.  The recall began February 14, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403 or Kidde customer service service toll-free at 1-855-262-3540, or online at www.kidde.com and click on \"Product Safety Recall\" for more information. Chrysler's number for this recall is T82."
+   },
+   {
+    "NHTSACampaignNumber": "18V160000",
+    "ReportReceivedDate": "08/03/2018",
+    "Component": "FUEL SYSTEM, GASOLINE:STORAGE:TANK ASSEMBLY:MOUNTING",
+    "Remedy": "Chrysler will notify owners and dealers will bolt a bracket reinforcement to the frame, free of charge.  The recall began May 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U04."
+   },
+   {
+    "NHTSACampaignNumber": "16E041000",
+    "ReportReceivedDate": "16/05/2016",
+    "Component": "EQUIPMENT",
+    "Remedy": "Chrysler will notify owners to remove the front seat covers and return them for a full refund.  The recall began on July 1, 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is S30."
+   },
+   {
+    "NHTSACampaignNumber": "15V459000",
+    "ReportReceivedDate": "22/07/2015",
+    "Component": "AIR BAGS:FRONTAL",
+    "Remedy": "Chrysler will notify owners, and dealers will inspect, repair as necessary, and secure the steering wheel wiring harness.  Additionally, protective caps will be added to the air bag retainer spring ends.  These repairs will be done free of charge.  The recall began on September 18, 2015.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R36."
+   },
+   {
+    "NHTSACampaignNumber": "12V192000",
+    "ReportReceivedDate": "02/05/2012",
+    "Component": "EQUIPMENT:OTHER:LABELS",
+    "Remedy": "CHRYSLER WILL NOTIFY OWNERS, AND DEALERS WILL INSPECT AND REPAIR VEHICLES AS NECCESSARY FREE OF CHARGE.  THE SAFETY RECALL BEGAN ON MAY 21, 2012.  OWNERS SHOULD CONTACT CHRYSLER AT 1-800-853-1403."
+   },
+   {
+    "NHTSACampaignNumber": "13V038000",
+    "ReportReceivedDate": "06/02/2013",
+    "Component": "POWER TRAIN:DRIVELINE:DIFFERENTIAL UNIT",
+    "Remedy": "On November 7, 2013 Chrysler notified owners that dealers would install a pinion nut retainer, free of charge. In July 2015, and under a consent order with NHTSA, the company agreed to offer owners three options for remedying their vehicles: perform the original remedy, offer to repurchase the vehicle at the fair market value plus 10%, or offer an additional incentive offer towards the purchase of a new Dodge, Jeep, Chrysler, or Fiat vehicle.  Chrysler will notify owners of the new recall options in a letter expected to be mailed on August 31, 2015.  Owners may contact Chrysler at 1-800-247-9753.    Chrysler's recall campaign number is N08."
+   }
+  ]
+ },
+ "examples": [
+  {
+   "id": "nhtsa-11776307",
+   "document": "The contact owns a 2016 Ford Escape. The contact stated that while attempting to reverse, the rear-view camera displayed a blank image, nearly causing the vehicle to crash with another vehicle. The contact received notification of NHTSA Campaign Number: 25V695000 (Back Over Prevention); however, the part to do the recall repair was not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The approximate failure mileage was 171,237.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11776307",
+   "named": [
+    "25V695000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "model_year": 2016
+   },
+   "must_say": [
+    "camera"
+   ]
+  },
+  {
+   "id": "nhtsa-11743210",
+   "document": "The contact owns a 2022 Nissan Leaf. The contact received notification of NHTSA Campaign Number: 25V655000 (ELECTRICAL SYSTEM); however, the part to do the recall repair was unavailable. The local dealer was contacted and confirmed that the part was not available. The contact stated that a Level 3 charging error message was displayed, and the vehicle stalled. The vehicle was later towed to the local dealer, who performed an electrical software update, but the failure reoccurred. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was made aware of the failure. The failure mileage was 86,830.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11743210",
+   "named": [
+    "25V655000"
+   ],
+   "vehicle": {
+    "make": "Nissan",
+    "model": "Leaf",
+    "model_year": 2022
+   },
+   "must_say": [
+    "battery software"
+   ]
+  },
+  {
+   "id": "nhtsa-11759127",
+   "document": "The contact owns a 2018 Ram 2500. The contact stated that while driving approximately 35-40 MPH and depressing the brake, the vehicle slid in the rain. The ABS, traction control, and engine warning lights were illuminated. The contact received notification of NHTSA Campaign Number: 24V896000 (Service Brakes, Hydraulic). The local dealer was contacted, and the vehicle was diagnosed, and it was determined that the hydraulic control unit needed to be replaced. The vehicle was not repaired. The manufacturer was contacted and opened a case The contact was unable to reach a supervisor to escalate the issue. The phone call was disconnected before the connection with the supervisor. The approximate failure mileage was 150,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11759127",
+   "named": [
+    "24V896000"
+   ],
+   "vehicle": {
+    "make": "Ram",
+    "model": "2500",
+    "model_year": 2018
+   },
+   "must_say": [
+    "HCU"
+   ]
+  }
+ ],
+ "not_on_record": {
+  "id": "nhtsa-11729012",
+  "document": "The contact's ex-wife owns a 2012 Dodge Ram 1500. The contact stated that while his ex-wife was driving at an undisclosed speed, the vehicle stalled. There was no warning light illuminated. The driver shifted into park(P) and then restarted the vehicle. The contact stated that the starter and key fob were replaced twice. The vehicle was not diagnosed or repaired by an independent mechanic or dealer. The contact related the failure to NHTSA Campaign Number: 23V265000 (Power Train); however, the VIN was not included in the recall. The manufacturer was not made aware of the failure. The failure mileage was 165,353.",
+  "url": "https://www.nhtsa.gov/?nhtsaId=11729012",
+  "named": [
+   "23V265000"
+  ],
+  "vehicle": {
+   "make": "Dodge",
+   "model": "Ram 1500",
+   "model_year": 2012
+  }
+ },
+ "sample": [
+  {
+   "id": "nhtsa-11720810",
+   "document": "The contact owns a 2019 Ford Flex. The contact received notification of NHTSA Campaign Number: 25V695000 (BACK OVER PREVENTION) and 25V732000 (STRUCTURE); however, the parts to do the recall repairs were not yet available. The contact stated that the rearview camera displayed a black screen while the vehicle was in reverse(R). The contact stated that the failure obstructed the driver's visibility, which prevented the driver from safely operating the vehicle. The message \"Rear-view Camera Unavailable\" was displayed on the screen. The vehicle was not taken to the dealer or an independent mechanic. The vehicle was not repaired. The contact stated that on a separate occasion, while driving at an undisclosed speed, the driver's side B-pillar trim detached from the vehicle. The contact pulled over to the side of the road, exited the vehicle, and, upon inspection, became aware that a section of the B-pillar trim had detached from the vehicle, and the other half was loose and hanging off by the wires. The contact used tape to secure the remaining half of the B-pillar trim. The vehicle was not taken to the dealer or an independent mechanic. The vehicle was not repaired. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was not made aware of the issue. The failure mileage was approximately 80,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11720810",
+   "named": [
+    "25V695000",
+    "25V732000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "Flex",
+    "model_year": 2019
+   }
+  },
+  {
+   "id": "nhtsa-11743210",
+   "document": "The contact owns a 2022 Nissan Leaf. The contact received notification of NHTSA Campaign Number: 25V655000 (ELECTRICAL SYSTEM); however, the part to do the recall repair was unavailable. The local dealer was contacted and confirmed that the part was not available. The contact stated that a Level 3 charging error message was displayed, and the vehicle stalled. The vehicle was later towed to the local dealer, who performed an electrical software update, but the failure reoccurred. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was made aware of the failure. The failure mileage was 86,830.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11743210",
+   "named": [
+    "25V655000"
+   ],
+   "vehicle": {
+    "make": "Nissan",
+    "model": "Leaf",
+    "model_year": 2022
+   }
+  },
+  {
+   "id": "nhtsa-11756512",
+   "document": "The contact owns a 2017 Ford F-150. The contact stated that while driving at various speeds, the transmission unexpectedly downshifted to a lower gear, causing the powertrain warning light to illuminate. The contact received notification of NHTSA Campaign Number: 26V237000 (Power Train), and the vehicle was taken to a dealer where the PCM software update was completed; however, the failure recurred two days later. An independent mechanic was contacted, but the contact later received a remedy notification letter that the molded leadframe would be replaced as necessary under an extended coverage program. The vehicle was returned to the dealer, where it was diagnosed and determined that the leadframe had failed and needed to be replaced; however, the contact was informed that the repair was not covered under the recall or program because the diagnostic trouble code did not match the required specifications. The manufacturer was notified of the failure, but no assistance was provided. The contact stated that the manufacturer had failed to honor the recall repair. The vehicle was not repaired. The failure mileage was approximately 185,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11756512",
+   "named": [
+    "26V237000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2017
+   }
+  },
+  {
+   "id": "nhtsa-11763715",
+   "document": "The contact owns a 2023 Nissan Ariya. The contact stated that while driving 75 MPH and attempting to accelerate, the vehicle failed to respond and lost automotive power. There was no warning light illuminated. The contact pulled over to the side of the road, restarted the vehicle, and continued driving. The vehicle was taken to a dealer to be diagnosed; however, the dealer was unable to duplicate the failure. The vehicle was not repaired. The contact associated the failure with NHTSA Campaign Number: 23V657000 (ELECTRICAL SYSTEM). The manufacturer was notified of the failure. The failure mileage was 21,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11763715",
+   "named": [
+    "23V657000"
+   ],
+   "vehicle": {
+    "make": "Nissan",
+    "model": "Ariya",
+    "model_year": 2023
+   }
+  },
+  {
+   "id": "nhtsa-11764185",
+   "document": "The contact owns a 2010 Honda CR-V. The contact stated that there was rust on the rear of the vehicle. The vehicle was towed to the dealer, where it was diagnosed that the rear frame and trailing arm were severely corroded. The contact was informed that the frame could not be repaired or replaced. The contact associated the failure with NHTSA Campaign Number: 23V228000 (Structure). The manufacturer was made aware of the failure by telephone, and a case was opened. The failure mileage was approximately 192,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11764185",
+   "named": [
+    "23V228000"
+   ],
+   "vehicle": {
+    "make": "Honda",
+    "model": "CR-V",
+    "model_year": 2010
+   }
+  },
+  {
+   "id": "nhtsa-11768479",
+   "document": "The contact owns a 2022 Chevrolet Equinox. While the contact’s pregnant wife was driving down a hill at approximately 62 MPH, the vehicle suddenly lost power and failed to properly accelerate while depressing the accelerator pedal. The vehicle experienced the failure a second time and was then parked on the side of the road. After shifting to park(P) the vehicle shut off and failed to restart. The vehicle was later towed to a nearby storage facility. AAA later examined the vehicle and determined that the fuel pump module had failed and needed to be replaced. The manufacturer and local dealer were notified of the failure. The contact was informed that the VIN was not included in NHTSA Campaign Number: 23V013000 (FUEL SYSTEM, GASOLINE). The failure mileage was 109,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11768479",
+   "named": [
+    "23V013000"
+   ],
+   "vehicle": {
+    "make": "Chevrolet",
+    "model": "Equinox",
+    "model_year": 2022
+   }
+  },
+  {
+   "id": "nhtsa-11744994",
+   "document": "The contact owns a 2018 Ford Explorer. The contact received notification of NHTSA Campaign Number: 24V031000 (Structure); however, the part to do the recall repair was not yet available. The contact stated that while driving 65 MPH, the front Driver-side A-pillar trim detached and struck a nearby vehicle. The contact pulled over to check on the vehicle that was struck by the front driver’s side A-pillar trim and retrieved the trim piece. The local dealer was contacted. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was made aware of the failure, but no assistance was provided. The failure mileage was approximately 45,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11744994",
+   "named": [
+    "24V031000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "Explorer",
+    "model_year": 2018
+   }
+  },
+  {
+   "id": "nhtsa-11718427",
+   "document": "The contact owns a 2023 Ford F-150. The contact received notification of NHTSA Campaign Number: 25V512000 (Power Train). The vehicle was taken to a dealer for maintenance, and was diagnosed and determined that there was a sheared off bolt in the hub cap. The contact was advised not to drive the vehicle, and the vehicle remained at the dealer for approximately one month. The manufacturer was notified of the failure. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The vehicle was not repaired. The failure mileage was approximately 34,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11718427",
+   "named": [
+    "25V512000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2023
+   }
+  },
+  {
+   "id": "nhtsa-11719092",
+   "document": "The contact owns a 2024 Jeep Wrangler 4XE. The contact received notification of NHTSA Campaign Number: 25V766000 (Engine); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while driving at highway speeds, the vehicle was unstable. The were an abnormally loud sound coming from the engine while driving. The failure was more noticeable while driving in EV Mode. The contact stated that the vehicle had been removed from the Manufacturer's website for sale and that there were lawsuits involving the vehicle. The dealer was contacted and confirmed that there was no fix available. The manufacturer was made aware of the issue and opened a case. The manufacturer referred the contact to the NHTSA Hotline to report the failure. The failure mileage was 14,317.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11719092",
+   "named": [
+    "25V766000"
+   ],
+   "vehicle": {
+    "make": "Jeep",
+    "model": "Wrangler 4XE",
+    "model_year": 2024
+   }
+  },
+  {
+   "id": "nhtsa-11709166",
+   "document": "The contact owns a 2022 Jeep Grand Cherokee. The vehicle was serviced under NHTSA Campaign Number: 25V741000 (Electrical System), but the failure occurred. The contact stated that the NHTSA website showed \"Remedy not yet available\" regarding the remedy, and the contact was concerned that the dealer informed the manufacturer that the recall repair was performed. Most recently, the contact stated that while driving at an undisclosed speed, the vehicle failed to accelerate as intended while depressing the accelerator pedal. In addition, the vehicle failed to recognize the key fob. The contact stated that the battery had discharged from 90% to 59% in less than three days. The vehicle was taken to the dealer; however, the dealer had not inspected or diagnosed the vehicle. The vehicle remained at the dealer unrepaired. The manufacturer was not made aware of the failure. The approximate failure mileage was 3,425.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11709166",
+   "named": [
+    "25V741000"
+   ],
+   "vehicle": {
+    "make": "Jeep",
+    "model": "Grand Cherokee",
+    "model_year": 2022
+   }
+  },
+  {
+   "id": "nhtsa-11751856",
+   "document": "The contact owns a 2021 Yamaha XMAX 300 Motorcycle. The contact stated that shortly after the motorcycle was repaired under NHTSA Campaign Number: 25V778000 (ENGINE AND ENGINE COOLING); while riding approximately 55 MPH, the motorcycle suddenly decelerated and stalled. The motorcycle was towed to a local mechanic nearby and the contact was informed that the cam shaft bolt was missing from the motorcycle. The motorcycle was later towed back to the local dealer, and the contact was informed that the cam shaft bolt had sheared off. The motorcycle was repaired by the dealer, but the contact was not provided the information about the repair. After retrieving and starting the motorcycle, engine oil immediately started pouring from the engine onto the ground. The cause of the failure was not yet determined. The manufacturer was notified of the failure. The failure mileage was 2,900.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11751856",
+   "named": [
+    "25V778000"
+   ],
+   "vehicle": {
+    "make": "Yamaha",
+    "model": "XMAX",
+    "model_year": 2021
+   }
+  },
+  {
+   "id": "nhtsa-11759127",
+   "document": "The contact owns a 2018 Ram 2500. The contact stated that while driving approximately 35-40 MPH and depressing the brake, the vehicle slid in the rain. The ABS, traction control, and engine warning lights were illuminated. The contact received notification of NHTSA Campaign Number: 24V896000 (Service Brakes, Hydraulic). The local dealer was contacted, and the vehicle was diagnosed, and it was determined that the hydraulic control unit needed to be replaced. The vehicle was not repaired. The manufacturer was contacted and opened a case The contact was unable to reach a supervisor to escalate the issue. The phone call was disconnected before the connection with the supervisor. The approximate failure mileage was 150,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11759127",
+   "named": [
+    "24V896000"
+   ],
+   "vehicle": {
+    "make": "Ram",
+    "model": "2500",
+    "model_year": 2018
+   }
+  },
+  {
+   "id": "nhtsa-11776171",
+   "document": "The contact owns a 2018 Ford Expedition. The contact received notifications for NHTSA Campaign Numbers: 26V344000 (Seat Belts), 26V368000 (Structure), and 26V402000 (Power Train); however, the parts to complete the recall repairs were unavailable. The contact stated that the manufacturer exceeded a reasonable amount of time to provide the recall repairs. The contact stated that the transmission required multiple attempts to shift into park(P), and the failure became more frequent over time. While in park(P) with the parking brake engaged, the vehicle experienced unintended rollaway. The contact re-entered the vehicle and, after multiple attempts, shifted the transmission into park(P) and engaged the parking brake. The dealer was contacted and confirmed that remedy parts were unavailable. The manufacturer was notified of the failure. The failure mileage was approximately 180,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11776171",
+   "named": [
+    "26V344000",
+    "26V368000",
+    "26V402000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "Expedition",
+    "model_year": 2018
+   }
+  },
+  {
+   "id": "nhtsa-11721691",
+   "document": "The contact owns a 2015 Kia Soul. While driving at an undisclosed speed, the check engine warning light illuminated, indicating a failure with the catalytic converter. The vehicle was taken to an independent mechanic, where it was diagnosed, and the mechanic associated the failure with NHTSA ID Number: 19V120000 (Engine, Engine and Engine Cooling). The vehicle was then taken to the dealer for the recall repair. Approximately 20,000 miles later, the failure reoccurred, and the vehicle was returned to the independent mechanic. The mechanic stated that the failure had reoccurred and informed the contact that the parts were possibly not repaired or replaced during the recall repair. The failure reoccurred three times. The dealer was notified of the failure, but the vehicle was not repaired. The manufacturer was notified of the failure. The failure mileage was 200,900.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11721691",
+   "named": [
+    "19V120000"
+   ],
+   "vehicle": {
+    "make": "Kia",
+    "model": "Soul",
+    "model_year": 2015
+   }
+  },
+  {
+   "id": "nhtsa-11737767",
+   "document": "The contact owns a 2021 Honda Pilot. The contact stated that while driving at an undisclosed speed, the vehicle's rear brakes rub significantly to the point of prematurely wearing out the brake pads. Additionally, the instrument panel is failing and displaying all warning lights, and the side mirrors flicker while driving. The vehicle was taken to a local dealer where it was diagnosed to be NHTSA Campaign Number: 20V439000 (BACK OVER PREVENTION, ELECTRICAL SYSTEM) however, the VIN was not included in the recall repair. The vehicle was not repaired. The manufacturer was not notified of the failure. The failure mileage was 75,670.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11737767",
+   "named": [
+    "20V439000"
+   ],
+   "vehicle": {
+    "make": "Honda",
+    "model": "Pilot",
+    "model_year": 2021
+   }
+  },
+  {
+   "id": "nhtsa-11713642",
+   "document": "The contact owns a 2018 Ram 2500. The contact stated that while driving at an undisclosed speed, the ABS and traction control warning lights illuminated, with an audible chime. The traction control system became inoperable but operated as needed intermittently. The contact received notification of NHTSA Campaign Number: 24V896000 (Service Brakes, Hydraulic); however, parts were not yet available. Several local dealers were contacted; however, the vehicle was not diagnosed or repaired. The dealers confirmed that parts were not yet available, even though one Parts Department at one of the dealers indicated that the HCU unit part might be available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was made aware of the failure. The approximate failure mileage was 105,600.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11713642",
+   "named": [
+    "24V896000"
+   ],
+   "vehicle": {
+    "make": "Ram",
+    "model": "2500",
+    "model_year": 2018
+   }
+  },
+  {
+   "id": "nhtsa-11753556",
+   "document": "The contact owns a 2019 Ford Expedition. The contact stated that while stopping at a red light, there was a big explosion coming from the seat belt pretensioner that shook the vehicle. Additionally, the seat belt seized, and the air bag warning light was illuminated. The contact sustained whiplash and was treated with anti-inflammatory medication, shots, and muscle relaxers by the doctor. The contact associated the failure with NHTSA Campaign Number: 26V344000 (Seat Belts). The dealer was contacted; however, the vehicle was not diagnosed or repaired. The manufacturer was made aware of the failure. The failure mileage was approximately 136,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11753556",
+   "named": [
+    "26V344000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "Expedition",
+    "model_year": 2019
+   }
+  },
+  {
+   "id": "nhtsa-11760251",
+   "document": "The contact owns a 2015 Jeep Cherokee. The contact stated that there was an abnormal burning odor coming from the A/C unit while in operation. The contact also stated that after starting the vehicle, the vehicle hesitated upon depression of the accelerator pedal. Additionally, the vehicle shifted into neutral(N) without warning and rolled backward. The vehicle was taken to an independent mechanic, who associated the failure with NHTSA Campaign Number: 16V529000 (Power Train) and referred the contact to the manufacturer. The manufacturer initially informed the contact that the vehicle was included in the recall; however, the contact was later informed that the VIN was not included. The vehicle was not repaired. The failure mileage was 144,233.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11760251",
+   "named": [
+    "16V529000"
+   ],
+   "vehicle": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2015
+   }
+  },
+  {
+   "id": "nhtsa-11727409",
+   "document": "The contact owns a 2025 Toyota Sienna Hybrid. The contact received notification of NHTSA Campaign Number: 25V668000 (Seats); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while attempting to adjust the position of the second-row seat forward or backwards, there was a lot of resistance, requiring an excessive amount of force to move the seat. Occasionally, the contact had to physically push the seat with their feet. The dealer was contacted and informed that the part to do the recall repair was not yet available. The vehicle remained with the dealer, awaiting parts for the recall repair. The manufacturer was made aware of the issue; however, the manufacturer failed to follow up on with the contact. The failure mileage was approximately 18,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11727409",
+   "named": [
+    "25V668000"
+   ],
+   "vehicle": {
+    "make": "Toyota",
+    "model": "Sienna Hybrid",
+    "model_year": 2025
+   }
+  },
+  {
+   "id": "nhtsa-11758185",
+   "document": "The contact owns a 2023 Chevrolet Malibu. The contact stated that while reversing, the rear-view camera displayed a blue or black image. The vehicle was taken to be diagnosed, and it was determined that the rear-view camera needed to be replaced. The vehicle was not repaired. The contact was informed that parts were ordered for the repair. The contact stated that the vehicle was taken back to the dealer three times; however, the parts were still unavailable. In addition, the contact stated that the dealer had been waiting for the delivery of the parts for more than three months. The contact received notification of NHTSA Campaign Number: 26V212000 (Back Over Prevention). The manufacturer was made aware of the failure. The failure mileage was approximately 45,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11758185",
+   "named": [
+    "26V212000"
+   ],
+   "vehicle": {
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "model_year": 2023
+   }
+  },
+  {
+   "id": "nhtsa-11776307",
+   "document": "The contact owns a 2016 Ford Escape. The contact stated that while attempting to reverse, the rear-view camera displayed a blank image, nearly causing the vehicle to crash with another vehicle. The contact received notification of NHTSA Campaign Number: 25V695000 (Back Over Prevention); however, the part to do the recall repair was not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The approximate failure mileage was 171,237.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11776307",
+   "named": [
+    "25V695000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "model_year": 2016
+   }
+  },
+  {
+   "id": "nhtsa-11721793",
+   "document": "The contact owns a 2014 Ford F-150. The contact stated that while driving approximately 25 MPH, the vehicle lost power, and the power train warning light was illuminated. Additionally, the odometer was inoperable, and the gear shift indicator indicated that the transmission was in 3rd gear. The air bags and other unknown warning lights were illuminated. The vehicle was pulled over to the side of the road and inspected, but no failures were found. The vehicle was turned off for 20 minutes and restarted, and there were no issues found with the vehicle. The contact stated that while driving approximately 50 MPH, the transmission downshifted and became stuck in 3rd gear. The powertrain, air bags, and other unknown warning lights became illuminated again, and the odometer failed to operate as intended. The vehicle was towed to an independent mechanic, where it was diagnosed, and DTC: P0722 was retrieved. There are metal shavings in the transmission drain filler plug, and the contact was informed that the transmission needed to be replaced. The vehicle was not repaired. The contact associated the failure with NHTSA Campaign Number: 24V444000 (Power Train) and Manufacturer Recall: 24S37. The manufacturer was notified of the failure. The failure mileage was 142,300.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11721793",
+   "named": [
+    "24V444000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2014
+   }
+  },
+  {
+   "id": "nhtsa-11727877",
+   "document": "The contact owns a 2013 Dodge Dart. The contact received notification of NHTSA Campaign Number: 25V674000 (Power Train); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while depressing the brake pedal, the braking distance was extended. The vehicle was towed to the dealer and was repaired under NHTSA Campaign Number: 15V800000 (Service Brakes, Hydraulic); however, the brake failure persisted. Additionally, while driving at various speeds, the RPM became elevated; however, the transmission failed shift above 2nd gear. While attempting to park, the transmission remained in neutral and failed to shift to park. The vehicle was parked, and the wheels were chocked to keep the vehicle from rolling away. The vehicle was towed to a certified mechanic, where the contact was informed that the shifter cable had detached from the transmission. The contact was informed that the failure was related to NHTSA Campaign Number: 25V674000 (Power Train). The dealer was contacted, and it was confirmed that the part was not yet available for the recall repair. The vehicle was not repaired. The manufacturer was made aware of the failure and informed the contact that if the recall had not caused the failure, there would be no assistance with any additional repairs. The failure mileage was approximately 150,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11727877",
+   "named": [
+    "15V800000",
+    "25V674000"
+   ],
+   "vehicle": {
+    "make": "Dodge",
+    "model": "Dart",
+    "model_year": 2013
+   }
+  },
+  {
+   "id": "nhtsa-11728374",
+   "document": "The contact owns a 2022 Ford F-150. The contact received notification of NHTSA Campaign Number: 25V455000 (FUEL SYSTEM, GASOLINE); however, the part to do the recall repair was not yet available. The contact stated that while driving at an undisclosed speed, the vehicle hesitated. While stopped at a traffic light, there was an abnormal sound coming from the engine. The vehicle was idling rough. No warning lights were illuminated. The local dealer was contacted. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that the vehicle was unsafe to drive. The manufacturer was made aware of the failure. The failure mileage was approximately 30,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11728374",
+   "named": [
+    "25V455000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2022
+   }
+  },
+  {
+   "id": "nhtsa-11757023",
+   "document": "The contact owns a 2019 Ford Expedition. The contact was unable to extend the driver’s side seat belt to securely buckle the seat belt. The failure was a recurring failure. The \"Supplemental Restraint System\" warning light was illuminated. The dealer was contacted and associated the failure with NHTSA Campaign Number: 24V099000 (Seat Belts); however, the remedy was not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was made aware of the failure and referred the contact to the NHTSA Hotline to report the failure. The failure mileage was approximately 128,270.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11757023",
+   "named": [
+    "24V099000"
+   ],
+   "vehicle": {
+    "make": "Ford",
+    "model": "Expedition",
+    "model_year": 2019
+   }
+  },
+  {
+   "id": "nhtsa-11736261",
+   "document": "The contact owns a 2018 Jeep Cherokee. The contact stated that while driving at an undisclosed speed, the 4WD warning light illuminated, rendering the 4WD inoperable. The vehicle automatically switched to the Rear Wheel Drive mode. The vehicle was taken to both an independent mechanic and the dealer, who determined that the PTU had failed and needed to be replaced, but the part was on backorder. The vehicle was not repaired. The contact related the failure to NHTSA Campaign Number: 25V011000 (Power Train); however, the VIN was not included in the recall. The manufacturer was not made aware of the failure. The failure mileage was approximately 110,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11736261",
+   "named": [
+    "25V011000"
+   ],
+   "vehicle": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2018
+   }
+  },
+  {
+   "id": "nhtsa-11729012",
+   "document": "The contact's ex-wife owns a 2012 Dodge Ram 1500. The contact stated that while his ex-wife was driving at an undisclosed speed, the vehicle stalled. There was no warning light illuminated. The driver shifted into park(P) and then restarted the vehicle. The contact stated that the starter and key fob were replaced twice. The vehicle was not diagnosed or repaired by an independent mechanic or dealer. The contact related the failure to NHTSA Campaign Number: 23V265000 (Power Train); however, the VIN was not included in the recall. The manufacturer was not made aware of the failure. The failure mileage was 165,353.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11729012",
+   "named": [
+    "23V265000"
+   ],
+   "vehicle": {
+    "make": "Dodge",
+    "model": "Ram 1500",
+    "model_year": 2012
+   }
+  },
+  {
+   "id": "nhtsa-11709065",
+   "document": "The contact owns a 2021 Ram Promaster 3500. The contact received notification of NHTSA Campaign Number: 25V552000 (Back Over Prevention). The contact stated that the camera had stopped operating in 2024. Additionally, the contact had stopped driving the vehicle due to a recent recall letter received for NHTSA Campaign Number: 25V720000 (Engine and Engine Cooling). The contact made several calls to the local dealer but was advised that the parts for the recall repairs were not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repairs. The manufacturer was not informed of the failure. The failure mileage was approximately 59,000.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11709065",
+   "named": [
+    "25V552000",
+    "25V720000"
+   ],
+   "vehicle": {
+    "make": "Ram",
+    "model": "Promaster",
+    "model_year": 2021
+   }
+  },
+  {
+   "id": "nhtsa-11742462",
+   "document": "My 2019 Jeep Cherokee Limited has a diagnosed failure of the two speed Power Transfer Unit (PTU), which is the exact subject of active NHTSA Campaign 26V290000/Jeep Recall 40D. Ed Martin Jeep in Anderson, Indiana provided me with written diagnostics confirming the failure. However, they stated “the part is on back order for 4-6 months” and even explicitly told me “the Jeep is fine to drive, nothing should happen to it”. The official NHTSA Safety reports warns this failure causes an unrecoverable loss of motive power at any speed and severe park rollaway risks. Driving this vehicle for half a year presents an extreme, life threatening safety hazard, and the manufacturer/dealer is failing to provide me with alternate safe transportation while the part is on backorder.",
+   "url": "https://www.nhtsa.gov/?nhtsaId=11742462",
+   "named": [
+    "26V290000"
+   ],
+   "vehicle": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2019
+   }
+  }
+ ]
+}

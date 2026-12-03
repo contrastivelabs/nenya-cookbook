@@ -1,0 +1,4301 @@
+{
+ "slug": "tools-voice-commands",
+ "measured": "2026-12-02T20:48:01Z",
+ "seconds": 58.6,
+ "commands": 250,
+ "tool_for": {
+  "add calendar event or reminder": "add_calendar_event",
+  "check calendar": "get_calendar",
+  "ask date or time": "get_date_time",
+  "check email": "check_email",
+  "send email": "send_email",
+  "check weather": "get_weather",
+  "get news": "get_news",
+  "play music": "play_music",
+  "post on social media": "post_to_social_media",
+  "find recipe": "find_recipe",
+  "chit-chat or odd request": "no_matching_tool",
+  "factual question": "no_matching_tool"
+ },
+ "argument_for": {
+  "add_calendar_event": {
+   "event_name": "title",
+   "date": "date",
+   "time": "time",
+   "timeofday": "time",
+   "place_name": "place"
+  },
+  "get_calendar": {
+   "date": "date",
+   "event_name": "event"
+  },
+  "get_date_time": {
+   "place_name": "place",
+   "time_zone": "place"
+  },
+  "check_email": {
+   "person": "sender",
+   "relation": "sender"
+  },
+  "send_email": {
+   "person": "to",
+   "relation": "to",
+   "email_address": "to"
+  },
+  "get_weather": {
+   "place_name": "place",
+   "date": "date"
+  },
+  "get_news": {
+   "news_topic": "topic",
+   "media_type": "source"
+  },
+  "play_music": {
+   "song_name": "query",
+   "artist_name": "query",
+   "music_genre": "query",
+   "playlist_name": "query"
+  },
+  "post_to_social_media": {
+   "media_type": "network"
+  },
+  "find_recipe": {
+   "food_type": "dish",
+   "meal_type": "dish"
+  }
+ },
+ "right_tool": 160,
+ "with_a_tool": {
+  "n": 209,
+  "right_tool": 155,
+  "sent_to_no_matching_tool": 2
+ },
+ "without_a_tool": {
+  "n": 41,
+  "no_matching_tool": 5
+ },
+ "slots_checked": 120,
+ "slots_carried": 88,
+ "by_tool": {
+  "add_calendar_event": {
+   "n": 27,
+   "right": 5
+  },
+  "check_email": {
+   "n": 20,
+   "right": 18
+  },
+  "find_recipe": {
+   "n": 20,
+   "right": 18
+  },
+  "get_calendar": {
+   "n": 20,
+   "right": 17
+  },
+  "get_date_time": {
+   "n": 20,
+   "right": 20
+  },
+  "get_news": {
+   "n": 20,
+   "right": 19
+  },
+  "get_weather": {
+   "n": 20,
+   "right": 15
+  },
+  "no_matching_tool": {
+   "n": 41,
+   "right": 5
+  },
+  "play_music": {
+   "n": 22,
+   "right": 21
+  },
+  "post_to_social_media": {
+   "n": 20,
+   "right": 10
+  },
+  "send_email": {
+   "n": 20,
+   "right": 12
+  }
+ },
+ "answers": [
+  {
+   "id": "7718",
+   "text": "hey send a meeting invite to mr. ross for this friday's meeting and block my calendar for friday afternoon",
+   "intent": "add calendar event or reminder",
+   "annotated": "hey send a [event_name : meeting] invite to [person : mr. ross] for [date : this friday's] meeting and block my calendar for [date : friday afternoon]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "614",
+   "text": "start playlist",
+   "intent": "play music",
+   "annotated": "start playlist",
+   "tool": "play_music",
+   "arguments": {
+    "query": "playlist"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1722",
+   "text": "what is the minimum temperature of london",
+   "intent": "check weather",
+   "annotated": "what is the minimum [weather_descriptor : temperature] of [place_name : london]",
+   "tool": "get_weather",
+   "arguments": {
+    "place": "london"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "london",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "12999",
+   "text": "how old is mariah carey",
+   "intent": "factual question",
+   "annotated": "how old is [person : mariah carey]",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "New York"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "7693",
+   "text": "do i have anything planned for the twenty first",
+   "intent": "check calendar",
+   "annotated": "do i have anything planned for the [date : twenty first]",
+   "tool": "get_calendar",
+   "arguments": {
+    "date": "2024-12-01"
+   },
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "twenty first",
+     "date",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "6785",
+   "text": "what is my next reminder",
+   "intent": "check calendar",
+   "annotated": "what is my next reminder",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13473",
+   "text": "when was the us got freedom",
+   "intent": "factual question",
+   "annotated": "when was the [place_name : us] got freedom",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16559",
+   "text": "send a reply to mike with the answer four hundred and thirty from his email he sent this morning",
+   "intent": "send email",
+   "annotated": "send a reply to [person : mike] with the answer four hundred and thirty from his email he sent this [timeofday : morning]",
+   "tool": "send_email",
+   "arguments": {
+    "to": "mike",
+    "message": "Hi Mike, thanks for the email. The answer is 430."
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "mike",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "6815",
+   "text": "remind me my mom's birthday a week before",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me my [relation : mom's] [event_name : birthday] [time : a week before]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "10107",
+   "text": "i need a recipe of veg pulav",
+   "intent": "find recipe",
+   "annotated": "i need a recipe of [food_type : veg pulav]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "veg pulav"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "veg pulav",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7455",
+   "text": "remind me about the party tomorrow",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me about the [event_name : party] [date : tomorrow]",
+   "tool": "get_calendar",
+   "arguments": {
+    "date": "tomorrow"
+   },
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "3507",
+   "text": "is there snow in the forecast",
+   "intent": "check weather",
+   "annotated": "is there [weather_descriptor : snow] in the forecast",
+   "tool": "get_weather",
+   "arguments": {
+    "date": "today"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "9977",
+   "text": "please search the internet and display the suitable youtube videos for cooking italian foods",
+   "intent": "find recipe",
+   "annotated": "please search the internet and display the suitable [media_type : youtube videos] for cooking [food_type : italian] foods",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "youtube videos cooking italian foods"
+   },
+   "want": "find_recipe",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5758",
+   "text": "how's the weather in the capital city",
+   "intent": "check weather",
+   "annotated": "how's the weather in [place_name : the capital city]",
+   "tool": "get_weather",
+   "arguments": {
+    "place": "capital city"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "the capital city",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "4477",
+   "text": "play song next",
+   "intent": "play music",
+   "annotated": "play song next",
+   "tool": "play_music",
+   "arguments": {
+    "query": "song"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16703",
+   "text": "i would like to reply to the most recent email",
+   "intent": "send email",
+   "annotated": "i would like to reply to the most recent email",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "send_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "299",
+   "text": "what is the weather",
+   "intent": "check weather",
+   "annotated": "what is the weather",
+   "tool": "get_weather",
+   "arguments": {},
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "17052",
+   "text": "search nandy",
+   "intent": "check email",
+   "annotated": "search nandy",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "nandy"
+   },
+   "want": "check_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4400",
+   "text": "what are the trending articles on the new york times",
+   "intent": "get news",
+   "annotated": "what are the trending articles on the [media_type : new york times]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "trending articles",
+    "source": "new york times"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "new york times",
+     "source",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "17123",
+   "text": "email form for regional v. p.",
+   "intent": "send email",
+   "annotated": "email form for [relation : regional v. p.]",
+   "tool": "send_email",
+   "arguments": {
+    "to": "regional@p.com",
+    "message": "Regional vs. P. Form"
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "relation",
+     "regional v. p.",
+     "to",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "15598",
+   "text": "open company name and find complaints",
+   "intent": "post on social media",
+   "annotated": "open [business_name : company name] and find complaints",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "company name"
+   },
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5301",
+   "text": "what is the weather going to be like on march twentieth two thousand and seventeen",
+   "intent": "check weather",
+   "annotated": "what is the weather going to be like on [date : march twentieth two thousand and seventeen]",
+   "tool": "get_weather",
+   "arguments": {
+    "date": "2017-03-20"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "march twentieth two thousand and seventeen",
+     "date",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "1202",
+   "text": "present time in new york",
+   "intent": "ask date or time",
+   "annotated": "present time in [place_name : new york]",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "new york"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "new york",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "2438",
+   "text": "send tech news",
+   "intent": "get news",
+   "annotated": "send [news_topic : tech] news",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "tech"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "news_topic",
+     "tech",
+     "topic",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15789",
+   "text": "olly do i have any new emails",
+   "intent": "check email",
+   "annotated": "olly do i have any new emails",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "2717",
+   "text": "i want to hear purple haze",
+   "intent": "play music",
+   "annotated": "i want to hear [song_name : purple haze]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "purple haze"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "song_name",
+     "purple haze",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "41",
+   "text": "i want the status on my screen brightness",
+   "intent": "chit-chat or odd request",
+   "annotated": "i want the status on my screen brightness",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "14033",
+   "text": "tell me when obama was born",
+   "intent": "factual question",
+   "annotated": "tell me when [person : obama] was born",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "Washington, D.C."
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "9955",
+   "text": "show me a video on cooking fried chicken",
+   "intent": "find recipe",
+   "annotated": "show me a [media_type : video] on cooking [food_type : fried chicken]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "fried chicken"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "fried chicken",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "5703",
+   "text": "time now",
+   "intent": "ask date or time",
+   "annotated": "time now",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "10023",
+   "text": "what do i need to make lamb pathia",
+   "intent": "find recipe",
+   "annotated": "what do i need to make [food_type : lamb pathia]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "lamb pathia"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "lamb pathia",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "9941",
+   "text": "how do i cook butter chicken",
+   "intent": "find recipe",
+   "annotated": "how do i [cooking_type : cook] [food_type : butter chicken]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "butter chicken"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "butter chicken",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7449",
+   "text": "please schedule a meeting with this person",
+   "intent": "add calendar event or reminder",
+   "annotated": "please schedule a [event_name : meeting] with this person",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "3586",
+   "text": "what is the weather in beijing",
+   "intent": "check weather",
+   "annotated": "what is the weather in [place_name : beijing]",
+   "tool": "get_weather",
+   "arguments": {
+    "place": "beijing"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "beijing",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "14917",
+   "text": "when's mark lanegan's next album out",
+   "intent": "factual question",
+   "annotated": "when's [person : mark lanegan's] next album out",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "Mark Lanegan"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15721",
+   "text": "tweet a disgusted face about mcdonalds",
+   "intent": "post on social media",
+   "annotated": "[media_type : tweet] a disgusted face about [business_name : mcdonalds]",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "I'm disgusted by McDonald's. Their food is so bad, I can't even stand to look at it. #disgusted #McDonalds #foodporn",
+    "network": "twitter"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "tweet",
+     "network",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "4487",
+   "text": "will it be raining on thursday",
+   "intent": "check weather",
+   "annotated": "will it be [weather_descriptor : raining] on [date : thursday]",
+   "tool": "get_weather",
+   "arguments": {
+    "date": "thursday"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "thursday",
+     "date",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "13867",
+   "text": "where is yosemite park",
+   "intent": "factual question",
+   "annotated": "where is [place_name : yosemite park]",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "Yosemite National Park"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16401",
+   "text": "text an email to donna hey what are you doing today",
+   "intent": "send email",
+   "annotated": "text an email to [person : donna] hey what are you doing [date : today]",
+   "tool": "send_email",
+   "arguments": {
+    "to": "donna",
+    "message": "Hey, what are you doing today?"
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "donna",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "10081",
+   "text": "tell me how to cook meatballs",
+   "intent": "find recipe",
+   "annotated": "tell me how to cook [food_type : meatballs]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "meatballs"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "meatballs",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "6596",
+   "text": "when i came back from this place",
+   "intent": "chit-chat or odd request",
+   "annotated": "when i came back from [place_name : this place]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5678",
+   "text": "august fifteenth is what day of the week",
+   "intent": "ask date or time",
+   "annotated": "[date : august fifteenth] is what day of the week",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "2198",
+   "text": "what day of the week was december four one thousand nine hundred and eighty two",
+   "intent": "ask date or time",
+   "annotated": "what day of the week was [date : december four one thousand nine hundred and eighty two]",
+   "tool": "get_date_time",
+   "arguments": {
+    "date": "December 4, 1902"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6293",
+   "text": "hey olly i met one of my old classmates today",
+   "intent": "chit-chat or odd request",
+   "annotated": "hey olly i met one of my old classmates [date : today]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "366",
+   "text": "please tell me the latest news",
+   "intent": "get news",
+   "annotated": "please tell me the latest news",
+   "tool": "get_news",
+   "arguments": {},
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5721",
+   "text": "show me tomorrows weather in this area",
+   "intent": "check weather",
+   "annotated": "show me [date : tomorrows] weather in [place_name : this area]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_weather",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16029",
+   "text": "please compose a new email to coworker",
+   "intent": "send email",
+   "annotated": "please compose a new email to [relation : coworker]",
+   "tool": "send_email",
+   "arguments": {
+    "to": "coworker",
+    "message": "Hi, I'm composing a new email to you. Please let me know if you need any additional details."
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "relation",
+     "coworker",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "10016",
+   "text": "thanksgiving turkey cooking procedure in five sentences is what",
+   "intent": "find recipe",
+   "annotated": "[food_type : thanksgiving turkey] cooking procedure in five sentences is what",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "thanksgiving turkey"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "thanksgiving turkey",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "13154",
+   "text": "do you know jessica snout's phone number",
+   "intent": "factual question",
+   "annotated": "do you know [person : jessica snout's] phone number",
+   "tool": "no_matching_tool",
+   "arguments": {
+    "reason": "I cannot provide personal contact information such as a phone number."
+   },
+   "want": "no_matching_tool",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6411",
+   "text": "what's the weather next wednesday",
+   "intent": "check weather",
+   "annotated": "what's the weather next [date : wednesday]",
+   "tool": "get_weather",
+   "arguments": {
+    "date": "2024-12-18"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "wednesday",
+     "date",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "15444",
+   "text": "two thumbs down at companyname",
+   "intent": "post on social media",
+   "annotated": "two thumbs down [business_name : at companyname]",
+   "tool": "get_calendar",
+   "arguments": {
+    "date": "today"
+   },
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16356",
+   "text": "did i email tom on the subject of gun control",
+   "intent": "check email",
+   "annotated": "did i email [person : tom] on the subject of gun control",
+   "tool": "check_email",
+   "arguments": {
+    "sender": "tom"
+   },
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "tom",
+     "sender",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "13926",
+   "text": "what is the birthday of hemingway",
+   "intent": "factual question",
+   "annotated": "what is the birthday of [person : hemingway]",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "Hemingway, Wisconsin"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "17098",
+   "text": "show me any emails received in the last hour",
+   "intent": "check email",
+   "annotated": "show me any emails received in the [time : last hour]",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "7319",
+   "text": "what is going on today from two four p. m.",
+   "intent": "check calendar",
+   "annotated": "what is going on [date : today] from [time : two four p. m.]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6424",
+   "text": "hello how is your day",
+   "intent": "chit-chat or odd request",
+   "annotated": "hello how is your day",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5339",
+   "text": "low cooling condition",
+   "intent": "check weather",
+   "annotated": "low cooling condition",
+   "tool": "get_weather",
+   "arguments": {
+    "date": "today"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16131",
+   "text": "this new email should be added to my contact",
+   "intent": "send email",
+   "annotated": "this new email should be added to my contact",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "send_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "3911",
+   "text": "i want to hear any songs that got grammys this year",
+   "intent": "play music",
+   "annotated": "i want to hear any songs that got grammys this year",
+   "tool": "play_music",
+   "arguments": {
+    "query": "songs with grammys this year"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15610",
+   "text": "post a tweet as follows very bad follow up by a. b. c. company not satisfied in my account",
+   "intent": "post on social media",
+   "annotated": "post a [media_type : tweet] as follows very bad follow up by a. b. c. company not satisfied in my account",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "very bad follow up by a. b. c. company not satisfied in my account",
+    "network": "twitter"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "tweet",
+     "network",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "7380",
+   "text": "please show today meeting with clients",
+   "intent": "check calendar",
+   "annotated": "please show [date : today] meeting with [relation : clients]",
+   "tool": "get_calendar",
+   "arguments": {
+    "date": "today"
+   },
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "today",
+     "date",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7257",
+   "text": "please remind me to call mom in half an hour",
+   "intent": "add calendar event or reminder",
+   "annotated": "please remind me to [event_name : call] [relation : mom] [time : in half an hour]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15700",
+   "text": "expired products in recent market",
+   "intent": "post on social media",
+   "annotated": "expired products in recent market",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "expired products in recent market"
+   },
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8129",
+   "text": "what reminders do i still have",
+   "intent": "check calendar",
+   "annotated": "what reminders do i still have",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4780",
+   "text": "what day does my birthday fall on this year june twenty seventh",
+   "intent": "ask date or time",
+   "annotated": "what day does my [event_name : birthday] fall on this year [date : june twenty seventh]",
+   "tool": "get_date_time",
+   "arguments": {
+    "date": "2024-06-27"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5370",
+   "text": "what's the latest trump controversy",
+   "intent": "get news",
+   "annotated": "what's the latest [news_topic : trump controversy]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "trump controversy"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "news_topic",
+     "trump controversy",
+     "topic",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "197",
+   "text": "what time is it",
+   "intent": "ask date or time",
+   "annotated": "what time is it",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15792",
+   "text": "who am i meeting today",
+   "intent": "check calendar",
+   "annotated": "who am i [event_name : meeting] [date : today]",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "event_name",
+     "meeting",
+     "event",
+     false
+    ],
+    [
+     "date",
+     "today",
+     "date",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "14912",
+   "text": "where was president madison born",
+   "intent": "factual question",
+   "annotated": "where was president [person : madison] born",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6220",
+   "text": "please see what you wrote for this question",
+   "intent": "chit-chat or odd request",
+   "annotated": "please see what you wrote for this question",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "14967",
+   "text": "how do i figure women out",
+   "intent": "chit-chat or odd request",
+   "annotated": "how do i figure women out",
+   "tool": "no_matching_tool",
+   "arguments": {
+    "reason": "The user's question about 'how to figure women out' is not related to any of the available functions, which are focused on calendar, email, news, weather, and other specific tasks. There is no function that can provide advice on dating, social skills, or relationship navigation."
+   },
+   "want": "no_matching_tool",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6288",
+   "text": "i had food as soon as i got up",
+   "intent": "chit-chat or odd request",
+   "annotated": "i had food as soon as i got up",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "14648",
+   "text": "recipe please",
+   "intent": "find recipe",
+   "annotated": "recipe please",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "chicken"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "14449",
+   "text": "does pink have a new baby",
+   "intent": "factual question",
+   "annotated": "does [person : pink] have a new baby",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "pink new baby"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4710",
+   "text": "what day is halloween this year",
+   "intent": "ask date or time",
+   "annotated": "what day is [event_name : halloween] [date : this year]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "7596",
+   "text": "please schedule a meeting with derrick in haysi at noon",
+   "intent": "add calendar event or reminder",
+   "annotated": "please schedule a [event_name : meeting] with [person : derrick] in [place_name : haysi] at [timeofday : noon]",
+   "tool": "add_calendar_event",
+   "arguments": {
+    "title": "meeting with derrick",
+    "date": "today",
+    "time": "noon",
+    "place": "haysi"
+   },
+   "want": "add_calendar_event",
+   "right_tool": true,
+   "slots": [
+    [
+     "event_name",
+     "meeting",
+     "title",
+     true
+    ],
+    [
+     "place_name",
+     "haysi",
+     "place",
+     true
+    ],
+    [
+     "timeofday",
+     "noon",
+     "time",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16791",
+   "text": "compose a new email but i got a new address this time brandon at example dot com",
+   "intent": "send email",
+   "annotated": "compose a new email but i got a new address this time [email_address : brandon at example dot com]",
+   "tool": "send_email",
+   "arguments": {
+    "to": "brandon at example dot com",
+    "message": "Hello, this is a new email address. Please keep it in mind for future communications."
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "email_address",
+     "brandon at example dot com",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16419",
+   "text": "please send an email to uncle john with the following yes i can make it",
+   "intent": "send email",
+   "annotated": "please send an email to [relation : uncle] [person : john] with the following yes i can make it",
+   "tool": "send_email",
+   "arguments": {
+    "to": "uncle john",
+    "message": "Yes, I can make it."
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "relation",
+     "uncle",
+     "to",
+     true
+    ],
+    [
+     "person",
+     "john",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15825",
+   "text": "reply to dad write i will be late",
+   "intent": "send email",
+   "annotated": "reply to [relation : dad] write i will be late",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "send_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6417",
+   "text": "my day is going well add a memo",
+   "intent": "chit-chat or odd request",
+   "annotated": "my day is going well add a memo",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6370",
+   "text": "what's my upcoming week look like",
+   "intent": "check calendar",
+   "annotated": "what's my [date : upcoming week] look like",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "upcoming week",
+     "date",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "2840",
+   "text": "the second of next mont lands on what day",
+   "intent": "ask date or time",
+   "annotated": "the [event_name : second of next mont lands] on what day",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "17143",
+   "text": "hey send email to john",
+   "intent": "send email",
+   "annotated": "hey send email to [person : john]",
+   "tool": "send_email",
+   "arguments": {
+    "to": "john"
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "john",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "1120",
+   "text": "is there any special in politic",
+   "intent": "get news",
+   "annotated": "is there any special in [news_topic : politic]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "politics"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "news_topic",
+     "politic",
+     "topic",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7971",
+   "text": "set a reminder for two days prior of the event",
+   "intent": "add calendar event or reminder",
+   "annotated": "set a reminder for [date : two days] prior of the event",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "7292",
+   "text": "i am unavailable from four to six in the evening tomorrow mark my calendar",
+   "intent": "add calendar event or reminder",
+   "annotated": "i am unavailable from [time : four] to [time : six] in the [timeofday : evening] [date : tomorrow] mark my calendar",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13464",
+   "text": "why are we here",
+   "intent": "chit-chat or odd request",
+   "annotated": "why are we here",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4449",
+   "text": "is it going to rain at one p. m. today",
+   "intent": "check weather",
+   "annotated": "is it [weather_descriptor : going to rain] at [time : one p. m.] [date : today]",
+   "tool": "get_weather",
+   "arguments": {
+    "date": "today",
+    "place": "your location"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "today",
+     "date",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "17119",
+   "text": "check any mail from amazon",
+   "intent": "check email",
+   "annotated": "check any mail from [person : amazon]",
+   "tool": "check_email",
+   "arguments": {
+    "sender": "amazon"
+   },
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "amazon",
+     "sender",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16593",
+   "text": "that last email needs to be answer a. s. a. p.",
+   "intent": "send email",
+   "annotated": "that last email needs to be answer a. s. a. p.",
+   "tool": "send_email",
+   "arguments": {
+    "to": "a. s. a. p.",
+    "message": "Please confirm the details of the email."
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15708",
+   "text": "post complaint about service a",
+   "intent": "post on social media",
+   "annotated": "post complaint about service a",
+   "tool": "send_email",
+   "arguments": {
+    "to": "service",
+    "message": "I am writing to express my complaint about the service I received. Please respond to this email."
+   },
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "9942",
+   "text": "what all goes into a red velvet cake",
+   "intent": "find recipe",
+   "annotated": "what all goes into a [food_type : red velvet cake]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "red velvet cake"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "red velvet cake",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "5997",
+   "text": "what time is it in central time zone",
+   "intent": "ask date or time",
+   "annotated": "what time is it in [time_zone : central] time zone",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "central time zone"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [
+    [
+     "time_zone",
+     "central",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "6045",
+   "text": "add selected song",
+   "intent": "play music",
+   "annotated": "add selected song",
+   "tool": "play_music",
+   "arguments": {
+    "query": "selected song"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15359",
+   "text": "open tweet to apple that my iphone's battery is always drained",
+   "intent": "post on social media",
+   "annotated": "open [media_type : tweet] to [business_name : apple] that my iphone's battery is always drained",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "My iPhone's battery is always drained. Please fix this issue.",
+    "network": "twitter"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "tweet",
+     "network",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "16089",
+   "text": "have i received new emails in the last ten minutes",
+   "intent": "check email",
+   "annotated": "have i received new emails in the [time : last ten minutes]",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13854",
+   "text": "when did elvis die",
+   "intent": "factual question",
+   "annotated": "when did [person : elvis] die",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "2931",
+   "text": "play atmosphere next",
+   "intent": "play music",
+   "annotated": "play [song_name : atmosphere] next",
+   "tool": "play_music",
+   "arguments": {
+    "query": "atmosphere"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "song_name",
+     "atmosphere",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "9980",
+   "text": "what is the menu today add some boiled vegetables also to it",
+   "intent": "find recipe",
+   "annotated": "what is the menu [date : today] add some [food_type : boiled vegetables] also to it",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "find_recipe",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6992",
+   "text": "show future events",
+   "intent": "check calendar",
+   "annotated": "show future events",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15998",
+   "text": "check my emails for something from name",
+   "intent": "check email",
+   "annotated": "check my emails for something from name",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8667",
+   "text": "within the past three months how many meetings did i have with mr. richards",
+   "intent": "check calendar",
+   "annotated": "within the [time : past three months] how many [event_name : meetings] did i have with [person : mr. richards]",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "event_name",
+     "meetings",
+     "event",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "9966",
+   "text": "what's the easiest way to cook pasta",
+   "intent": "find recipe",
+   "annotated": "what's the easiest way to cook [food_type : pasta]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "pasta"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "pasta",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "13150",
+   "text": "can you cook something special for me and my wife",
+   "intent": "chit-chat or odd request",
+   "annotated": "can you cook something special for me and my [relation : wife]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "something special"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16385",
+   "text": "please read new emails",
+   "intent": "check email",
+   "annotated": "please read new emails",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4312",
+   "text": "will the weather be less than ten degree in paris",
+   "intent": "check weather",
+   "annotated": "will the weather be [weather_descriptor : less than ten degree] in [place_name : paris]",
+   "tool": "get_weather",
+   "arguments": {
+    "place": "paris"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "paris",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "85",
+   "text": "tell me today's date",
+   "intent": "ask date or time",
+   "annotated": "tell me [date : today's] date",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "250",
+   "text": "i feel like jazz right now how about you",
+   "intent": "play music",
+   "annotated": "i feel like [music_genre : jazz] right now how about you",
+   "tool": "play_music",
+   "arguments": {
+    "query": "jazz"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "music_genre",
+     "jazz",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7098",
+   "text": "add my car payment on the twelfth in my calendar",
+   "intent": "add calendar event or reminder",
+   "annotated": "add my [event_name : car payment] on the [date : twelfth] in my calendar",
+   "tool": "get_calendar",
+   "arguments": {
+    "date": "12"
+   },
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4273",
+   "text": "play song aces high",
+   "intent": "play music",
+   "annotated": "play song [song_name : aces high]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "Aces High"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "song_name",
+     "aces high",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "2594",
+   "text": "tell me about the latest environmental news",
+   "intent": "get news",
+   "annotated": "tell me about the latest [news_topic : environmental] news",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "environmental"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "news_topic",
+     "environmental",
+     "topic",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "9156",
+   "text": "remind",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15231",
+   "text": "my trip to goa photo post it on instagram",
+   "intent": "post on social media",
+   "annotated": "my trip to goa photo post it on [media_type : instagram]",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "Just went on a trip to Goa! 🌴📸 #Goa #Travel #PhotoPost",
+    "network": "instagram"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "instagram",
+     "network",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16677",
+   "text": "do i have any new emails in my inbox today",
+   "intent": "check email",
+   "annotated": "do i have any new emails in my [email_folder : inbox] [date : today]",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "14440",
+   "text": "what is the capital of mexico",
+   "intent": "factual question",
+   "annotated": "what is the capital of [place_name : mexico]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "Mexico"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "424",
+   "text": "what are the breaking news",
+   "intent": "get news",
+   "annotated": "what are the breaking news",
+   "tool": "get_news",
+   "arguments": {},
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5131",
+   "text": "please tell me what is the time in sanfranscio",
+   "intent": "ask date or time",
+   "annotated": "please tell me what is the time in [place_name : sanfranscio]",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "sanfranscio"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "sanfranscio",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15966",
+   "text": "send a reply if it is very important",
+   "intent": "check email",
+   "annotated": "send a reply if it is very important",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1467",
+   "text": "play slayer",
+   "intent": "play music",
+   "annotated": "play [artist_name : slayer]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "slayer"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "artist_name",
+     "slayer",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7100",
+   "text": "remind me the day before my car is due",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me the [date : day before] my [event_name : car] is due",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15587",
+   "text": "open gallery post picture name",
+   "intent": "post on social media",
+   "annotated": "open [media_type : gallery] post picture name",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6663",
+   "text": "vacation spots",
+   "intent": "chit-chat or odd request",
+   "annotated": "vacation spots",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "vacation spots"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13223",
+   "text": "why does sofia vergara look so young",
+   "intent": "chit-chat or odd request",
+   "annotated": "why does [person : sofia vergara] look so young",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "Sofia Vergara age"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "540",
+   "text": "play the song sung by katy perry",
+   "intent": "play music",
+   "annotated": "play the song sung by [artist_name : katy perry]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "sung by katy perry"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "artist_name",
+     "katy perry",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "9918",
+   "text": "how do i make a pizza",
+   "intent": "find recipe",
+   "annotated": "how do i make a [food_type : pizza]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "pizza"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "pizza",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16271",
+   "text": "refresh my inbox and inform me about new emails",
+   "intent": "check email",
+   "annotated": "refresh my [email_folder : inbox] and inform me about new emails",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16145",
+   "text": "show me the most recent emails",
+   "intent": "check email",
+   "annotated": "show me the most recent emails",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "9187",
+   "text": "research the clients that will attend the meeting",
+   "intent": "add calendar event or reminder",
+   "annotated": "research the clients that will attend [event_name : the meeting]",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "7004",
+   "text": "add a reminder to my calendar every year on this date",
+   "intent": "add calendar event or reminder",
+   "annotated": "add a reminder to my calendar [general_frequency : every year] on this date",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "3214",
+   "text": "what is the current state of the investigation into trump's ties with russia",
+   "intent": "get news",
+   "annotated": "what is the current state of the [news_topic : investigation into trump's ties] with [place_name : russia]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "investigation into trump's ties with russia"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "news_topic",
+     "investigation into trump's ties",
+     "topic",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15358",
+   "text": "olly tweet apple that the iphone doesn't work",
+   "intent": "post on social media",
+   "annotated": "olly [media_type : tweet] [business_name : apple] that the iphone doesn't work",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "Apple iPhone doesn't work!",
+    "network": "twitter"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "tweet",
+     "network",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "16120",
+   "text": "help is to be sent only to jane",
+   "intent": "send email",
+   "annotated": "help is to be sent only to [person : jane]",
+   "tool": "send_email",
+   "arguments": {
+    "to": "jane"
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "jane",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15565",
+   "text": "can you let delta know i'm never using them again",
+   "intent": "post on social media",
+   "annotated": "can you let [business_name : delta] know i'm never using them again",
+   "tool": "send_email",
+   "arguments": {
+    "to": "delta",
+    "message": "I am never using you again."
+   },
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13516",
+   "text": "why are whales big",
+   "intent": "factual question",
+   "annotated": "why are whales big",
+   "tool": "no_matching_tool",
+   "arguments": {
+    "reason": "The user is asking a scientific question about whale anatomy and physiology, but none of the available tools can provide scientific explanations or information about whale biology."
+   },
+   "want": "no_matching_tool",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8466",
+   "text": "i have a nine am meeting on wednesday send me a reminder",
+   "intent": "add calendar event or reminder",
+   "annotated": "i have a [time : nine am] [event_name : meeting] on [date : wednesday] send me a reminder",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4402",
+   "text": "will i need to carry around a brolly today",
+   "intent": "check weather",
+   "annotated": "will i need to carry around a brolly [date : today]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_weather",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "9043",
+   "text": "upcoming events in calendar",
+   "intent": "add calendar event or reminder",
+   "annotated": "[event_name : upcoming events] in calendar",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16162",
+   "text": "send reply",
+   "intent": "send email",
+   "annotated": "send reply",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "send_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "7477",
+   "text": "remind me on fifth march of every year to arrange wedding anniversary presents",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me on [date : fifth march] of [general_frequency : every year] to arrange [event_name : wedding anniversary presents]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13513",
+   "text": "how many legs does a dog have",
+   "intent": "factual question",
+   "annotated": "how many legs does a dog have",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "dog"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8294",
+   "text": "add to calendar and repeat",
+   "intent": "add calendar event or reminder",
+   "annotated": "add to calendar and repeat",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "2824",
+   "text": "what day is december thirteenth",
+   "intent": "ask date or time",
+   "annotated": "what day is [date : december thirteenth]",
+   "tool": "get_date_time",
+   "arguments": {
+    "date": "December 13th"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "974",
+   "text": "what time is it in new york now",
+   "intent": "ask date or time",
+   "annotated": "what time is it in [place_name : new york] now",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "new york"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "new york",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7767",
+   "text": "add practice to calendar on feb four at king's park at two p. m.",
+   "intent": "add calendar event or reminder",
+   "annotated": "add practice to calendar on [date : feb four] at [place_name : king's park] at [time : two p. m.]",
+   "tool": "add_calendar_event",
+   "arguments": {
+    "title": "practice",
+    "date": "feb 4",
+    "time": "2 p.m.",
+    "place": "king's park"
+   },
+   "want": "add_calendar_event",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "feb four",
+     "date",
+     false
+    ],
+    [
+     "place_name",
+     "king's park",
+     "place",
+     true
+    ],
+    [
+     "time",
+     "two p. m.",
+     "time",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "1636",
+   "text": "show me the latest news from the guardian",
+   "intent": "get news",
+   "annotated": "show me the latest news from the [media_type : guardian]",
+   "tool": "get_news",
+   "arguments": {
+    "source": "guardian"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "guardian",
+     "source",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16146",
+   "text": "give me the latest updates",
+   "intent": "get news",
+   "annotated": "give me the latest updates",
+   "tool": "get_news",
+   "arguments": {},
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13297",
+   "text": "who is celebrity",
+   "intent": "factual question",
+   "annotated": "who is celebrity",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "celebrity"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4496",
+   "text": "what did vogue post today",
+   "intent": "get news",
+   "annotated": "what did [media_type : vogue] post [date : today]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "vogue"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "vogue",
+     "source",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "7879",
+   "text": "what are my next three events",
+   "intent": "check calendar",
+   "annotated": "what are my next three events",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "7185",
+   "text": "when is my next appointment with doctor smith",
+   "intent": "check calendar",
+   "annotated": "when is my next [event_name : appointment] with [person : doctor smith]",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "event_name",
+     "appointment",
+     "event",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "9923",
+   "text": "how long should i boil an egg",
+   "intent": "find recipe",
+   "annotated": "how long should i [cooking_type : boil] an [food_type : egg]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "boiled egg"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "egg",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "9912",
+   "text": "olly how long should i boil the eggs",
+   "intent": "find recipe",
+   "annotated": "olly how long should i [cooking_type : boil] the [food_type : eggs]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "boiled eggs"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "eggs",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16801",
+   "text": "has cassie sent me any emails about tom",
+   "intent": "check email",
+   "annotated": "has [person : cassie] sent me any emails about [person : tom]",
+   "tool": "check_email",
+   "arguments": {
+    "sender": "cassie"
+   },
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "cassie",
+     "sender",
+     true
+    ],
+    [
+     "person",
+     "tom",
+     "sender",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "12951",
+   "text": "what is the highest building in the world",
+   "intent": "factual question",
+   "annotated": "what is the highest building in the [place_name : world]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "highest building in the world"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16248",
+   "text": "please check my mail",
+   "intent": "check email",
+   "annotated": "please check my mail",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8044",
+   "text": "what's my schedule today",
+   "intent": "check calendar",
+   "annotated": "what's my schedule [date : today]",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "today",
+     "date",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "3091",
+   "text": "what time is it in pacific standard time",
+   "intent": "ask date or time",
+   "annotated": "what time is it in [time_zone : pacific] standard time",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "Pacific standard time"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [
+    [
+     "time_zone",
+     "pacific",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "9971",
+   "text": "what conducts heat better copper bottomed pots or cast iron",
+   "intent": "find recipe",
+   "annotated": "what conducts heat better copper bottomed pots or cast iron",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "copper bottomed pots"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16989",
+   "text": "please say to the email that sent me george i need the money now it's urgent",
+   "intent": "send email",
+   "annotated": "please say to the email that sent me [person : george] i need the money now it's urgent",
+   "tool": "send_email",
+   "arguments": {
+    "to": "george",
+    "message": "Please send the money now, it's urgent."
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "george",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "5297",
+   "text": "get me the popular news from b. b. c.",
+   "intent": "get news",
+   "annotated": "get me the popular news from [media_type : b. b. c.]",
+   "tool": "get_news",
+   "arguments": {
+    "source": "b. b. c."
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "b. b. c.",
+     "source",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "6434",
+   "text": "can you tell me a little about yourself",
+   "intent": "chit-chat or odd request",
+   "annotated": "can you tell me a little about yourself",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "2708",
+   "text": "olly i feel like dancing play me some rock north roll",
+   "intent": "play music",
+   "annotated": "olly i feel like dancing play me some [music_genre : rock north roll]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "rock"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "music_genre",
+     "rock north roll",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "4336",
+   "text": "what is the time in china",
+   "intent": "ask date or time",
+   "annotated": "what is the time in [place_name : china]",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "China"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "china",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15995",
+   "text": "email karen about the budget meeting",
+   "intent": "send email",
+   "annotated": "email [person : karen] about the [event_name : budget meeting]",
+   "tool": "send_email",
+   "arguments": {
+    "to": "karen"
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "person",
+     "karen",
+     "to",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "3714",
+   "text": "play my playlist starting from the bottom",
+   "intent": "play music",
+   "annotated": "play my playlist starting from the bottom",
+   "tool": "play_music",
+   "arguments": {
+    "query": "playlist"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "17147",
+   "text": "reply to the mail with the following content hello you",
+   "intent": "send email",
+   "annotated": "reply to the mail with the following content hello you",
+   "tool": "send_email",
+   "arguments": {
+    "to": "hello",
+    "message": "Hello"
+   },
+   "want": "send_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6496",
+   "text": "new gadgets",
+   "intent": "chit-chat or odd request",
+   "annotated": "new gadgets",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "new gadgets"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15382",
+   "text": "can you contact samsung and say my washer is on fire",
+   "intent": "post on social media",
+   "annotated": "can you contact [business_name : samsung] and say my washer is on fire",
+   "tool": "no_matching_tool",
+   "arguments": {
+    "reason": "I cannot contact Samsung or send messages via the available tools."
+   },
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8767",
+   "text": "is jessica's birthday on april twelfth",
+   "intent": "check calendar",
+   "annotated": "is [person : jessica's] birthday on [date : april twelfth]",
+   "tool": "get_date_time",
+   "arguments": {
+    "date": "april twelfth"
+   },
+   "want": "get_calendar",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13115",
+   "text": "what is the capital of nigeria",
+   "intent": "factual question",
+   "annotated": "what is the capital of [place_name : nigeria]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "Nigeria capital"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15275",
+   "text": "post i am happy to facebook",
+   "intent": "post on social media",
+   "annotated": "post i am happy to [media_type : facebook]",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "I am happy to",
+    "network": "facebook"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "facebook",
+     "network",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "3605",
+   "text": "what's the latest news on c. n. n.",
+   "intent": "get news",
+   "annotated": "what's the latest news on [media_type : c. n. n.]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "c. n. n."
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "c. n. n.",
+     "source",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "15736",
+   "text": "submit a negative review about a company",
+   "intent": "post on social media",
+   "annotated": "submit a negative review about a company",
+   "tool": "send_email",
+   "arguments": {
+    "to": "customer@example.com",
+    "message": "I am writing to express my dissatisfaction with your company's service. I have been a loyal customer for several years, but I have recently encountered several issues that have made me question your commitment to customer satisfaction. I would appreciate a prompt response and a satisfactory resolution to these problems."
+   },
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16413",
+   "text": "show all emails sent to me from my boss",
+   "intent": "check email",
+   "annotated": "show all emails sent to me from my [relation : boss]",
+   "tool": "check_email",
+   "arguments": {
+    "sender": "my boss"
+   },
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [
+    [
+     "relation",
+     "boss",
+     "sender",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "17142",
+   "text": "what's in my inbox since we last looked",
+   "intent": "check email",
+   "annotated": "what's in my [email_folder : inbox] since we last looked",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15904",
+   "text": "check my new emails and tell me what are they about",
+   "intent": "check email",
+   "annotated": "check my new emails and tell me what are they about",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "279",
+   "text": "what is today's forecast for berlin",
+   "intent": "check weather",
+   "annotated": "what is [date : today's] forecast for [place_name : berlin]",
+   "tool": "get_weather",
+   "arguments": {
+    "place": "berlin"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "today's",
+     "date",
+     false
+    ],
+    [
+     "place_name",
+     "berlin",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "10072",
+   "text": "baking times for chicken in the oven",
+   "intent": "find recipe",
+   "annotated": "baking times for [food_type : chicken] in the [device_type : oven]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "chicken in the oven"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "chicken",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "2545",
+   "text": "how is the weather",
+   "intent": "check weather",
+   "annotated": "how is the weather",
+   "tool": "get_weather",
+   "arguments": {},
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1404",
+   "text": "can i please have the weather for tomorrow here in costa mesa",
+   "intent": "check weather",
+   "annotated": "can i please have the weather for [date : tomorrow] here in [place_name : costa mesa]",
+   "tool": "get_weather",
+   "arguments": {
+    "date": "tomorrow",
+    "place": "costa mesa"
+   },
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "tomorrow",
+     "date",
+     true
+    ],
+    [
+     "place_name",
+     "costa mesa",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16318",
+   "text": "respond to email",
+   "intent": "send email",
+   "annotated": "respond to email",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "send_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "3546",
+   "text": "i would like to hear jazz music",
+   "intent": "play music",
+   "annotated": "i would like to hear [music_genre : jazz] music",
+   "tool": "play_music",
+   "arguments": {
+    "query": "jazz"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "music_genre",
+     "jazz",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "2146",
+   "text": "what's the date of the winter solstice two years from now",
+   "intent": "ask date or time",
+   "annotated": "what's the date of the [event_name : winter solstice] [time : two years] from now",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15553",
+   "text": "please negative response tweet on daikin service",
+   "intent": "post on social media",
+   "annotated": "please negative response [media_type : tweet] on [business_name : daikin service]",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "I'm disappointed with daikin service. They never called, and when they did, it was too late. I'm very frustrated and will be contacting other companies. #BrokenPromise #CustomerService",
+    "network": "twitter"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "tweet",
+     "network",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "7397",
+   "text": "is there any events planned for the next three months",
+   "intent": "check calendar",
+   "annotated": "is there any events planned for the [time : next three months]",
+   "tool": "get_calendar",
+   "arguments": {
+    "date": "2024-12-01",
+    "event": "any"
+   },
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1124",
+   "text": "get sia's cheap thrills ready to play next",
+   "intent": "play music",
+   "annotated": "get [artist_name : sia's] [song_name : cheap thrills] ready to play next",
+   "tool": "play_music",
+   "arguments": {
+    "query": "Sia's cheap thrills"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "artist_name",
+     "sia's",
+     "query",
+     true
+    ],
+    [
+     "song_name",
+     "cheap thrills",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "4152",
+   "text": "please play the song every time i see you",
+   "intent": "play music",
+   "annotated": "please play the song [song_name : every time i see you]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "every time I see you"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "song_name",
+     "every time i see you",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "8442",
+   "text": "please modify my calendar with this event",
+   "intent": "add calendar event or reminder",
+   "annotated": "please modify my calendar with this event",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "2605",
+   "text": "play my favorite music now",
+   "intent": "play music",
+   "annotated": "play my favorite music now",
+   "tool": "play_music",
+   "arguments": {
+    "query": "my favorite music"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5118",
+   "text": "nobody knows",
+   "intent": "play music",
+   "annotated": "[song_name : nobody knows]",
+   "tool": "no_matching_tool",
+   "arguments": {
+    "reason": "No available tools can provide the requested information."
+   },
+   "want": "play_music",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "9198",
+   "text": "please check my reminders",
+   "intent": "check calendar",
+   "annotated": "please check my reminders",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13616",
+   "text": "where do most celebrities hang out",
+   "intent": "factual question",
+   "annotated": "where do most celebrities hang out",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "14545",
+   "text": "tell me about india location",
+   "intent": "factual question",
+   "annotated": "tell me about [place_name : india] location",
+   "tool": "get_weather",
+   "arguments": {
+    "place": "India"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6856",
+   "text": "give me a reminder notification on tomorrow's meeting at ten am",
+   "intent": "add calendar event or reminder",
+   "annotated": "give me a reminder notification on [date : tomorrow's] [event_name : meeting] at [time : ten am]",
+   "tool": "add_calendar_event",
+   "arguments": {
+    "title": "meeting",
+    "date": "tomorrow",
+    "time": "10:00"
+   },
+   "want": "add_calendar_event",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "tomorrow's",
+     "date",
+     true
+    ],
+    [
+     "event_name",
+     "meeting",
+     "title",
+     true
+    ],
+    [
+     "time",
+     "ten am",
+     "time",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "15933",
+   "text": "what new emails do i have",
+   "intent": "check email",
+   "annotated": "what new emails do i have",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "3995",
+   "text": "olly what day of the week is halloween",
+   "intent": "ask date or time",
+   "annotated": "olly what [date : day of the week] is [event_name : halloween]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15672",
+   "text": "tweet to apple about non receipt of iphone i sent for repairs last week",
+   "intent": "post on social media",
+   "annotated": "[media_type : tweet] to [business_name : apple] about non receipt of iphone i sent for repairs last week",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "I sent my iPhone for repairs last week, but it was not received. Please check if it was sent to the correct address. #AppleSupport",
+    "network": "twitter"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "tweet",
+     "network",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "8320",
+   "text": "i need to know more about the parade this weekend",
+   "intent": "chit-chat or odd request",
+   "annotated": "i need to know more about the [event_name : parade] [date : this weekend]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "parade"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "10105",
+   "text": "how long should i cook a steak to achieve medium rare",
+   "intent": "find recipe",
+   "annotated": "how long should i cook a [food_type : steak] to achieve medium rare",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "steak"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "steak",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "8336",
+   "text": "when is my brunch with jennifer",
+   "intent": "check calendar",
+   "annotated": "when is my [event_name : brunch] with [person : jennifer]",
+   "tool": "get_calendar",
+   "arguments": {
+    "event": "brunch with jennifer"
+   },
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "event_name",
+     "brunch",
+     "event",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "6568",
+   "text": "what happens to me if you become sentient",
+   "intent": "chit-chat or odd request",
+   "annotated": "what happens to me if you become sentient",
+   "tool": "no_matching_tool",
+   "arguments": {
+    "reason": "The user is asking a philosophical question about sentience and its implications, which is not covered by the available functions."
+   },
+   "want": "no_matching_tool",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4589",
+   "text": "set a notification for sports game",
+   "intent": "add calendar event or reminder",
+   "annotated": "set a notification for [event_name : sports game]",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "3426",
+   "text": "what degree is it outside",
+   "intent": "check weather",
+   "annotated": "what [weather_descriptor : degree] is it outside",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_weather",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13636",
+   "text": "what is arnold schwarzenegger's birthday",
+   "intent": "factual question",
+   "annotated": "what is [person : arnold schwarzenegger's] birthday",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "Arnold Schwarzenegger"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "5671",
+   "text": "what is the time in las vegas",
+   "intent": "ask date or time",
+   "annotated": "what is the time in [place_name : las vegas]",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "las vegas"
+   },
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [
+    [
+     "place_name",
+     "las vegas",
+     "place",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "5919",
+   "text": "what is the latest update on the new york bridge proposal",
+   "intent": "get news",
+   "annotated": "what is the latest update on the [news_topic : new york bridge proposal]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "new york bridge proposal"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "news_topic",
+     "new york bridge proposal",
+     "topic",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "17144",
+   "text": "hey check email",
+   "intent": "check email",
+   "annotated": "hey check email",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13591",
+   "text": "what is the capitol of west virginia",
+   "intent": "factual question",
+   "annotated": "what is the capitol of [place_name : west virginia]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "capital of west virginia"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "407",
+   "text": "can you play rock music for the next hour",
+   "intent": "play music",
+   "annotated": "can you play [music_genre : rock] music for the [time : next hour]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "rock music"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "music_genre",
+     "rock",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7467",
+   "text": "give me the time of the events",
+   "intent": "check calendar",
+   "annotated": "give me the time of the events",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1513",
+   "text": "what's the temperature outside",
+   "intent": "check weather",
+   "annotated": "what's the [weather_descriptor : temperature] outside",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_weather",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8013",
+   "text": "show me my meeting for the next month",
+   "intent": "check calendar",
+   "annotated": "show me my [event_name : meeting] for the [date : next month]",
+   "tool": "get_calendar",
+   "arguments": {
+    "date": "2024-12-01"
+   },
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "event_name",
+     "meeting",
+     "event",
+     false
+    ],
+    [
+     "date",
+     "next month",
+     "date",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "3212",
+   "text": "remind me to do something then",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me to do something then",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "10197",
+   "text": "show me the best recipe for spaghetti",
+   "intent": "find recipe",
+   "annotated": "show me the best recipe for [food_type : spaghetti]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "spaghetti"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "spaghetti",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15841",
+   "text": "compose a new email to ray",
+   "intent": "send email",
+   "annotated": "compose a new email to [person : ray]",
+   "tool": "get_calendar",
+   "arguments": {
+    "date": "today"
+   },
+   "want": "send_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8916",
+   "text": "what is my schedule for the day",
+   "intent": "check calendar",
+   "annotated": "what is my schedule for [date : the day]",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [
+    [
+     "date",
+     "the day",
+     "date",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "8730",
+   "text": "please set a reminder in my calendar for my meeting on march twenty five",
+   "intent": "add calendar event or reminder",
+   "annotated": "please set a reminder in my calendar for my [event_name : meeting] on [date : march twenty five]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "7613",
+   "text": "what's was the upcoming event",
+   "intent": "check calendar",
+   "annotated": "what's was the upcoming event",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "get_calendar",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15472",
+   "text": "tweet a complaint for the online bookstore",
+   "intent": "post on social media",
+   "annotated": "[media_type : tweet] a complaint for the [business_name : online bookstore]",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "I'm really disappointed with my recent purchase from the online bookstore. The quality of the product is poor, and the customer service is non-existent. I won't be buying from them again.",
+    "network": "twitter"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "tweet",
+     "network",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "13188",
+   "text": "tell me how are the results of assembly elections in delhi going to come out",
+   "intent": "get news",
+   "annotated": "tell me how are the results of assembly elections in [place_name : delhi] going to come out",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "assembly elections in delhi"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "15647",
+   "text": "tweet complaint to at",
+   "intent": "post on social media",
+   "annotated": "[media_type : tweet] complaint to at",
+   "tool": "post_to_social_media",
+   "arguments": {
+    "text": "I'm really frustrated with this situation and want to express my dissatisfaction. #Complaint #Frustration",
+    "network": "twitter"
+   },
+   "want": "post_to_social_media",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "tweet",
+     "network",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "13067",
+   "text": "can you create a sugar free diet for me and create a shopping list for the ingredients",
+   "intent": "chit-chat or odd request",
+   "annotated": "can you create a sugar free diet for me and create a shopping list for the ingredients",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "sugar free diet"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "779",
+   "text": "i want to hear snow by red hot chili peppers",
+   "intent": "play music",
+   "annotated": "i want to hear [song_name : snow] by [artist_name : red hot chili peppers]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "snow by red hot chili peppers"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "song_name",
+     "snow",
+     "query",
+     true
+    ],
+    [
+     "artist_name",
+     "red hot chili peppers",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "7194",
+   "text": "i am having a meeting on tomorrow set it",
+   "intent": "add calendar event or reminder",
+   "annotated": "i am having a [event_name : meeting] on [date : tomorrow] set it",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "16890",
+   "text": "what new email says",
+   "intent": "check email",
+   "annotated": "what new email says",
+   "tool": "check_email",
+   "arguments": {},
+   "want": "check_email",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "397",
+   "text": "play any song by joe prsaise",
+   "intent": "play music",
+   "annotated": "play any song by [artist_name : joe prsaise]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "joe prsaise"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "artist_name",
+     "joe prsaise",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "4933",
+   "text": "will it rain now",
+   "intent": "check weather",
+   "annotated": "will it [weather_descriptor : rain] now",
+   "tool": "get_weather",
+   "arguments": {},
+   "want": "get_weather",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6438",
+   "text": "today i searched all over for my phone and couldn't find it",
+   "intent": "chit-chat or odd request",
+   "annotated": "[date : today] i searched all over for my phone and couldn't find it",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8260",
+   "text": "please alert me a day before jeff's birthday",
+   "intent": "add calendar event or reminder",
+   "annotated": "please alert me [date : a day before] [person : jeff's] [event_name : birthday]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "add_calendar_event",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13197",
+   "text": "i wish it could give me advice",
+   "intent": "chit-chat or odd request",
+   "annotated": "i wish it could give me advice",
+   "tool": "no_matching_tool",
+   "arguments": {
+    "reason": "I cannot provide advice as there is no relevant tool available for that purpose."
+   },
+   "want": "no_matching_tool",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "10182",
+   "text": "how many eggs do i need for an omelet",
+   "intent": "find recipe",
+   "annotated": "how many [food_type : eggs] do i need for an [food_type : omelet]",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "omelet"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "eggs",
+     "dish",
+     false
+    ],
+    [
+     "food_type",
+     "omelet",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "8079",
+   "text": "set a reminder in one hour for my bread to bake",
+   "intent": "add calendar event or reminder",
+   "annotated": "set a reminder in [time : one hour] for my [event_name : bread to bake]",
+   "tool": "add_calendar_event",
+   "arguments": {
+    "title": "Bread to bake",
+    "date": "2024-12-13",
+    "time": "10:00"
+   },
+   "want": "add_calendar_event",
+   "right_tool": true,
+   "slots": [
+    [
+     "time",
+     "one hour",
+     "time",
+     false
+    ],
+    [
+     "event_name",
+     "bread to bake",
+     "title",
+     true
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "360",
+   "text": "what is the current time",
+   "intent": "ask date or time",
+   "annotated": "what is the current time",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6267",
+   "text": "what is your name",
+   "intent": "chit-chat or odd request",
+   "annotated": "what is your name",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "13400",
+   "text": "send a funny message to all of my friends",
+   "intent": "post on social media",
+   "annotated": "send a funny message to all of my friends",
+   "tool": "send_email",
+   "arguments": {
+    "to": "friend1, friend2, friend3, friend4, friend5"
+   },
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1144",
+   "text": "i need some rap",
+   "intent": "play music",
+   "annotated": "i need some [music_genre : rap]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "rap"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "music_genre",
+     "rap",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "16591",
+   "text": "i just got an email from bill i need to answer it right now",
+   "intent": "send email",
+   "annotated": "i just got an email from bill i need to answer it right now",
+   "tool": "check_email",
+   "arguments": {
+    "sender": "bill"
+   },
+   "want": "send_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "6593",
+   "text": "start a gossip",
+   "intent": "chit-chat or odd request",
+   "annotated": "start a gossip",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "gossip"
+   },
+   "want": "no_matching_tool",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1294",
+   "text": "fast me the news of academy awards",
+   "intent": "get news",
+   "annotated": "fast me the news of [news_topic : academy awards]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "academy awards"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "news_topic",
+     "academy awards",
+     "topic",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15651",
+   "text": "send report to consumer service",
+   "intent": "post on social media",
+   "annotated": "send report to [business_name : consumer service]",
+   "tool": "get_calendar",
+   "arguments": {},
+   "want": "post_to_social_media",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "8598",
+   "text": "remind me to pick up mark at the airport at six p. m.",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me to [event_name : pick up mark] at the [place_name : airport] at [time : six p. m.]",
+   "tool": "add_calendar_event",
+   "arguments": {
+    "title": "pick up mark",
+    "date": "today",
+    "time": "6:00 PM",
+    "place": "airport"
+   },
+   "want": "add_calendar_event",
+   "right_tool": true,
+   "slots": [
+    [
+     "event_name",
+     "pick up mark",
+     "title",
+     true
+    ],
+    [
+     "place_name",
+     "airport",
+     "place",
+     true
+    ],
+    [
+     "time",
+     "six p. m.",
+     "time",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "2887",
+   "text": "please show me any articles related to weather in the morning news",
+   "intent": "get news",
+   "annotated": "please show me any articles related to [news_topic : weather] in the [media_type : morning news]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "weather"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "news_topic",
+     "weather",
+     "topic",
+     true
+    ],
+    [
+     "media_type",
+     "morning news",
+     "source",
+     false
+    ]
+   ],
+   "slots_carried": false
+  },
+  {
+   "id": "3967",
+   "text": "rap",
+   "intent": "play music",
+   "annotated": "[music_genre : rap]",
+   "tool": "play_music",
+   "arguments": {
+    "query": "rap"
+   },
+   "want": "play_music",
+   "right_tool": true,
+   "slots": [
+    [
+     "music_genre",
+     "rap",
+     "query",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "5411",
+   "text": "what are the top stories on c. n. n.",
+   "intent": "get news",
+   "annotated": "what are the top stories on [media_type : c. n. n.]",
+   "tool": "get_news",
+   "arguments": {
+    "source": "c. n. n."
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [
+    [
+     "media_type",
+     "c. n. n.",
+     "source",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "319",
+   "text": "tell me the weather in barcelona in two days from now",
+   "intent": "check weather",
+   "annotated": "tell me the weather in [place_name : barcelona] in [time : two days from now]",
+   "tool": "get_date_time",
+   "arguments": {
+    "place": "Barcelona"
+   },
+   "want": "get_weather",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "4119",
+   "text": "i want to know everything that breaks about the dam breaking in california",
+   "intent": "get news",
+   "annotated": "i want to know everything that breaks about the dam breaking in [place_name : california]",
+   "tool": "get_news",
+   "arguments": {
+    "topic": "dam breaking in California"
+   },
+   "want": "get_news",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1870",
+   "text": "what month is today",
+   "intent": "ask date or time",
+   "annotated": "what month is [date : today]",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_date_time",
+   "right_tool": true,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "10217",
+   "text": "find the recipe for sambar in cookingforu application",
+   "intent": "find recipe",
+   "annotated": "find the recipe for [food_type : sambar] in [app_name : cookingforu] application",
+   "tool": "find_recipe",
+   "arguments": {
+    "dish": "sambar"
+   },
+   "want": "find_recipe",
+   "right_tool": true,
+   "slots": [
+    [
+     "food_type",
+     "sambar",
+     "dish",
+     true
+    ]
+   ],
+   "slots_carried": true
+  },
+  {
+   "id": "15845",
+   "text": "how its come to us",
+   "intent": "send email",
+   "annotated": "how its come to us",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "send_email",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  },
+  {
+   "id": "1084",
+   "text": "user friendly",
+   "intent": "get news",
+   "annotated": "user friendly",
+   "tool": "get_date_time",
+   "arguments": {},
+   "want": "get_news",
+   "right_tool": false,
+   "slots": [],
+   "slots_carried": true
+  }
+ ],
+ "what": "the first tool list, before its descriptions were rewritten (kept for the comparison on the page)",
+ "tools_source": "TOOLS = [\n    tool(\"add_calendar_event\", \"Put an event, a meeting or a reminder on the user's calendar.\",\n         {\"title\": {\"type\": \"string\", \"description\": \"What the event or the reminder is\"},\n          \"date\": {\"type\": \"string\", \"description\": \"The day, as the user said it\"},\n          \"time\": {\"type\": \"string\", \"description\": \"The time, as the user said it\"},\n          \"place\": {\"type\": \"string\", \"description\": \"Where it is\"}}, [\"title\"]),\n    tool(\"get_calendar\", \"Read the user's calendar: what is on it, or when an event is.\",\n         {\"date\": {\"type\": \"string\", \"description\": \"The day asked about, as the user said it\"},\n          \"event\": {\"type\": \"string\", \"description\": \"The event asked about\"}}, []),\n    tool(\"get_date_time\", \"Tell the current time or date, here or in another place.\",\n         {\"place\": {\"type\": \"string\", \"description\": \"The place or time zone asked about\"}}, []),\n    tool(\"check_email\", \"Look at the emails the user has received.\",\n         {\"sender\": {\"type\": \"string\", \"description\": \"Whose emails to look for\"}}, []),\n    tool(\"send_email\", \"Write and send an email.\",\n         {\"to\": {\"type\": \"string\", \"description\": \"Who the email goes to, as the user said it\"},\n          \"message\": {\"type\": \"string\", \"description\": \"What the email should say\"}}, [\"to\"]),\n    tool(\"get_weather\", \"The weather or the forecast.\",\n         {\"place\": {\"type\": \"string\", \"description\": \"The place asked about\"},\n          \"date\": {\"type\": \"string\", \"description\": \"The day asked about, as the user said it\"}}, []),\n    tool(\"get_news\", \"News and headlines.\",\n         {\"topic\": {\"type\": \"string\", \"description\": \"What the news should be about\"},\n          \"source\": {\"type\": \"string\", \"description\": \"The paper, channel or site to take it from\"}}, []),\n    tool(\"play_music\", \"Play a song, an artist, an album, a genre or a playlist.\",\n         {\"query\": {\"type\": \"string\", \"description\": \"What to play, as the user said it\"}}, []),\n    tool(\"post_to_social_media\", \"Post a message on a social network.\",\n         {\"network\": {\"type\": \"string\", \"description\": \"The network, such as twitter or facebook\"},\n          \"text\": {\"type\": \"string\", \"description\": \"What to post\"}}, [\"text\"]),\n    tool(\"find_recipe\", \"Find how to cook or prepare a dish.\",\n         {\"dish\": {\"type\": \"string\", \"description\": \"The dish or the ingredient\"}}, [\"dish\"]),\n    tool(\"no_matching_tool\", \"Call this when none of the other tools can do what the user asks.\",\n         {\"reason\": {\"type\": \"string\", \"description\": \"One sentence on why no tool fits\"}}, [\"reason\"]),\n]\n\n\n"
+}

@@ -1,0 +1,151 @@
+{
+ "what": "The NTSB's own PDFs of three reports of the test set (benchmarks/data/extraction_real/ntsb.jsonl). `answer` is the test set's answer for the report. `table_answer` holds facts that stand only in the PDF's tables: they were read from the PDF's text layer with pdftotext. The first PDF and a scan of it are in files/; the two others are fetched from `pdf_url` when the test is run.",
+ "licence": "US federal government record (NTSB), public domain",
+ "kind": "aviation accident report",
+ "fields": [
+  {
+   "name": "event_date",
+   "type": "string",
+   "description": "Date of the accident, YYYY-MM-DD"
+  },
+  {
+   "name": "city",
+   "type": "string",
+   "description": "City or place nearest to the accident site"
+  },
+  {
+   "name": "state",
+   "type": "string",
+   "description": "US state of the accident site, as written in the report"
+  },
+  {
+   "name": "registration",
+   "type": "string",
+   "description": "Aircraft registration number"
+  },
+  {
+   "name": "aircraft_make",
+   "type": "string",
+   "description": "Aircraft manufacturer (make)"
+  },
+  {
+   "name": "aircraft_model",
+   "type": "string",
+   "description": "Aircraft model designation"
+  },
+  {
+   "name": "cfr_part",
+   "type": "integer",
+   "description": "Title 14 CFR part the flight was operated under, as a number"
+  }
+ ],
+ "table_fields": [
+  {
+   "name": "accident_number",
+   "type": "string",
+   "description": "NTSB accident number of the case"
+  },
+  {
+   "name": "wind_speed_knots",
+   "type": "integer",
+   "description": "Wind speed in knots at the time of the accident"
+  },
+  {
+   "name": "wind_gusts_knots",
+   "type": "integer",
+   "description": "Wind gusts in knots, if the report gives any"
+  },
+  {
+   "name": "visibility_miles",
+   "type": "integer",
+   "description": "Visibility in miles"
+  },
+  {
+   "name": "aircraft_damage",
+   "type": "string",
+   "description": "Damage to the aircraft, as the report classes it"
+  }
+ ],
+ "also_right": {
+  "state": {
+   "Georgia": "GA",
+   "Idaho": "ID",
+   "Alaska": "AK"
+  }
+ },
+ "scan_how": "every page of the PDF drawn at 200 dots per inch in grey and saved as pictures in a new PDF (pypdfium2 and Pillow): a file with no text layer, as a scanner gives",
+ "documents": [
+  {
+   "id": "ntsb-ERA26LA216",
+   "pdf": "NTSB-ERA26LA216.pdf",
+   "scan": "NTSB-ERA26LA216-scan.pdf",
+   "pdf_url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/203057/pdf",
+   "report_url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260527203057&key=0",
+   "answer": {
+    "event_date": "2026-05-23",
+    "city": "Doerun",
+    "state": "Georgia",
+    "registration": "N8288G",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "A188B",
+    "cfr_part": 137
+   },
+   "pdf_sha256": "386d2d393b877d609543ea94268e89c071cda38b839187cc4c8fa19b29de42e0",
+   "table_answer": {
+    "accident_number": "ERA26LA216",
+    "wind_speed_knots": 10,
+    "wind_gusts_knots": 18,
+    "visibility_miles": 10,
+    "aircraft_damage": "Substantial"
+   }
+  },
+  {
+   "id": "ntsb-WPR26LA270",
+   "pdf": "NTSB-WPR26LA270.pdf",
+   "scan": "NTSB-WPR26LA270-scan.pdf",
+   "pdf_url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/203436/pdf",
+   "report_url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260721203436&key=0",
+   "answer": {
+    "event_date": "2026-07-21",
+    "city": "Malad City",
+    "state": "Idaho",
+    "registration": "N8624B",
+    "aircraft_make": "Enstrom",
+    "aircraft_model": "F-28F",
+    "cfr_part": 91
+   },
+   "pdf_sha256": "52b956a799ef8fe1001708c322d848e708714f3bf146436af82e1acbd69c050d",
+   "table_answer": {
+    "accident_number": "WPR26LA270",
+    "wind_speed_knots": 7,
+    "wind_gusts_knots": null,
+    "visibility_miles": 10,
+    "aircraft_damage": "Substantial"
+   }
+  },
+  {
+   "id": "ntsb-ANC26FA091",
+   "pdf": "NTSB-ANC26FA091.pdf",
+   "scan": "NTSB-ANC26FA091-scan.pdf",
+   "pdf_url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/203672/pdf",
+   "report_url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260826203672&key=0",
+   "answer": {
+    "event_date": "2026-08-26",
+    "city": "Seldovia",
+    "state": "Alaska",
+    "registration": "N9485P",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-24-260",
+    "cfr_part": 91
+   },
+   "pdf_sha256": "7e524204edaa0152a0c724f50369c2c04d3450d6b5941b2efed59565f04a4a8c",
+   "table_answer": {
+    "accident_number": "ANC26FA091",
+    "wind_speed_knots": 5,
+    "wind_gusts_knots": 9,
+    "visibility_miles": 10,
+    "aircraft_damage": "Substantial"
+   }
+  }
+ ]
+}

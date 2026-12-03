@@ -1,0 +1,580 @@
+{
+ "what": "Real rows of the test set benchmarks/data/classification_real/arxiv_group.jsonl (sha256 768b62021ec027ce), copied unchanged.",
+ "source": "arXiv API (export.arxiv.org), every submission of the sampled days",
+ "licence": "arXiv metadata (titles, abstracts) is CC0 1.0",
+ "label_source": "the primary category the authors chose (arXiv moderators can reclassify), mapped to arXiv's eight subject groups; Physics holds astro-ph, cond-mat, gr-qc, hep-*, math-ph, nlin, nucl-*, physics.* and quant-ph",
+ "window": "submitted on 2026-01-13, 2026-02-10, 2026-03-10, 2026-04-14, 2026-05-12, 2026-06-09, 2026-07-14, 2026-08-11, 2026-09-15, 2026-10-13 (one Tuesday a month)",
+ "question": "Which arXiv subject area is this paper's primary one?",
+ "heading": "Title",
+ "second_heading": "Abstract",
+ "labels": [
+  "Computer science",
+  "Economics",
+  "Electrical engineering and systems science",
+  "Mathematics",
+  "Physics",
+  "Quantitative biology",
+  "Quantitative finance",
+  "Statistics"
+ ],
+ "descriptions": {
+  "Computer science": "computing, AI and machine learning, software, systems, networks, theory of computation",
+  "Economics": "econometrics, economic theory and general economics",
+  "Electrical engineering and systems science": "signal, audio, image and video processing; systems and control",
+  "Mathematics": "pure and applied mathematics",
+  "Physics": "all of physics, including astrophysics, condensed matter, high-energy, nuclear, quantum and mathematical physics",
+  "Quantitative biology": "biology studied with quantitative, computational or physical methods",
+  "Quantitative finance": "finance studied with quantitative methods: pricing, risk, portfolios, trading",
+  "Statistics": "statistical methodology, theory, computation and applications"
+ },
+ "examples": [
+  {
+   "id": "2608.11112",
+   "title": "Pricing Intelligence: Task-Based Learning and Labor Displacement in the AI Economy",
+   "text": "What determines the speed of AI-driven labor displacement? I study this question in a microeconomic model in which users choose between labor and AI to complete tasks of different complexity. Profit-maximizing AI providers set the price of AI, and AI systems improve through task-specific learning from deployment. In an initial technological state where labor has the comparative advantage at complex tasks, the providers' profit maximization incentives suppress AI deployment on complex tasks, even though these are most valuable for frontier learning. I characterize when this tension gives rise to an accelerating path of AI adoption or a learning trap. Competition can accelerate AI adoption relative to monopoly by shifting AI deployment toward more complex tasks, which boosts frontier learning. Asymmetric competition can further accelerate AI adoption by inducing providers to specialize, which concentrates complex-task data.",
+   "label": "Economics",
+   "url": "https://arxiv.org/abs/2608.11112",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2608.10711",
+   "title": "Optimal Pricing and Hedging of SOFR Derivatives",
+   "text": "Thousands of SOFR derivatives are available in exchanges and OTC, but the market remains illiquid and incomplete. Such a market is beyond the scope of classic risk-neutral approaches that imply linear pricing rules and, at best, approximate hedging strategies whose hedging error may be difficult to quantify. This paper develops an indifference pricing model which is consistent with observed derivative quotes, the agent's financial position and views about the uncertain future as well as risk preferences as described by a convex risk measure. In addition to prices and hedging strategies, the model gives an explicit description of the hedging error and the associated risk. The approach is illustrated numerically using hundreds of CME-listed derivatives to price and hedge unreplicable OTC SOFR derivatives. The indifference prices are computed in less than a minute on a regular PC. We find that the optimal hedging portfolios tend to be sparse but still provide good approximations of the derivative payouts.",
+   "label": "Quantitative finance",
+   "url": "https://arxiv.org/abs/2608.10711",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2609.17664",
+   "title": "Collider Detector Observables from Lattice Spin Systems",
+   "text": "Detector observables pose a fundamental challenge for nonperturbative lattice methods due to their intrinsically real-time and asymptotic nature. We propose quantum simulation platforms as an ideal setting for studying these observables. Using quantum spin systems as a demonstration, we construct lattice detector operators and establish their connection to continuum energy-flow observables. We demonstrate this framework in the $1+1$-dimensional quantum Ising model, where finite lattice calculations show quantitative agreement with conformal field theory expectations at criticality. These results support the interpretation of the lattice flow operators as regulated counterparts of continuum detectors in the scaling and asymptotic limits, providing a concrete route toward realizing high-energy collider physics on table-top quantum platforms.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2609.17664",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2604.13198",
+   "title": "New examples of affine Calabi-Yau 3-folds with maximal volume growth",
+   "text": "We construct examples of complete Calabi-Yau metrics on smoothings of 3-dimensional Calabi-Yau cones that are not products of lower-dimensional Calabi-Yau cones and that have orbifold singularities away from the vertex.",
+   "label": "Mathematics",
+   "url": "https://arxiv.org/abs/2604.13198",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "2603.09035",
+   "title": "The Future of Software Engineering Conferences: A New Zealand Perspective",
+   "text": "Software engineering (SE) conferences are vital for knowledge exchange and collaboration, yet can also involve significant barriers for researchers in geographically distant regions such as New Zealand. We identify barriers such as high travel costs, misaligned academic calendars, and limited representation, and propose strategies including hybrid participation, cost-conscious venues, and governance reforms. We make recommendations to promote equitable global participation and strengthen the SE research community.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2603.09035",
+   "date": "2026-03-10"
+  },
+  {
+   "id": "2607.12697",
+   "title": "Stability Analysis of Grid-Following and Grid-Forming Converters Connected to Generators",
+   "text": "This work presents an examination of the main interactions between grid-following (GFL) and grid-forming (GFM) voltage source converters (VSCs) and synchronous generators (SGs), capturing the dynamics of a real power grid and pointing out the limitations of considering an ideal one for stability studies. Eigenvalue trajectories and participation factors are studied to perform in-depth small-signal analyses. Specifically, the GFL and GFM converters are compared in different grid strength scenarios by varying their rating powers and the grid short circuit ratio. Then, time-domain simulations of the non-linear and the developed linear systems are run to validate the mathematical findings from the stability analysis. The results reveal that the stability of VSCs-dominated grids, either in GFL or GFM mode, is strongly affected by both the grid strength and the VSC power, due to the coupling between the VSC control and the SGs.",
+   "label": "Electrical engineering and systems science",
+   "url": "https://arxiv.org/abs/2607.12697",
+   "date": "2026-07-14"
+  }
+ ],
+ "review": [
+  {
+   "id": "2606.11057",
+   "title": "Flexible Kernels for Protein Property Prediction",
+   "text": "Despite its importance to applications in protein design, predicting protein properties like binding affinity and thermostability from sparse experimental data remains a significant challenge. Accordingly, we introduce a class of sequence kernels that exploit evolutionary substitution matrices as well as local linearity and demonstrate that the resulting Gaussian processes provide data-efficient models of protein property landscapes, frequently outperforming alternatives that rely on foundation model embeddings. Furthermore--by learning what are in effect structure-aware substitution matrices--we show that our kernels can readily incorporate structural information from foundation models. We demonstrate that these structure-conditioned kernels are well suited to multi-task learning across multiple protein property landscapes and can decisively outperform local supervised learning methods.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2606.11057",
+   "date": "2026-06-09"
+  },
+  {
+   "id": "2605.11717",
+   "title": "On convergence of the Mayer problems arising in the theory of financial markets with transaction cost",
+   "text": "The geometric approach to financial markets with proportional transaction cost prescribes to imbed a specific model (of stock market, of currency market etc.), usually given in a parametric form, into a natural framework defined by the two random processes, S and K. The first one, d-dimensional, models the price evolution of basic securities while the second one, cone-valued, describes the evolution of the solvency set. It happened that the fundamental questions -- no-arbitrage criteria, hedging problems, portfolio optimization -- can be studied in this general setting opening the door to set-valued techniques. In this note we explore, in such a general framework, the stochastic Mayer control problem, consisting in the maximization of the expected utility of the portfolio terminal wealth. We get results on continuity of the optimal value and the optimal control under price approximations in a general multi-asset framework described by the geometric formalism.",
+   "label": "Quantitative finance",
+   "url": "https://arxiv.org/abs/2605.11717",
+   "date": "2026-05-12"
+  }
+ ],
+ "sample": [
+  {
+   "id": "2601.08966",
+   "title": "Dynamic Behavior of Tandem Perforated Elastic Vortex Generators Using Two-Way Coupled Fluid-Structure Interaction Simulations",
+   "text": "This study presents high-fidelity, two-way coupled fluid-structure interaction simulations to investigate the dynamic behavior of tandem perforated elastic vortex generators across a wide range of bending rigidity, mass ratio, and porosity, at a fixed Reynolds number and interspacing. Comparative simulations with non-perforated EVGs are also performed. Three response modes, lodging, vortex-induced vibration, and static reconfiguration, are observed in both configurations, while a distinct cavity oscillation mode emerges exclusively in non-perforated tandem EVGs. This mode is entirely suppressed with porosity due to disruption of the low-pressure cavity and increased flow transmission through pores. Frequency analyses reveal that vortex-induced vibration is consistently locked onto the second natural frequency, whereas the cavity oscillation mode is locked onto the first natural frequency and closely aligns with the first Rossiter mode, underscoring its distinct physical origin. Perforation modifies the natural frequency of the EVGs, shifting the lock-in and mode transitions toward lower bending rigidity and higher mass ratio values, and reducing oscillation amplitudes due to motion damping. Drag analysis shows consistently higher upstream drag due to wake shielding, while porosity reduces upstream drag and increases downstream drag by restoring streamwise momentum. Flow visualizations demonstrate that vortex shedding originates at the EVG tips, with perforated configurations producing smaller, more dissipative vortical structures. These results establish that porosity fundamentally alters dynamic regimes, suppresses cavity-driven instabilities, and enables passive modulation of wake dynamics in tandem EVG systems.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2601.08966",
+   "date": "2026-01-13"
+  },
+  {
+   "id": "2605.11717",
+   "title": "On convergence of the Mayer problems arising in the theory of financial markets with transaction cost",
+   "text": "The geometric approach to financial markets with proportional transaction cost prescribes to imbed a specific model (of stock market, of currency market etc.), usually given in a parametric form, into a natural framework defined by the two random processes, S and K. The first one, d-dimensional, models the price evolution of basic securities while the second one, cone-valued, describes the evolution of the solvency set. It happened that the fundamental questions -- no-arbitrage criteria, hedging problems, portfolio optimization -- can be studied in this general setting opening the door to set-valued techniques. In this note we explore, in such a general framework, the stochastic Mayer control problem, consisting in the maximization of the expected utility of the portfolio terminal wealth. We get results on continuity of the optimal value and the optimal control under price approximations in a general multi-asset framework described by the geometric formalism.",
+   "label": "Quantitative finance",
+   "url": "https://arxiv.org/abs/2605.11717",
+   "date": "2026-05-12"
+  },
+  {
+   "id": "2608.11269",
+   "title": "CosMAP: Contrastive Manifold Approximation and Projection for Dimensionality Reduction of Omics and Genealogical Data",
+   "text": "Omics datasets, particularly single-cell RNA sequencing data, are high-dimensional, sparse, noisy, and dominated by zero values, making faithful low-dimensional representation challenging. Existing dimensionality-reduction methods may distort local neighbourhoods, global organization, or the cohesion of meaningful populations, with similar limitations arising in genealogical data. We introduce Contrastive Manifold Approximation and Projection (CosMAP), a graph-based unsupervised dimensionality-reduction method for producing faithful and interpretable embeddings. CosMAP extends the graph-based framework of UMAP by combining cosine-similarity neighbourhoods with temperature-normalized contrastive affinities, which are optimized in the embedding space using an attractive--repulsive objective. It further employs a two-phase refinement strategy: an intermediate higher-dimensional representation is first learned and then used to reconstruct the neighbourhood graph and initialize the final low-dimensional embedding. We evaluate CosMAP on MNIST and USPS handwritten-digit datasets, mouse retina and cortex single-cell RNA-sequencing datasets, and a large genealogical kinship dataset derived from BALSAC-CARTaGENE. Compared with state-of-the-art dimensionality-reduction methods, CosMAP produces more coherent visual representations, improves neighbourhood preservation, and provides clearer global organization of digit classes, biological cell populations, and regional genealogical patterns. These results indicate that CosMAP offers a robust framework for exploratory analysis of complex, sparse, high-dimensional data. The implementation is publicly available at https://github.com/FenosoaRandrianjatovo/CosMAP-dr.",
+   "label": "Quantitative biology",
+   "url": "https://arxiv.org/abs/2608.11269",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2610.18706",
+   "title": "A GLE-LSV model with state-dependent leverage and colored noise",
+   "text": "We study a local stochastic volatility (LSV) model in which the variance factor follows a generalized Langevin equation (GLE) with colored noise, and past returns act on variance through a memory kernel with state-dependent amplitudes. For kernels given by finite sums of exponentials, we prove existence, uniqueness, and non-explosion under a growth condition linking the volatility map to the potential. In a one-mode family with a polynomial potential, feedback through log returns can cause explosion exactly when the squared volatility factor grows faster than the restoring force. Under structural and nondegeneracy conditions, an exact reduced Markovian state has a smooth density solving a deterministic forward equation. The Dupire conditional expectation therefore requires no stochastic partial differential equation. Under a bounded Sharpe ratio, exponential utility selects the minimal entropy martingale measure, whose premium solves a quadratic backward stochastic differential equation. Under a regularity hypothesis, which we verify in special cases with and without leverage, the premium depends only on the current state, and the squared VIX equals the expected average future local stochastic variance. Finally, a regularized calibration problem with bid--ask constraints admits a minimizer whenever a feasible point has finite objective value.",
+   "label": "Quantitative finance",
+   "url": "https://arxiv.org/abs/2610.18706",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "2610.19153",
+   "title": "Simulating Alzheimer's amyloid-like pathology on a fly central nervous system connectome",
+   "text": "In Alzheimer's disease, the amount of pathology in the brain is an imperfect predictor of how much function is lost. Pathology leads to that loss through neural circuits, but these cannot be observed neuron by neuron in patients. This study therefore simulated the central nervous system of the adult male Drosophila melanogaster: 166,700 integrate-and-fire neurons wired by the MaleCNS connectome. The simulator reproduced a published fly brain model (rate correlation 0.9997). Three kinds of damage reported in amyloid-$β$ flies, a lowered spike threshold, synapse loss and neuron loss, were imposed with assumed magnitudes, and circuit responses were measured in 1,424 simulated flies. The number of neurons lost was a poor guide to the deficit, which depended partly on how many synaptic contacts went with them and whether they included input neurons or one command neuron. With the same 12% of neurons removed, odour-evoked whole-brain activity was 93%, 47% or 31% of the healthy value when damage fell on poorly connected, random or highly connected neurons; these flies lost 20%, 35% and 48% of contacts. When the contacts lost were equalised, the three groups differed less; whether the remaining difference reflects where the damage fell could not be established. In 48 flies, restoring only the contacts that surviving neurons had lost recovered 62% of the whole-brain deficit, and restoring the removed neurons 39%. In flies that had lost neurons delivering the odour, these accounted for about half the deficit due to neuron loss. One neuron could decide an outcome: all 66 flies that lost the giant fibre on the stimulated side, which commands escape, had a giant fibre rate below 100 Hz, against 1 of 254 that kept it. Whole-brain activity revealed damage at milder severity than the learning index, because it changed much relative to its variation between trials.",
+   "label": "Quantitative biology",
+   "url": "https://arxiv.org/abs/2610.19153",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "2609.17347",
+   "title": "A Time-to-Collision Barrier Function Approach to Collision Avoidance for Stochastic Systems",
+   "text": "Collision avoidance constraints for autonomous systems are typically formulated in position or velocity space, implicitly reacting to geometric proximity. We propose an alternative paradigm based on the adversarial time-to-collision (aTTC): the minimum time in which an adversary could achieve a collision given its dynamical constraints. By defining a control barrier function (CBF) directly in the time domain, the resulting controller is inherently anticipatory. The evading agent responds not only to whether a pursuer is on a collision course, but to how quickly it could reach one. This formulation enables velocity modulation that exploits the pursuers dynamic limits as an evasive strategy, a behavior not captured by standard distance-based CBFs. Since exact aTTC computation requires integrating the full system dynamics, we employ a lightweight neural network surrogate that admits a real-time quadratic program-based control law. We validate the approach in a 2D comparative study and a 3D multi-agent pursuit-evasion scenario, where the aTTC-based CBF outperforms a higher-order distance-based baseline by more effectively buying time against superior pursuers with a significant speed advantage.",
+   "label": "Electrical engineering and systems science",
+   "url": "https://arxiv.org/abs/2609.17347",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2610.17772",
+   "title": "Linear Regression Beyond Covariance: Latent Slope Spectra from Higher-Order Cumulants",
+   "text": "Least squares summarizes the joint distribution of a response and regressor through second-order information. When an observed regressor is composed of latent components carrying different relationships with the response, this summary can average over distinct linear effects. We study the additional linear information contained in higher-order mixed cumulants and formalize it through the latent slope spectrum. Ordinary least squares is a variance-weighted barycenter of this spectrum, whereas higher-order cumulants can separate its components when the spectrum is sufficiently parsimonious. In the scalar one-confounder model, fourth-order cumulants identify the unordered pair $\\{β,β+γ\\}$ through a $2\\times2$ linear system and a quadratic equation. We develop estimation and root-$n$ inference under regular separation and show that detection and estimation diverge near degeneracy: slope multiplicity remains detectable on an $n^{-1/4}$ local scale even when the individual slopes are not uniformly regularly estimable. In multiple regression, a quadratic tensor recurrence yields a test of one versus multiple effective coefficient vectors that does not require the vectors themselves to be identified; multiplicity can therefore be consistently detectable even when the recurrence operator is noninjective. The same quadratic diagnostic can retain signal in directions where a first-order higher-cumulant restriction cancels exactly. The results distinguish representation, identification, detection, and estimation of latent linear heterogeneity, while making explicit the limits of structural and causal interpretation from observational data alone.",
+   "label": "Statistics",
+   "url": "https://arxiv.org/abs/2610.17772",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "2606.11180",
+   "title": "Lip Forcing: Few-Step Autoregressive Diffusion for Real-time Lip Synchronization",
+   "text": "Diffusion-based lip synchronization models achieve strong visual quality and audio-visual alignment, but full-sequence bidirectional attention and many denoising steps make them impractical for real-time inference. We present Lip Forcing, to our knowledge the first autoregressive diffusion method for video-to-video (V2V) lip synchronization, which distills a 14B audio-conditioned bidirectional video diffusion teacher into causal students. At inference, the students generate each chunk in only two denoising steps without inference-time CFG, enabling real-time lip synchronization. A lip-sync-specific teacher-trajectory analysis reveals a CFG fidelity-sync tradeoff: no-CFG predictions favor reference fidelity, whereas CFG-guided predictions favor synchronization within a mid-trajectory band. Lip Forcing translates this finding into three analysis-derived components: Sync-Window DMD, a two-step inference schedule, and a SyncNet-based reward. We validate Lip Forcing at two student scales, both distilled from the 14B teacher. The 1.3B student crosses into real-time streaming at 31 FPS, $17.6\\times$ faster than its same-scale bidirectional model. The 14B student, the largest diffusion model reported for V2V lip synchronization, runs $39.8\\times$ faster than its teacher at comparable reference fidelity. Time-to-first-frame is sub-millisecond at both scales, far below every diffusion baseline.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2606.11180",
+   "date": "2026-06-09"
+  },
+  {
+   "id": "2607.12414",
+   "title": "Beyond Consistent Scenarios: Deriving Indirect Influence, Transition Resistance, and Adjustment Dynamics",
+   "text": "Assessments of structural change and economic transition dynamics, such as those arising in the energy transition, depend on internally consistent qualitative scenarios specifying the policy environment, technology mix, governance arrangements, and demand conditions. Cross-Impact Balance (CIB) analysis derives such socio-technical scenarios as fixed-point attractors of an expert-elicited interdependency network, supplying structural inputs upon which assessment models (including energy system optimisation, agent-based, and general equilibrium frameworks) can draw. Standard CIB, however, delivers only this equilibrium catalogue, leaving four structural questions unanswered: how much network-weighted effort a given transition requires; which components are the true system-wide levers once indirect influence chains are counted; in what sequence the system adjusts; and how the network at a given attractor responds to an external shock. This paper extends CIB through Linear Response Theory, exploiting a structural isomorphism between the CIB drift matrix and the Leontief input-output technology matrix. Four analytical objects are derived in closed form: the Type I cross-impact multiplier, which aggregates all direct and indirect influence chains; the perturbation budget, a network-weighted and directionally asymmetric measure of transition effort; the impulse response function, which traces descriptor adjustment sequences and feedback-induced overshoots; and the unit-impulse shock profile, which characterises attractor-specific network sensitivity and yields a direct measure of structural resilience and susceptibility. The framework is applied empirically to an energy-transition cross-impact matrix, yielding all four objects for five structural equilibria, and transfers to any domain in which pairwise influence scores encode structural interdependencies.",
+   "label": "Economics",
+   "url": "https://arxiv.org/abs/2607.12414",
+   "date": "2026-07-14"
+  },
+  {
+   "id": "2608.11310",
+   "title": "Spin-coherent quantum designs",
+   "text": "Coherent states bridge the gap between quantum and classical physics, but their overcomplete and nonorthogonal nature makes it difficult to identify finite sets that represent spin observables exactly. Finite spin-coherent tomography and discrete coherent-state operator bases already exist. Here we address a more specific problem: preserving the canonical contravariant-symbol representation. For a spin-$J$ system, the canonical finite coherent-state formula reconstructs every operator in the rank-$S$ irreducible tensor sector exactly if and only if the sampling directions form a spherical $(2J+S)$-design and the corresponding coherent-state projectors then form a spin-coherent quantum design. We also give an explicit Gauss-Legendre construction which leads to weighted spherical designs. These results provide a systematic way to determine spin-operator moments from finite coherent-state POVMs without full state tomography, with practical protocols for polarimetry and magnetometry. Presented construction can be extended to other compact symmetry groups.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2608.11310",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2605.11640",
+   "title": "Fill-Side Behavioral Concentration on Polymarket: Identification Limits under Record-Level Attribution",
+   "text": "This paper studies behavioral concentration in Polymarket's public executed-fill record and formalizes what that record can and cannot identify. A pre-publication reconciliation corrects the empirical scope: the archived extraction covers the legacy CTF Exchange over Polygon blocks 86,008,447-86,107,178, approximately 25 April 2026 17:09 UTC through 28 April 2026 00:00 UTC, rather than the full 21-27 April week stated previously. It contains 13,356,931 OrderFilled records, 77,204 addresses with at least five attributed records, and 43,116 token identifiers; negative-risk markets are absent. The archived feature construction credits both maker and taker addresses on each record. This convention is not invariant to match fragmentation, and mint/burn executions do not admit a universal buyer/seller interpretation. The reported one-cluster result is therefore retained only as a null under the original record-level representation, not as evidence that the participant population is intrinsically unimodal. The concentration table is likewise attribution-weighted arithmetic under that convention. Two methodological results remain durable: public fills do not identify the quote lifecycle required to infer market making, spoofing, or strategic withdrawal; and a one-cluster result rejects density separation in an observed feature space, not latent economic heterogeneity. A match-normalized, mint-aware, multi-window replication is required before treating the cluster null or exact cohort shares as stable venue properties.",
+   "label": "Quantitative finance",
+   "url": "https://arxiv.org/abs/2605.11640",
+   "date": "2026-05-12"
+  },
+  {
+   "id": "2607.13218",
+   "title": "Graph Partitioning with Demands: Generalized Conductance and its Applications",
+   "text": "We study various graph partitioning tasks subject to general demands. In Graph Partitioning with Demands (GPD), the goal is to delete minimum cost supply edge set so that each remaining component contains at most a prescribed fraction of the total demand. In the hierarchical analogue of this problem, Hierarchical Clustering with Demands (HCD), the goal is to build a hierarchy of clusters, charging each supply edge by the demand in the smallest cluster containing its endpoints. Our main general-graph results are approximation algorithms for GPD and HCD. For every fixed $0<ρ<η<1$, we give a polynomial-time bi-criteria algorithm for GPD whose components have demand at most $η\\cdot W$ and cost at most $\\mathcal{O}_{ρ,η}(\\sqrt{\\log n})$ times the optimum cost for threshold~$ρ$. This procedure can then be applied recursively to obtain an $\\mathcal{O}(\\sqrt{\\log n})$-approximation for HCD. The algorithm for GPD itself uses a crucial subproblem called Generalized Conductance (GC), a new generalization of the Sparsest Cut. On supply trees, we show that GC can be solved exactly in polynomial time. We also give bi-criteria algorithms for GPD based on anchored-LP rounding and separator recursion, as well as a single-criterion $(4+ε)$-approximation in $n^{O(1/ρ)}$ time. Moreover, through previous reduction, these GPD algorithms yield a $\\frac{4e}{e-1}$-approximation for HCD on trees. We also prove that HCD and GPD and GC are SSEH-hard to approximate within any constant factor. On trees, assuming the Unique Games Conjecture (UGC), GPD is hard to approximate within a factor of $2-ε$ by reduction from Vertex Cover, while HCD is hard to approximate within a factor of $1.0748$, by reduction from Min-Sum Vertex Cover.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2607.13218",
+   "date": "2026-07-14"
+  },
+  {
+   "id": "2606.10506",
+   "title": "Phase-drifting with emitting plasma temperature in the quasi-periodic pulsations of an X-class solar flare",
+   "text": "Recent multi-wavelength observations of solar flares have provided new constraints on the physical origin of quasi-periodic pulsations (QPPs). In an X-class flare, we detect a short-lived $\\sim$5-minute QPP simultaneously in hard X-rays, extreme-ultraviolet (EUV), and soft X-ray emissions, exhibiting a clear phase-drifting behavior with emitting plasma temperature. Based on phase-resolved timing analysis, it is found that (i) the QPPs in all diagnostics share nearly identical oscillation periods, (ii) a systematic temperature-dependent phase drifting is present, with the phase delay relative to the hard X-ray emission increases systematically from the hottest to cooler EUV channels, and (iii) the QPP persists for only a few cycles during the impulsive phase. These properties imply that periodic magnetic reconnection, possibly triggered by the leakage of 5-minute oscillations from the lower atmosphere, modulates the non-thermal electrons responsible for the leading Hard X-ray QPPs. Subsequently, plasma heating and cooling processes manifest sequentially across passbands with different temperature responses, resulting in the observed temperature-dependent phase drifting. These results provide novel observational evidence supporting the use of multi-temperature, multi-wavelength phase relationships to constrain the temporal evolution of flare energy release and the origins of QPPs.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2606.10506",
+   "date": "2026-06-09"
+  },
+  {
+   "id": "2608.11112",
+   "title": "Pricing Intelligence: Task-Based Learning and Labor Displacement in the AI Economy",
+   "text": "What determines the speed of AI-driven labor displacement? I study this question in a microeconomic model in which users choose between labor and AI to complete tasks of different complexity. Profit-maximizing AI providers set the price of AI, and AI systems improve through task-specific learning from deployment. In an initial technological state where labor has the comparative advantage at complex tasks, the providers' profit maximization incentives suppress AI deployment on complex tasks, even though these are most valuable for frontier learning. I characterize when this tension gives rise to an accelerating path of AI adoption or a learning trap. Competition can accelerate AI adoption relative to monopoly by shifting AI deployment toward more complex tasks, which boosts frontier learning. Asymmetric competition can further accelerate AI adoption by inducing providers to specialize, which concentrates complex-task data.",
+   "label": "Economics",
+   "url": "https://arxiv.org/abs/2608.11112",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2605.16392",
+   "title": "Bridging the Modality Bottleneck in Pathology MIL through Molecularly Guided Feature Adaptation",
+   "text": "Multiple instance learning (MIL) is the dominant framework for whole-slide image analysis in computational pathology, typically combining a frozen patch encoder, a projection layer, and a slide-level aggregator. While encoders and aggregators have been extensively studied, the projection layer remains a largely morphology-only bottleneck. This limits endpoints such as biomarker status and survival, which are governed by a molecular state that is not fully captured by H&E morphology. We introduce Molecularly Informed Staining Transform (MIST), a plug-in replacement for the MIL projection layer that uses paired spatial transcriptomics only during training to construct virtual molecular stains. MIST clusters gene expression profiles into cross-modal prototypes, anchors them in the frozen foundation model feature space, and uses them to reorganize H&E patch features along molecularly guided axes. It requires no transcriptomics at inference and can be inserted before standard MIL aggregators. We evaluate MIST across 23 downstream tasks and 8 MIL aggregators. MIST improves 240 of 256 configurations over the standard projection layer, with an average gain of +3.5%, observed consistently across endpoint types: +5.2% on survival prediction, +3.3% on tissue subtyping, and +2.6% on biomarker prediction. Ablations confirm that gene-derived prototypes are the primary source of the gains, while spatial, biological, and pathological analyses show that cross-modal prototype affinities capture spatially coherent molecular programs from H&E alone.",
+   "label": "Quantitative biology",
+   "url": "https://arxiv.org/abs/2605.16392",
+   "date": "2026-05-12"
+  },
+  {
+   "id": "2609.16577",
+   "title": "Nonlinear Photocurrent Spectroscopy and Polarization-Tunable Shift Current in the Layered Semiconductor $\\mathrm{CuScP_2S_6}$",
+   "text": "The class of layered metal thiophosphates and selenophosphates are emerging as promising candidates for non-linear photonic and optoelectronic applications. Here we report one-photon absorption (1PA) and two-photon absorption (2PA) induced photocurrents in $CuScP_2S_6$, establishing it as an optoelectronically-active non-centrosymmetric semiconductor. Spectrally-resolved 1PA and 2PA photoresponsivity paired with photoluminescence and differential reflectance measurements reveal a band gap of 2.35 eV, several higher energy interband transitions, and sub-band gap multiphoton excitonic transitions. Vertical graphite/$CuScP_2S_6$/graphite devices exhibit zero-bias photocurrent with a polarity controlled by both photon energy and optical polarization orientation within the ab-plane. This sign-dependence combined with a characteristic power-law transition from linear to square-root scaling are consistent with a shift-current origin to this bulk photovoltaic effect (BPVE). These findings establish $CuScP_2S_6$ as a multi-functional platform for polarization-sensitive non-linear optoelectronics.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2609.16577",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2608.10410",
+   "title": "Objective-oriented quantitative investment: A specification-driven framework for automated synthesis of trading strategy pipelines",
+   "text": "Automated quantitative research has made striking progress, yet each system answers the same question: which strategy scores highest on a scalar metric? We argue this question is incomplete. Professional investors do not order \"the highest return\"; they order an identity--pure stock-selection alpha uncontaminated by style exposure, resilient in unilateral market declines, within turnover and capacity budgets. We call the incumbent paradigm result-oriented and propose Objective-Oriented Quantitative Investment (OOQI): a specification-driven framework in which (i) the full strategy pipeline is modeled as a typed design space of interchangeable modules with explicit interface contracts (8.85 x 10^8 assemblies in our reference instantiation); (ii) investor intent is formalized as a strategy profile specification--a composable language of measurable, falsifiable clauses from eight requirement families, with hard/soft semantics and an interaction algebra; and (iii) a compiler translates specifications into constrained assemblies and verifies satisfaction clause-by-clause. Because search over large assembly spaces inflates apparent satisfaction, we develop a verification protocol treating the satisfaction rate itself as a statistical object, subject to deflation for search width, temporal holdout, and random-assembly null models. A synthetic demonstration with 32 pipeline assemblies shows that result-oriented selection attains the top in-sample information ratio while satisfying only 25% of the specification, whereas specification-driven selection satisfies 100% of it at a 5.5% score cost. The accompanying theory shows satisfaction-driven synthesis is NP-hard in general yet constant-factor approximable in a conflict-free regime; specifications form a lattice dual to assemblies; each clause carries a Lagrangian shadow price; and rolling re-certification is anytime-valid via e-processes.",
+   "label": "Quantitative finance",
+   "url": "https://arxiv.org/abs/2608.10410",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2602.09380",
+   "title": "The Trouble with Weak Values",
+   "text": "In quantum theory, a weak value is a complex number with a somewhat technical definition: it is a ratio whose numerator is the matrix element of a self-adjoint operator and whose denominator is the inner product of a corresponding pair of state vectors. Weak values first appeared in the research literature in a pair of papers in 1987 and 1988, and were originally defined as the results of a special kind of experimental protocol involving non-disturbing measurements combined with an explicit form of post-selection. In the years since, subsequent papers on weak values have produced a number of important practical spin-offs, including new methods for signal amplification and quantum-state tomography. The present work is not concerned with those practical spin-offs, but with historical and ongoing attempts to assign weak values a transparent, single-system interpretation, as well as efforts that invoke weak values to make a number of exotic claims about the properties and behavior of individual quantum systems. This paper challenges these interpretational claims by arguing that they involve several forms of fallacious reasoning.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2602.09380",
+   "date": "2026-02-10"
+  },
+  {
+   "id": "2601.08735",
+   "title": "QCD phase-transition under the light of Thermofractal",
+   "text": "The deconfining transition in $SU(3)$ gauge theory, traditionally interpreted through the Gross-Witten-Wadia (GWW) model as a sharp third-order phase transition in the large-$N_c$ limit, appears as a smooth crossover in lattice QCD. This work demonstrates that the transition is topologically smoothed into a crossover by incorporating the fractal momentum space structure inherent to thermofractals. By matching the non-extensive $β$-function to one-loop QCD results, a fundamental scaling of the thermofractal index $q$ is derived as a function of the number of flavours $N_f$. It is proven that applying a $q$-deformed derivative operator $\\mathcal{D}_q$ to the $q$-logarithm of the eigenvalue distance results in a non-extensive measure that effectively smears the topological stiffness of the gauge vacuum. A unified master equation for the Polyakov loop $\\langle L \\rangle$ is presented, governed by the thermofractal index $q$ and a single variance parameter $σ^2(T)$ that scales as $T^{1/(q-1)}$. The observed phase dynamics are shown to be asymptotic limits of this unified density: a ``soft'' algebraic growth $\\langle L \\rangle \\propto T^{11}$ in the 1D string-like confined regime for $N_f=0$, and a rapid $1 - \\langle L \\rangle \\propto T^{-21}$ suppression in the 3D deconfined volume for $N_f=3$. This approach provides a microscopic foundation for partial deconfinement theory and reproduces lattice QCD data with a reduced $χ^2 \\approx 1.12$, offering a rigorous reconciliation between matrix model topology and the continuous QCD crossover.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2601.08735",
+   "date": "2026-01-13"
+  },
+  {
+   "id": "2602.09510",
+   "title": "Metric Depth Estimation from Arbitrarily Degraded Low-Resolution Depth Prompts",
+   "text": "We propose AdaDS, an Adaptive Diffusion Sampling framework for prompted metric depth estimation, which estimates high-resolution metric depth from an image and an arbitrarily degraded low-resolution depth prompt. This setting is commonly studied as depth super-resolution, where existing methods typically regress depth directly without an explicit prior over high-quality depth, and thus often produce artifacts under severe or unseen degradations. In contrast, AdaDS exploits the contraction property of Gaussian smoothing: as noise accumulates in the forward diffusion process, the noisy distributions of degraded prompts and their high-quality counterparts converge toward an isotropic Gaussian prior, while the prompt content is gradually erased. Accordingly, AdaDS refines the prompt and estimates its uncertainty to adaptively select a starting timestep, and injects learned noise to place the intermediate sample in a high-density region of the depth distribution learned by a pre-trained diffusion model. Denoising from this sample yields high-quality depth with fine-grained details and corrects residual errors, even under imperfect prompt refinement. Experiments on real-world and synthetic benchmarks demonstrate its superior zero-shot generalization and robustness to diverse degradations.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2602.09510",
+   "date": "2026-02-10"
+  },
+  {
+   "id": "2608.11185",
+   "title": "A class of mean-field models to bridge molecular to brain scales",
+   "text": "Predicting how molecular changes affect large-scale brain activity is a difficult task because of the lack of appropriate methods to link scales. In this perspective, we review a class of mean-field models that can integrate biophysical details such as synaptic receptors or membrane ion channels. This leads to a multi-scale modeling approach that can be used to evaluate how microscopic changes can impact macroscopic brain activity. This approach is illustrated here for the case of anesthesia, where changes at the level of specific synaptic receptors can lead to a global change in brain activity and a disconnection from external inputs. This is only possible using mean-field models that can include enough detail about the microscopic biophysical properties. This biophysically-based mean-field approach could be generalized to study cellular or molecular origins of brain diseases, or to better understand how drugs acting at microscopic scales can influence global brain activity. Biophysical mean-field models also link different fields of neuroscience, from molecular studies to brain imaging.",
+   "label": "Quantitative biology",
+   "url": "https://arxiv.org/abs/2608.11185",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2604.12699",
+   "title": "Transferable excited-state dynamics enable screening of fluorescent protein chromophores",
+   "text": "Transferable excited-state dynamics offer a route to efficient screening of photophysical behavior across molecular systems, but conventional nonadiabatic simulations remain prohibitively expensive. Here we introduce X-MACE, a transferable machine-learning potential for excited-state dynamics that predicts multiple potential energy surfaces, forces and oscillator strengths, and combine it with curvature-driven surface hopping to enable data-efficient screening of photochemical pathways. We apply this framework to fluorescent chromophores as an example application, using green fluorescent protein chromophore variants to demonstrate how subtle structural modifications reshape excited-state relaxation, lifetimes and photoisomerization yields. Fine-tuning a single pretrained model with fewer than 100 reference geometries per derivative yields accurate dynamics across a chemically diverse set of analogues. The screening reveals two governing design principles: steric crowding on the phenolate ring lowers the torsional barrier and accelerates access to twisted conical intersections, whereas conjugation extension stabilizes planar excited-state configurations, suppresses non-radiative decay and prolongs fluorescence. More broadly, this workflow provides a general framework for scalable excited-state screening and interpretable design of photophysical properties.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2604.12699",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "2601.16997",
+   "title": "From annual to quarterly data: challenges and strategies in the estimation of Italian General Government Compensation of employees",
+   "text": "This paper addresses the methodology for the quarterly estimation of Compensation of Employees paid by the General Government (GG) sector, in accordance with the European System of Accounts (ESA 2010). Due to the limited high-frequency data availability and the need to guarantee the consistency with annual constraints, quarterly estimation relies on indirect temporal disaggregation techniques. These methods use specific infra-annual indicators as proxies for the variables being estimated. The specific case of the quarterly estimation of Compensation of employees presents several additional challenges. Firstly, the information provided by the sources, based on cash or legal-accrual data, is elaborated to define indicators which respect the accrual ESA 2010 principle as the annual estimates, based on more compliant data sources such as final budgets of public entities. Secondly, at a quarterly level the extraordinary events - such as the recording of delayed collective bargaining agreements which result in arrears - have a strong impact on quarterly indicators, whereas their effect is mitigated at annual level. To attribute these flows to the period when the work is performed, multi-source data harmonization techniques are employed. Thirdly, to accurately reflect intra-annual dynamics, information is collected for specific groups of GG entities (e.g., regions and provinces) and aggregated into ESA 2010 GG sub-sectors (Central Government, Local Government, Social Security Funds) leading to three specific estimates. To validate temporal disaggregation models and ensure methodological rigor and data quality, statistical tests are applied throughout the process. The results confirm the effectiveness of this methodology in providing accurate and timely quarterly estimates of Compensation of employees for the GG sector, thereby supporting reliable short-term economic analysis and policy making.",
+   "label": "Economics",
+   "url": "https://arxiv.org/abs/2601.16997",
+   "date": "2026-01-13"
+  },
+  {
+   "id": "2608.10711",
+   "title": "Optimal Pricing and Hedging of SOFR Derivatives",
+   "text": "Thousands of SOFR derivatives are available in exchanges and OTC, but the market remains illiquid and incomplete. Such a market is beyond the scope of classic risk-neutral approaches that imply linear pricing rules and, at best, approximate hedging strategies whose hedging error may be difficult to quantify. This paper develops an indifference pricing model which is consistent with observed derivative quotes, the agent's financial position and views about the uncertain future as well as risk preferences as described by a convex risk measure. In addition to prices and hedging strategies, the model gives an explicit description of the hedging error and the associated risk. The approach is illustrated numerically using hundreds of CME-listed derivatives to price and hedge unreplicable OTC SOFR derivatives. The indifference prices are computed in less than a minute on a regular PC. We find that the optimal hedging portfolios tend to be sparse but still provide good approximations of the derivative payouts.",
+   "label": "Quantitative finance",
+   "url": "https://arxiv.org/abs/2608.10711",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2609.17664",
+   "title": "Collider Detector Observables from Lattice Spin Systems",
+   "text": "Detector observables pose a fundamental challenge for nonperturbative lattice methods due to their intrinsically real-time and asymptotic nature. We propose quantum simulation platforms as an ideal setting for studying these observables. Using quantum spin systems as a demonstration, we construct lattice detector operators and establish their connection to continuum energy-flow observables. We demonstrate this framework in the $1+1$-dimensional quantum Ising model, where finite lattice calculations show quantitative agreement with conformal field theory expectations at criticality. These results support the interpretation of the lattice flow operators as regulated counterparts of continuum detectors in the scaling and asymptotic limits, providing a concrete route toward realizing high-energy collider physics on table-top quantum platforms.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2609.17664",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2610.17813",
+   "title": "SSEmb: Training a Generalizable Speech Retrieval Model Using Only Automatic Speech Recognition Data",
+   "text": "End-to-end speech-to-text retrieval is becoming an important capability for voice agents, allowing spoken queries to retrieve relevant documents without intermediate transcription. Training these retrievers typically depends on large collections of spoken query-document pairs that are costly to acquire and difficult to extend across domains and languages. We introduce \\ours, which replaces such task-specific supervision with speech-transcript pairs from standard ASR corpora. A lightweight adapter projects the output of a frozen speech encoder into the retrieval space of a frozen pretrained text embedding model. \\ours is competitive with cascaded ASR-then-retrieve systems while reducing inference latency, and outperforms existing publicly available speech embedding models. It also transfers to text-to-speech and speech-to-speech retrieval without additional training. Controlled analyses validate the speech-transcript alignment paradigm, demonstrating robustness to reduced training data and consistent gains from larger corpora. Further ablations of loss functions and trainable modules establish practical guidelines for the framework. Model weights and codes are to be released.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2610.17813",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "2609.16809",
+   "title": "SaltyMeta: a curated benchmark and protein language model-informed web tool for salty peptide prediction",
+   "text": "Excess sodium intake remains a major public health challenge, while salty and saltiness-enhancing peptides offer a potential route to preserve sensory saltiness in reduced-sodium foods. Machine-learning studies of salty peptides, however, are constrained by small datasets, heterogeneous evidence standards, uncertain negative labels, and sequence similarity leakage. Here we present SaltyMeta, a curated benchmark and web-accessible screening framework for salty or saltiness-enhancing short peptides. The benchmark contains 580 peptides, including 280 positive peptides and 300 negative peptides, all standardized to 2-15 residue one-letter amino-acid sequences. Quality control found no non-standard residues, exact duplicates, or positive-negative overlaps. A similarity-grouped split retained 456 peptides for training and 124 for held-out testing. We evaluated 548 interpretable peptide descriptors, frozen ESM2 embeddings at 8M, 35M, and 150M parameter scales, and descriptor-embedding fusion models under grouped cross-validation. The traditional ExtraTrees baseline selected by training-set grouped cross-validation achieved ROC-AUC=0.693 in cross-validation and ROC-AUC=0.704, PR-AUC=0.702, F1=0.626, and MCC=0.304 on the held-out test set. The best initial protein-language-model fusion was traditional descriptors plus ESM2-8M embeddings, with grouped CV ROC-AUC=0.696 and test ROC-AUC=0.700. Advanced optimization using PCA95 dimensionality reduction and ExtraTrees feature-importance filtering yielded a practical ESM2-8M PCA95 top-300 model with test ROC-AUC=0.715 and PR-AUC=0.703, although repeated-CV gains remained modest. SaltyMeta is a transparent prioritization tool, not a sensory validation substitute. We provide benchmark, models, scripts, GitHub, and Streamlit for reproducible screening of food-derived peptides.",
+   "label": "Quantitative biology",
+   "url": "https://arxiv.org/abs/2609.16809",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2602.09725",
+   "title": "Efficient Remote KV Cache Reuse with GPU-native Video Codec",
+   "text": "Remote KV cache reuse fetches KV cache for identical contexts from remote storage, avoiding recomputation, accelerating LLM inference. While it excels in high-speed networks, its performance degrades significantly in bandwidth-limited scenarios. Recent studies address this by transmitting KV caches in compressed form, but the associated heavyweight decompression counteracts the KV reuse benefits. In this paper, we propose an efficient and widely deployable remote KV cache reuse solution that leverages GPU-native video codecs. Our system, KVCodec, enables effective KV cache coding with two techniques. The codec-friendly tensor layout compresses the KV cache in a highly compact video format, enabling fast transmission. The efficient KV fetcher orchestrates the transmission, decoding, and restoration of compressed KV caches in an efficient pipelined manner, eliminating resource contention, masking network fluctuations, and achieving minimum time-to-first-token (TTFT). We prototype KVCodec on diverse GPUs from high- to low-end. Experiments reveal that it reduces TTFT by up to 3.51 times while maintaining lossless accuracy, compared to SOTA methods.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2602.09725",
+   "date": "2026-02-10"
+  },
+  {
+   "id": "2608.10389",
+   "title": "Efficient Weak-Entropy PINN for Solving Hyperbolic Conservation Laws",
+   "text": "In recent years, neural networks have significantly advanced numerical solutions of partial differential equations (PDEs). However, solving PDEs with discontinuous solutions, such as hyperbolic conservation laws, remains challenging for neural network-based methods such as physics-informed neural networks (PINNs). Existing methods often rely on strong prior assumptions such as knowledge of discontinuity locations, or they introduce artificial smoothing terms that degrade accuracy. However, accurately solving these conservation laws and predicting the formation and propagation of discontinuities in solutions is crucial in many practical applications, including gas dynamics and traffic flow modeling. In this paper, we introduce a novel Weak-Entropy PINN (WEPINN) framework for hyperbolic conservation laws with discontinuous solutions. The method enforces the governing equations in their weak (integral) formulation and incorporates the entropy condition to select the physically admissible solution, while employing the discrete fast Fourier transform (DFFT) for efficient numerical integration. Our method is tested through extensive numerical experiments on a variety of scalar conservation laws and systems of conservation laws in one and two dimensional spaces. These experiments demonstrate that our method can accurately resolve sharp discontinuities while effectively capturing interactions between multiple shock and rarefaction waves.",
+   "label": "Mathematics",
+   "url": "https://arxiv.org/abs/2608.10389",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2604.12740",
+   "title": "Bayesian Joint Modelling of Longitudinal Creatinine Trajectories in Children with Auto-Immune Disorders to Predict Paediatric Kidney Disease Risk in a Single Centre Study",
+   "text": "This study investigates the relationship between longitudinal serum creatinine measurements and the risk of adverse kidney outcomes in paediatric patients with auto-immune disorders at Great Ormond Street Hospital for Children NHS Foundation Trust, London. To jointly analyse repeated biomarker measurements and time-to-event outcomes, we employed a joint modelling framework that combines the creatinine trajectories with the time to death or diagnosis of acute kidney injury or chronic kidney disease. Covariates considered in analysis included demographic and clinical characteristics. The results demonstrate a strong association between evolving creatinine profiles and the risk of the composite event. Specifically, treatment with corticosteroids and calcium channel blockers was associated with an increased event risk, whereas immunosuppressive therapy was associated with a reduced risk. The longitudinal component showed that creatinine trajectories were significantly influenced by age and BMI z-score. To demonstrate the practical utility of the proposed framework, dynamic risk predictions were generated using patients' observed creatinine trajectories. Model performance was compared using model selection criteria, alongside area under the curve and Brier score to evaluate the accuracy of dynamic risk predictions. These predictions illustrate the potential of joint models to support personalised medicine and clinical decision making in paediatric nephrology through real-time risk assessment.",
+   "label": "Statistics",
+   "url": "https://arxiv.org/abs/2604.12740",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "2609.16790",
+   "title": "Glueballs: hadrons without quarks",
+   "text": "Glueballs are colour-singlet bound states built from gluons alone. They are an unavoidable consequence of the non-Abelian structure of Quantum Chromodynamics (QCD), and, in the pure Yang--Mills limit, they are the only physical excitations of the theory. The present article reviews what is known about them. After establishing which spin, parity and charge-conjugation quantum numbers two- and three-gluon states can carry, the pure-gauge spectrum is surveyed. Each of the main theoretical approaches and their respective conclusions are briefly presented. They include lattice QCD, constituent-gluon and Coulomb-gauge models, functional Dyson--Schwinger and Bethe--Salpeter equations, holographic models, and QCD sum rules. Particular attention is paid to the scale-setting ambiguity that limits how precisely a quenched glueball mass can be converted into physical units. The discussion then turns to full QCD. After discussing the meaning of a glueball assignment in this context, unquenching effects and questions related to glueball--$q\\bar{q}$ mixing are addressed. The large-$N_c$ counting that underpins the mixing picture, as well as mass-matrix and effective-Lagrangian treatments of mixing are presented. The selection rules and dynamical mechanisms that shape glueball decays are also discussed. The gluon-rich production mechanisms used experimentally are finally reviewed. The candidates are assessed sector by sector: $f_0(1370)/f_0(1500)/f_0(1710)$ and the competing interpretations of the scalar sector, $η(1405)/η(1475)$ and $X(2370)$ in the pseudoscalar sector, the crowded tensor region, and the essentially unexplored $C=-1$ sector and its connection to the Odderon. Outlooks on the programmes that could help in validating some of these candidates or identifying others are reviewed as a conclusion.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2609.16790",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2606.11057",
+   "title": "Flexible Kernels for Protein Property Prediction",
+   "text": "Despite its importance to applications in protein design, predicting protein properties like binding affinity and thermostability from sparse experimental data remains a significant challenge. Accordingly, we introduce a class of sequence kernels that exploit evolutionary substitution matrices as well as local linearity and demonstrate that the resulting Gaussian processes provide data-efficient models of protein property landscapes, frequently outperforming alternatives that rely on foundation model embeddings. Furthermore--by learning what are in effect structure-aware substitution matrices--we show that our kernels can readily incorporate structural information from foundation models. We demonstrate that these structure-conditioned kernels are well suited to multi-task learning across multiple protein property landscapes and can decisively outperform local supervised learning methods.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2606.11057",
+   "date": "2026-06-09"
+  },
+  {
+   "id": "2610.17749",
+   "title": "A Full-Spectrum Theory of Moiré Superlattices",
+   "text": "Conventional theoretical descriptions of moiré superlattices, epitomized by the Bistritzer--MacDonald continuum model, are fundamentally constrained by low-energy Dirac cone approximations and first-shell interlayer coupling truncations. While successful for small-angle twisted bilayer graphene near charge neutrality, these frameworks fail to provide universal analytical solutions for strained lattices, high-energy band behaviors, or arbitrary commensurate geometries. Here, we establish a unified, approximation-free analytical formalism for generalized moiré systems based on three pillars: (i) a rigorous two-dimensional-to-one-dimensional supercell cyclic mapping, (ii) exact block-circulant diagonalization of intralayer Hamiltonians, and (iii) quasi-degenerate Löwdin perturbation theory centered on arbitrary energy degeneracy points across the full spectrum. Unlike traditional schemes anchored to the Dirac point, our approach enables systematic perturbative expansions around any band crossing, unifying the characterization of low-energy flat bands with high-energy degeneracies. We demonstrate that this framework perfectly recovers the Bistritzer--MacDonald model in the low-energy limit while extending its reach to heterostrained systems and high-energy regimes. By incorporating high-order interlayer coupling shells, we reveal an intrinsic scale self-similarity in moiré lattices and predict the emergence of higher-order magic angles and tunable flat bands driven by secondary degeneracies. This work eliminates the long-standing lack of universal analytical tools for diverse moiré platforms, providing a full-spectrum theoretical foundation for band engineering and the exploration of exotic correlated and topological states in van der Waals heterostructures.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2610.17749",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "2610.18555",
+   "title": "Last-Iterate Convergence of Clipped SGD with Linear Decay",
+   "text": "In this paper, we study the last-iterate convergence of clipped stochastic gradient descent under heavy-tailed noise. We assume that the stochastic gradients are unbiased and that the noise has a bounded central $p$-th moment, where $1<p\\le2$. For smooth convex objectives, a linearly decreasing learning rate gives a high-probability error bound of order $O(LR^2\\log(1/δ)/T+σR(\\log(1/δ)/T)^{(p-1)/p})$. We further establish last-iterate guarantees for nonsmooth composite objectives and smooth composite objectives with proximal updates. In addition, when a causal adversary replaces at most $q$ gradients, the same clipped update achieves a bound with $\\log(1/δ)$ replaced by $\\log(1/δ)+q$. The corresponding lower bounds for the clean and corrupted oracle models are also provided.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2610.18555",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "2609.17296",
+   "title": "Conformal Policy Learning with Distribution-Free Safety Guarantees",
+   "text": "Policy learning aims to determine who should be treated based on individual characteristics. In high-stakes settings such as medicine and public policy where safety is a central concern, improving the average outcomes alone may not be sufficient: decision makers may also seek to protect individuals from harm, in line with the Hippocratic principle of ``do no harm.'' In this paper, we propose \\textit{conformal policy learning} (CPL), a policy learning procedure with a new distribution-free safety guarantee that controls the probability of assigning treatment to an individual who would be harmed relative to control. CPL views each treatment decision as testing a hypothesis of counterfactual harm and assigns treatment by thresholding conformal p-values. These p-values use observable proxies and selective calibration to address the challenge that the potential outcomes under comparison are never simultaneously observed. For randomized experiments, under standard exchangeability conditions, CPL provides finite-sample safety guarantee at a user-specified level, without imposing any outcome modeling assumptions. Moreover, when the outcome model is consistently estimated, CPL achieves asymptotically optimal welfare subject to the safety constraint. In observational studies, CPL with learn-then-balance weights achieves doubly robust safety guarantees. We evaluate CPL through extensive simulations and apply it to an empirical study of AI-powered interventions designed to reduce conspiracy beliefs.",
+   "label": "Statistics",
+   "url": "https://arxiv.org/abs/2609.17296",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2603.10108",
+   "title": "Plasmon-driven electron-hole pair formation in a non-equilibrium Fermi liquid",
+   "text": "Collective modes in Fermi liquids are usually regarded as dissipation channels that relax electronic excitations through Landau damping. Whether such modes can instead mediate the formation of correlated electronic states under non-equilibrium conditions remains an open question. Here, we show that under optical photo-doping, a bulk plasmon can drive correlated inter-band transfer within a transient electronic continuum. Using time- and angle-resolved photoemission spectroscopy (Tr-ARPES) on EuCd$_2$As$_2$ supported by electronic structure calculations, we observe that at high excitation density, plasmons transfer energy from a weakly dispersing bulk band into unoccupied surface states. This bulk-to-surface redistribution stabilizes a long-lived, energy-localized spectral feature consistent with a Mahan exciton. Our results reveal a non-equilibrium regime of Fermi-liquid physics in which collective modes do not merely dissipate energy, but also stabilize correlated bound states.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2603.10108",
+   "date": "2026-03-10"
+  },
+  {
+   "id": "2609.16640",
+   "title": "Graph construction in QUBO-based recursive phylogenetic tree reconstruction",
+   "text": "Molecular sequence data are used to reconstruct evolutionary relationships among taxa, but reconstruction accuracy depends not only on the tree-building method but also on how pairwise sequence relationships are represented. We evaluated sequence-to-affinity representations in a recursive normalized-cut (Ncut) framework whose graph-partitioning subproblems were formulated as quadratic unconstrained binary optimization (QUBO) models and solved using Simulated Bifurcation. Using simulated amino-acid and nucleotide datasets spanning multiple tree-generation settings and evolutionary divergence, we compared normalized bit-score affinities with representations derived from transformed sequence similarities and evolutionary distances, examined post-swap refinement, and used neighbor joining (NJ) as a distance-based comparator. Affinity representation substantially affected internal split recovery, particularly for nucleotide data. JC69-based local affinities maintained comparatively high accuracy as divergence increased, whereas normalized bit-score and BLAST-derived kernel representations declined more markedly. Post-swap refinement generally improved recovery, but not consistently across individual reconstructions. NJ achieved higher mean split recovery than corresponding recursive Ncut reconstructions for WAG and JC69 distances across all evaluated conditions, whereas recursive Ncut outperformed NJ for BLAST-derived logarithmic distances under some conditions. These results show that graph construction is an important determinant of recursive Ncut-based phylogenetic reconstruction. A representation that performs well within Ncut does not necessarily provide the most accurate use of the underlying pairwise distances. Pairwise representation, affinity transformation, optimization, and recursive tree construction should therefore be evaluated jointly.",
+   "label": "Quantitative biology",
+   "url": "https://arxiv.org/abs/2609.16640",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2603.09601",
+   "title": "MM-algorithms for traditional and convex NMF with Tweedie and Negative Binomial cost functions and empirical evaluation",
+   "text": "Non-negative matrix factorisation (NMF) is a widely used tool for unsupervised learning and feature extraction, with applications ranging from genomics to text analysis and signal processing. Standard formulations of NMF are typically derived under Gaussian or Poisson noise assumptions, which may be inadequate for data exhibiting overdispersion or other complex mean-variance relationships. In this paper, we develop a unified framework for both traditional and convex NMF under a broad class of distributional assumptions, including Negative Binomial and Tweedie models, where the connection between the Tweedie and the $β$-divergence is also highlighted. Using a Majorize-Minimisation approach, we derive multiplicative update rules for all considered models, and novel updates for convex NMF with Poisson and Negative Binomial cost functions. We provide a unified implementation of all considered models, including the first implementations of several convex NMF models. Empirical evaluations on mutational and word count data demonstrate that the choice of noise model critically affects model fit and feature recovery, and that convex NMF can provide an efficient and robust alternative to traditional NMF in scenarios where the number of classes is large. The code for our proposed updates is available in the R package nmfgenr and can be found at https://github.com/MartaPelizzola/nmfgenr.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2603.09601",
+   "date": "2026-03-10"
+  },
+  {
+   "id": "2604.13198",
+   "title": "New examples of affine Calabi-Yau 3-folds with maximal volume growth",
+   "text": "We construct examples of complete Calabi-Yau metrics on smoothings of 3-dimensional Calabi-Yau cones that are not products of lower-dimensional Calabi-Yau cones and that have orbifold singularities away from the vertex.",
+   "label": "Mathematics",
+   "url": "https://arxiv.org/abs/2604.13198",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "2603.09364",
+   "title": "Dunkl--Pauli Oscillator in an Aharonov--Bohm Flux: Restriction of Admissible Angular Sectors and Thermodynamic Signatures",
+   "text": "We study a two-dimensional Dunkl--Pauli oscillator in the presence of an Aharonov--Bohm (AB) flux. The combination of reflection symmetry (via Dunkl operators) and a topological gauge field imposes a nontrivial constraint on the admissible quantum states: the regularity condition on radial wave functions, together with the matching conditions at the flux tube, leads to a compatibility relation $ν_1+\\varepsilonν_2=0$ and forces the emergence of a lowest angular quantum number~$\\ell_0$. As a result, the admissible angular sectors are restricted rather than the spectrum being merely shifted in energy. Using the exact spectrum, we construct the canonical partition function and derive closed-form expressions for the internal energy, entropy, and heat capacity. The thermodynamic quantities directly reflect this spectral constraint: the low-temperature behaviour is governed by~$\\ell_0$, and the heat capacity exhibits a flux-controlled Schottky-like peak. The Dunkl parameter~$ν$ plays a dual role: within a fixed sector it shifts the energy scale, while globally it controls the flux threshold that determines which sectors are admissible. At high temperatures the classical two-dimensional oscillator limit is recovered. Our results demonstrate that the interplay between Dunkl symmetry and AB flux qualitatively modifies the set of admissible states, with observable thermodynamic signatures.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2603.09364",
+   "date": "2026-03-10"
+  },
+  {
+   "id": "2602.09473",
+   "title": "XLB: A High Performance Layer-7 Load Balancer for Microservices using eBPF-based In-kernel Interposition",
+   "text": "L7 load balancers are a fundamental building block in microservices as they enable fine-grained traffic distribution. Compared to monolithic applications, microservices demand higher performance and stricter isolation from load balancers. This is due to the increased number of instances, longer service chains, and the necessity for co-location with services on the same host. Traditional sidecar-based load balancers are ill-equipped to meet these demands, often resulting in significant performance degradation. In this work, we present XLB, a novel architecture that reshapes L7 load balancers as in-kernel interposition operating on the socket layer. We leverage eBPF to implement the core load balancing logic in the kernel, and address the connection management and state maintenance challenges through novel socket layer redirection and nested eBPF maps designs. XLB eliminates the extra overhead of scheduling, communication, and data movement, resulting in a more lightweight, scalable, and efficient L7 load balancer architecture. Compared to the widely used microservices load balancers (Istio and Cilium), over 50 microservice instances, XLB achieves up to 1.5x higher throughput and 60% lower end-to-end latency.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2602.09473",
+   "date": "2026-02-10"
+  },
+  {
+   "id": "2607.12970",
+   "title": "Preservation and definability for the fluted fragment",
+   "text": "This paper investigates preservation and definability for the equality-free fluted fragment over finite relational signatures. We first prove an equirank homomorphism preservation theorem: every homomorphism-preserved fluted sentence has an existential-positive fluted equivalent of no greater quantifier rank. We then refute Purdy's claimed Los--Tarski preservation theorem for the fluted fragment. Our counterexample is a rank-three sentence over one binary relation that is preserved under extensions but has no existential fluted equivalent. Finally, a two-variable counterexample over a unary base signature shows that weak and ordinary Beth definability both fail. All three results hold over all structures and over finite structures.",
+   "label": "Mathematics",
+   "url": "https://arxiv.org/abs/2607.12970",
+   "date": "2026-07-14"
+  },
+  {
+   "id": "2601.09004",
+   "title": "Instance camera focus prediction for crystal agglomeration classification",
+   "text": "Agglomeration refers to the process of crystal clustering due to interparticle forces. Crystal agglomeration analysis from microscopic images is challenging due to the inherent limitations of two-dimensional imaging. Overlapping crystals may appear connected even when located at different depth layers. Because optical microscopes have a shallow depth of field, crystals that are in-focus and out-of-focus in the same image typically reside on different depth layers and do not constitute true agglomeration. To address this, we first quantified camera focus with an instance camera focus prediction network to predict 2 class focus level that aligns better with visual observations than traditional image processing focus measures. Then an instance segmentation model is combined with the predicted focus level for agglomeration classification. Our proposed method has a higher agglomeration classification and segmentation accuracy than the baseline models on ammonium perchlorate crystal and sugar crystal dataset.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2601.09004",
+   "date": "2026-01-13"
+  },
+  {
+   "id": "2604.13150",
+   "title": "Unveiling the Nexus Between Economic Complexity and Environmental Sustainability: Evidence from BRICS-T Countries",
+   "text": "This study analyses the impacts of economic complexity on environmental performance in BRICS-T countries. Annual data for the period 1999-2021, Durbin-Hausman cointegration test and Augmented Mean Group (AMG) estimator are used in the analysis. The robustness of the Panel AMG results is tested with CCEMG and CS-ARDL methods. The results indicate that economic complexity has a positive impact on environmental performance. An increase of 1% in the economic complexity index increases environmental performance in BRICS-T countries between 0.020% and 1.243%. However, economic growth, energy intensity and population density were found to have a negative impact on environmental performance. Renewable energy use, in contrast, contributes positively to environmental performance.",
+   "label": "Economics",
+   "url": "https://arxiv.org/abs/2604.13150",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "2604.12737",
+   "title": "Evaluating Differential Privacy Against Membership Inference in Federated Learning: Insights from the NIST Genomics Red Team Challenge",
+   "text": "While Federated Learning (FL) mitigates direct data exposure, the resulting trained models remain susceptible to membership inference attacks (MIAs). This paper presents an empirical evaluation of Differential Privacy (DP) as a defense mechanism against MIAs in FL, leveraging the environment of the 2025 NIST Genomics Privacy-Preserving Federated Learning (PPFL) Red Teaming Event. To improve inference accuracy, we propose a stacking attack strategy that ensembles seven black-box estimators to train a meta-classifier on prediction probabilities and cross-entropy losses. We evaluate this methodology against target models under three privacy configurations: an unprotected convolutional neural network (CNN, $ε=\\infty$), a low-privacy DP model ($ε=200$), and a high-privacy DP model ($ε=10$). The attack outperforms all baselines in the No DP and Low Privacy settings and, critically, maintains measurable membership leakage at $ε=200$ where a single-signal LiRA baseline collapses. Evaluated on an independent third-party benchmark, these results provide an empirical characterisation of how stacking-based inference degrades across calibrated DP tiers in FL.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2604.12737",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "2610.18683",
+   "title": "ProAS: A Progress-Aware Advantage Shaping Framework for Multi-Turn Agentic Reinforcement Learning",
+   "text": "Reinforcement learning (RL) has emerged as the primary paradigm for optimizing Large Language Model (LLM) agents, yet efficient critic-free algorithms (e.g., GRPO) suffer from a fundamental uniform credit assignment dilemma that broadcasts trajectory-level advantages equally to all actions. Our analysis reveals that this uniformity inherently reinforces structurally unreasonable actions in preferred trajectories and ignores each action's downstream deviations in unpreferred ones. To resolve this without introducing critic overhead, we propose Progress-Aware Advantage Shaping (ProAS), a plug-and-play framework that leverages a dynamically evolving Agentic Reference Graph (ARG) to achieve fine-grained credit assignment via Masking Unreasonable Incentives (MUI) and Asymmetric Penalty Redistribution (APR). Extensive experiments across Qwen2.5-1.5B-Instruct and Qwen2.5-7B-Instruct demonstrate that ProAS universally elevates mainstream group-based baselines to new state-of-the-art performance, achieving peak success rates of 91.9% and 94.3% on ALFWorld, alongside 66.7% and 70.8% on WebShop, respectively. Furthermore, it accelerates training convergence by up to $2.44\\times$ while maintaining strong robustness against imperfect or distilled ARGs. Codes: https://github.com/LINs-lab/ProAS",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2610.18683",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "2601.08263",
+   "title": "A Blessing in Disguise? DeFi Exploits and Short-Horizon Responses in U.S. Commercial Paper Spreads",
+   "text": "Do vulnerabilities in Decentralized Finance (DeFi) destabilize traditional short-term funding markets? While the prevailing ``Contagion Hypothesis'' posits that stablecoin reserve liquidations may transmit distress to traditional markets through fire-sale pressure, we document a short-horizon ``Flight-to-Quality'' pattern in the opposite direction. In the wake of major DeFi exploits, spreads on 3-month AA-rated commercial paper (CP) tend to narrow rather than widen. We interpret this pattern as consistent with a ``liquidity-recycling'' channel: capital leaving DeFi may be re-intermediated into traditional cash-management markets, with regulatory segmentation under SEC Rule 2a-7 making prime-eligible paper a plausible marginal destination. Because we do not directly observe daily fund-level routing into prime money market funds, this mechanism is inferred from pricing patterns and monthly holdings evidence rather than directly identified. The result is specific to exploit-driven operational shocks, this U.S. CP spread, and short event windows.",
+   "label": "Quantitative finance",
+   "url": "https://arxiv.org/abs/2601.08263",
+   "date": "2026-01-13"
+  },
+  {
+   "id": "2605.11806",
+   "title": "Adaptive Kernel Ridge Regression with Linear Structure: Sharp Oracle Inequalities and Minimax Optimality",
+   "text": "Kernel ridge regression (KRR) is a widely used nonparametric method due to its strong theoretical guarantees and computational convenience. However, standard KRR does not distinguish between linear and nonlinear components in the signal, instead applying a single functional regularization to the entire function. This may lead to unnecessary shrinkage of linear structure and consequently suboptimal prediction performance. In this paper, we propose a modified regression procedure that augments KRR with an explicit linear component. The proposed method has the same computational complexity as standard KRR and introduces no additional tuning parameters. Theoretically, we establish a sharp oracle inequality for the proposed estimator and show that it adaptively captures both linear and nonlinear structure, achieving minimax optimal prediction risk under general kernels. Compared with standard KRR, the proposed method improves both the bias and approximation error at the expense of only an additional parametric variance term, which is negligible in low- and moderate-dimensional settings. In high-dimensional regimes, incorporating ridge regularization for the linear component yields a procedure that performs uniformly no worse than KRR. Extensive simulation studies support the theoretical findings.",
+   "label": "Mathematics",
+   "url": "https://arxiv.org/abs/2605.11806",
+   "date": "2026-05-12"
+  },
+  {
+   "id": "2605.12485",
+   "title": "Letting the neural code speak: Automated characterization of monkey visual neurons through human language",
+   "text": "Understanding what individual neurons encode is a core question in neuroscience. In primary visual cortex (V1), mathematical models (e.g., Gabor functions) capture neural selectivity, but no comparable framework exists for higher areas. We show that natural language can fill this role: across macaque V1 and V4, the selectivity of most neurons is captured by concise, verifiable semantic descriptions. Using digital twins of V1 and V4, we develop a closed-loop framework that translates each neuron's high- and low-activating images into dense captions, generates a semantic hypothesis and synthesized images, and verifies the hypothesis in silico. Descriptions range from oriented edges and spatial frequency in V1 to conjunctions of form, color, and texture in V4. In V4, images generated from activating and suppressing hypotheses drove 96.1% of neurons above the 95th and 97.6% below the 5th percentile of natural-image responses, respectively (vs. ~10% for random images); V1 activation results matched V4, while V1 suppression was less describable in language. Representational similarity analysis reveals partial alignment between neural activity, vision embeddings, and language embeddings, with vision most aligned to neural activity; alignment lost in the text bottleneck is recovered when hypotheses are rendered back into images, showing that linguistic compression is lossy yet semantically faithful. Together, these results show that combining generative models with neural digital twins enables interpretable, testable descriptions of neural function at scale, toward agentic scientific discovery.",
+   "label": "Quantitative biology",
+   "url": "https://arxiv.org/abs/2605.12485",
+   "date": "2026-05-12"
+  },
+  {
+   "id": "2609.17128",
+   "title": "FirmCORe: A Benchmark for Structured Reasoning about Inter-Firm Collaboration Opportunities",
+   "text": "Comprehensive structured data on inter-firm relationships is often scarce or inaccessible because many relationships are privately negotiated, selectively disclosed, and fragmented across proprietary databases. This scarcity hinders the discovery of collaboration opportunities, particularly for startups and small and medium-sized enterprises. Firm profiles are readily available, but collaboration potential cannot be inferred from business similarity alone, since similar firms may be competitors, whereas dissimilar firms may offer complementary products, technologies, channels, capabilities, or capital. We present FirmCORe (Inter-Firm Collaboration Opportunity Reasoning), a human-annotated benchmark for pairwise reasoning over weakly structured firm profiles, comprising 2,805 labeled firm pairs. Given two firm profiles, a model must determine whether the available evidence supports a collaboration opportunity and, for positive pairs, jointly predict its strength, primary collaboration type, and role direction. FirmCORe also provides parallel Chinese- and English-language evaluation sets containing identical instances and gold labels, enabling controlled analysis of input-language sensitivity. Experiments with representative locally deployed and hosted large language models (LLMs) show that the strongest model achieves a macro-F1 score of 74.51 for opportunity detection but only 61.57% exact match across all four output fields. Language effects vary across models, and high cross-language agreement can mask errors shared across languages. These results indicate that current LLMs are substantially more reliable at detecting broad collaboration opportunities than at identifying their specific types and role directions.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2609.17128",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2609.17207",
+   "title": "Critical and extremal gravitational collapse of a spherical charged scalar field in 4+1 spacetime dimensions",
+   "text": "We numerically investigate the gravitational collapse of a charged scalar field coupled to the Einstein and Maxwell equations in spherical symmetry, in 4+1 spacetime dimensions. At the threshold of collapse we find type-II critical phenomena very similar to what is seen in 3+1 dimensions, including self-similarity of the critical solution and power-law scaling of the black hole mass and charge. Well inside the collapse region, we also identify initial data that collapse to an extremal black hole. By varying all parameters of the initial data by up to $\\sim0.5\\%$, we give evidence that there is a small neighbourhood in the space of initial data where an exactly extremal charged black hole is formed in the evolution of a codimension-1 set of initial data. We believe this is the first such evidence for scalar field collapse from regular initial data.",
+   "label": "Physics",
+   "url": "https://arxiv.org/abs/2609.17207",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "2610.19141",
+   "title": "Collective Learning for Unified Robotic Manipulation via Predictive Dynamics Adaptation",
+   "text": "Learning a collective policy for state-based Cartesian manipulation across diverse robotic embodiments presents a fundamental challenge due to embodiment-dependent transition dynamics. Collective learning aggregates multi-robot experience to discover shared task structure, yet naive aggregation can average incompatible action modes when different embodiments realize the same Cartesian command through different transition behavior. This leads to strategy ambiguity and performance collapse on dynamically outlying embodiments. To address this, we propose PACE, a two-stage collective learning framework that separates shared task-space intent from embodiment-dependent transition dynamics. The first stage employs a representation layer pre-trained on offline trajectories to extract task-level context from collective data. The second stage introduces a decision layer equipped with a predictive dynamics adapter. By forcing the latent state to predict future transitions, this adapter acts as a latent regularizer that grounds the policy in the transition behavior of the executing robot while preserving real-time inference without online planning. Evaluations across simulated embodiments demonstrate that our method prevents performance collapse on distinct robots. It achieves over 93\\% overall success and 89\\% on dynamically out-of-distribution zero-shot simulated robots, outperforming the Transformer behavior cloning (82\\%) and diffusion policy baselines (66\\%). Physical KUKA deployment further validates the feasibility of the full state-based pipeline under zero-shot sim-to-real transfer.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2610.19141",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "2602.10023",
+   "title": "MEVER: Multi-Modal and Explainable Claim Verification with Graph-based Evidence Retrieval",
+   "text": "Verifying the truthfulness of claims usually requires joint multi-modal reasoning over both textual and visual evidence, such as analyzing both textual caption and chart image for claim verification. In addition, to make the reasoning process transparent, a textual explanation is necessary to justify the verification result. However, most claim verification works mainly focus on the reasoning over textual evidence only or ignore the explainability, resulting in inaccurate and unconvincing verification. To address this problem, we propose a novel model that jointly achieves evidence retrieval, multi-modal claim verification, and explanation generation. For evidence retrieval, we construct a two-layer multi-modal graph for claims and evidence, where we design image-to-text and text-to-image reasoning for multi-modal retrieval. For claim verification, we propose token- and evidence-level fusion to integrate claim and evidence embeddings for multi-modal verification. For explanation generation, we introduce multi-modal Fusion-in-Decoder for explainability. Finally, since almost all the datasets are in general domain, we create a scientific dataset, AIChartClaim, in AI domain to complement claim verification community. Experiments show the strength of our model.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2602.10023",
+   "date": "2026-02-10"
+  },
+  {
+   "id": "2608.10718",
+   "title": "TCAM for Autonomous Deformable Manipulation: The RMC2 Champion System for WBCD 2026 Track 4",
+   "text": "This technical report describes the RMC2 Team's champion solution for the WBCD 2026 Track 4: Deformable Manipulation Challenge. The task requires a robot to pick a single T-shirt from a stack, load it onto a printing pallet, align the collar with a target area, and smooth the printing region, a sequence that involves single-layer separation, deformable transport, precise placement, and contact-rich surface adjustment. The competition strongly incentivizes fully autonomous execution, motivating the development of an autonomous solution. We built a fully autonomous system around the TCAM (TermiBrain Causal Action Model) framework, with the design principle that hardware, perception, data, and learning should jointly reduce the physical interaction complexity the policy must handle. A custom 3D-printed gripper designed for single-layer fabric separation improves picking reliability on a dual-arm ARX X5 platform. A wrist-centric four-camera setup pairs upper fisheye cameras for task-level context with lower RGB cameras for close-range gripper-cloth contact observation. We combine portable UMI-style demonstrations with real-robot demonstrations collected on the deployable platform to provide both broad manipulation priors and deployment-specific dynamics. TCAM ties these components into a closed loop: each trajectory is analyzed to identify the physical factors contributing to its outcome, driving targeted data recollection and policy fine-tuning. The policy outputs 30-step end-effector delta-pose action chunks from a multi-view VLA backbone. In the final competition, our system loaded 25 T-shirts at an average of approximately 23 seconds per attempt, with 22 achieving the required surface smoothness, securing first place in Track 4.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2608.10718",
+   "date": "2026-08-11"
+  },
+  {
+   "id": "2606.11324",
+   "title": "Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models",
+   "text": "We introduce Embodied-R1.5, a unified Embodied Foundation Model (EFM) that integrates comprehensive embodied reasoning capabilities, spanning embodied cognition, task planning, correction, and pointing, within a single architecture toward general physical intelligence. Leveraging three automated data construction pipelines to significantly expand the data coverage of critical capabilities, we build a large-scale data system of over 15B tokens, and design a multi-task balanced RL recipe to alleviate heterogeneous task conflicts. We further introduce a Planner-Grounder-Corrector (PGC) closed-loop framework that enables a single model to autonomously execute and self-correct over long-horizon tasks. With only 8B parameters, Embodied-R1.5 achieves SOTA on 16 out of 24 embodied VLM benchmarks, surpassing leading models like Gemini-Robotics-ER-1.5 and GPT-5.4. Benefiting from the internalized embodied capabilities, Embodied-R1.5 can be fine-tuned into a VLA with only a small amount of data, outperforming leading VLA models like $π_{0.5}$ across 4 popular manipulation benchmark suites. We further conduct extensive zero-shot real-robot experiments, validating performance in instruction following, affordance grounding, articulated object manipulation, and long-horizon complex tasks, demonstrating strong generalization to the physical world. We open-source model weights, datasets, training code, and EmbodiedEvalKit, an evaluation framework tailored for embodied tasks, to facilitate future research in EFMs.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2606.11324",
+   "date": "2026-06-09"
+  },
+  {
+   "id": "2604.12546",
+   "title": "Predicting success of cooperators across arbitrary heterogeneous environmental landscapes",
+   "text": "Cooperation is central to the organization of complex biological and social systems. Most theoretical models assume homogeneous environments; in reality, populations inhabit spatially varying landscapes in which the payoffs of cooperation differ across space. Here, we introduce a general framework for the evolution of cooperation in complex, heterogeneous environments where the benefit of cooperation depends on local environmental quality. Cooperators in environmentally rich sites confer greater benefits than those on poor sites. We show that whether heterogeneity promotes or suppresses cooperation is determined primarily by the spatial organization of environmental states. Across arbitrary environmental landscapes, a single quantity, the spatial correlation index (SCI), predicts the fixation probability of cooperators. Under weak selection, segregated environments enhance cooperation, whereas highly intermixed, checkerboard-like landscapes suppress it. Beyond fixation probabilities, environmental organization also controls evolutionary timescales: segregated landscapes generate long-lived metastable coexistence, whereas intermixed landscapes lead to faster but less successful fixation of cooperators. Together, these results provide a unifying description of how spatial environmental heterogeneity shapes the evolution of cooperation and suggest measurable predictors of cooperative success in biological and social settings.",
+   "label": "Quantitative biology",
+   "url": "https://arxiv.org/abs/2604.12546",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "2603.10152",
+   "title": "Shrinkage Regularization for (Non)Linear Serial Dependence Test",
+   "text": "This paper introduces a regularized test of the null hypothesis of the absence of linear and nonlinear serial dependence for high-dimensional non-Gaussian time series. Our approach extends the portmanteau test introduced in Jasiak and Neyazi (2023) to the high-dimensional setting.",
+   "label": "Economics",
+   "url": "https://arxiv.org/abs/2603.10152",
+   "date": "2026-03-10"
+  },
+  {
+   "id": "2605.11827",
+   "title": "COSMIC 1001: Engaging Future Speculation on Space Exploration with Generative AI",
+   "text": "Cosmic 1001 is an interactive installation that transforms space exploration history into a speculative news experience. Participants first browse a news-based archive of major space events, then pose future-oriented questions or specify conditions such as year, celestial body, or mission name. In response, AI generates a future news item including a headline, article, narration, and visual media. These outputs are accumulated in the Future Tunnel, a shared visualization where individual stories form a collective landscape of possible futures. By combining historical space events with science fiction references, the installation explores a space between documentation and imagination, treating the future not as a fixed prediction but as a visible and discussable speculation.",
+   "label": "Computer science",
+   "url": "https://arxiv.org/abs/2605.11827",
+   "date": "2026-05-12"
+  },
+  {
+   "id": "2602.10370",
+   "title": "Towards causal effect estimation with learned instrument representations",
+   "text": "Instrumental variable (IV) methods mitigate bias from unobserved confounding in observational causal inference but rely on the availability of a valid instrument, which can often be difficult or infeasible to identify in practice. In this paper, we propose a representation learning approach that constructs instrumental representations from observed covariates, which could enable IV-based estimation even in the absence of an explicit instrument. Our model (ZNet) achieves this through an architecture that mirrors the structural causal model of IVs; it decomposes the ambient feature space into confounding and instrumental components, and is trained by enforcing it empirical conditions corresponding to the defining properties of valid instruments (i.e., relevance and exclusion restriction). ZNet is compatible with a wide range of downstream two-stage IV estimators of causal effects. Our experiments demonstrate that ZNet (i) can recover ground-truth instruments when they already exist in the ambient feature space and (ii) constructs candidate latent instruments in the embedding space when no explicit IVs are available. However, instrument representations have inherent challenges which warrant caution and further research. This work explores when ZNet might be used as a module for causal inference in general observational settings.",
+   "label": "Statistics",
+   "url": "https://arxiv.org/abs/2602.10370",
+   "date": "2026-02-10"
+  },
+  {
+   "id": "2609.17626",
+   "title": "Structural Complexity of One-Factor Sparse Portfolio Selection: Exact Algorithms, Parameterized Hardness, and Restricted Circuit Lower Bounds",
+   "text": "We study exact-cardinality, equally weighted minimum-variance portfolio selection under a one-factor covariance model supplied in factor form. In the nonnegative homoskedastic regime, selecting the K smallest loadings is optimal. Allowing strictly positive asset-specific idiosyncratic variances makes the decision problem NP-complete even with positive integer loadings and a strictly positive-definite covariance matrix; with identity residual covariance, exactly one negative loading also suffices. We give exact pseudo-polynomial dynamic programs for one factor and fixed factor dimension and prove W[1]-hardness parameterized by K, including the positive-data family. Consequently, a general exact polynomial-time algorithm for Monge's (2017) equally weighted single-factor variance-input formulation would imply P=NP. For a normalized binary factor encoding, we construct a depth-zero projection from modular k-SUM that preserves exact cardinality and positive definiteness. The projection transfers Lin's (2026) fixed-k circuit lower bound under its stated width and quantifier conditions and, independently, yields a parity-based proof that the portfolio language is not in nonuniform AC^0 even with identity residual covariance and polynomially bounded integer coefficients. These are restricted-circuit results: no unrestricted P/poly lower bound and no separation of P from NP is claimed.",
+   "label": "Economics",
+   "url": "https://arxiv.org/abs/2609.17626",
+   "date": "2026-09-15"
+  }
+ ]
+}

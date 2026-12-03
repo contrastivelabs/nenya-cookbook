@@ -1,0 +1,317 @@
+{
+ "what": "Real documents of the test set benchmarks/data/extraction_real/openfda_recalls.jsonl (sha256 12729fbe42447137), copied unchanged. `answer` is the test set's: the value of the public record the document was written from, or null when the document does not state it.",
+ "source": "https://api.fda.gov/{food,drug,device}/enforcement.json",
+ "licence": "openFDA data, CC0 / US federal public domain (https://open.fda.gov/license/)",
+ "kind": "product recall report",
+ "fields": [
+  {
+   "name": "firm_city",
+   "type": "string",
+   "description": "City of the recalling firm"
+  },
+  {
+   "name": "firm_state",
+   "type": "string",
+   "description": "US state of the recalling firm, as written in the report"
+  },
+  {
+   "name": "firm_zip_code",
+   "type": "string",
+   "description": "Five-digit ZIP code of the recalling firm"
+  },
+  {
+   "name": "quantity",
+   "type": "integer",
+   "description": "Number of units recalled, as a number without the unit"
+  },
+  {
+   "name": "fda_classification",
+   "type": "string",
+   "description": "FDA recall classification: Class I, Class II or Class III"
+  }
+ ],
+ "examples": [
+  {
+   "id": "openfda-D-0315-2026",
+   "document": "Product: ESTRADIOL, 37.5 mg, 1 Sterile Pellet, Asteria Health 432 Industrial Ln, Birmingham, AL 35211, NDC: 79559-3037-32.\nCode information: Lot#: 253000125, Exp. 06/09/2026.\nReason for recall: Presence of Foreign substance - potential presence of metal particulate matter\nQuantity: 715 pellets\nDistribution: Nationwide in the USA",
+   "answer": {
+    "firm_city": "Birmingham",
+    "firm_state": "AL",
+    "firm_zip_code": "35211",
+    "quantity": 715,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0315-2026%22",
+   "date": "2026-02-18",
+   "tokens": 96
+  },
+  {
+   "id": "openfda-H-1096-2026",
+   "document": "Product: Spring & Mulberry Mint Leaf Date-Sweetened Chocolate, Net Wt. 2.1 oz. (60g), individually packaged in a teal green cardboard box, UPC 850055470217, Dist. By Spring & Mulberry Raleigh, NC 27606. Wholesale product packed 48 bars (caddied)/56 bars (uncaddied) per case. Retail product sold individually or as a 3-pk, 6-pk, or 12-pk (Amazon only).\nCode information: Product Number SMBARML20001 Batch/Lot 025225 and Use By 02/28/2027 Batch/Lot 025255 and Use By 03/31/2027 Batch/Lot 025272 and Use By 03/31/2027 Batch/Lot 025342 and Use By 06/30/2027 Batch/Lot 025364 and Use By 06/30/2027\nReason for recall: Potential Salmonella contamination\nQuantity: 41,159 individual bars\nDistribution: Nationwide",
+   "answer": {
+    "firm_city": "Raleigh",
+    "firm_state": "NC",
+    "firm_zip_code": "27606",
+    "quantity": 41159,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1096-2026%22",
+   "date": "2026-07-01",
+   "tokens": 217
+  },
+  {
+   "id": "openfda-H-0802-2026",
+   "document": "Product: Liposomal Kids Liquid Multivitamin Drops. Dosage: 3mL Liquid. Packaging: Aluminum bottle. 90 ml. Firm Address: Vitaminally LLC Chandler, AZ 85225\nCode information: Distribution Dates: 06/01/2025-04/08/2026 Lot Number KM0625 Expiry Date 06/2027\nReason for recall: Deviations from current Good Manufacturing Practices (cGMP) that could lead to bacterial pathogen and possible C. Botulinum concerns.\nQuantity: 127 bottles\nDistribution: Products were distributed nationwide and the United States Territory of Puerto Rico.",
+   "answer": {
+    "firm_city": "Chandler",
+    "firm_state": "AZ",
+    "firm_zip_code": "85225",
+    "quantity": 127,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0802-2026%22",
+   "date": "2026-05-27",
+   "tokens": 129
+  }
+ ],
+ "sample": [
+  {
+   "id": "openfda-D-0315-2026",
+   "document": "Product: ESTRADIOL, 37.5 mg, 1 Sterile Pellet, Asteria Health 432 Industrial Ln, Birmingham, AL 35211, NDC: 79559-3037-32.\nCode information: Lot#: 253000125, Exp. 06/09/2026.\nReason for recall: Presence of Foreign substance - potential presence of metal particulate matter\nQuantity: 715 pellets\nDistribution: Nationwide in the USA",
+   "answer": {
+    "firm_city": "Birmingham",
+    "firm_state": "AL",
+    "firm_zip_code": "35211",
+    "quantity": 715,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0315-2026%22",
+   "date": "2026-02-18",
+   "tokens": 96
+  },
+  {
+   "id": "openfda-H-1096-2026",
+   "document": "Product: Spring & Mulberry Mint Leaf Date-Sweetened Chocolate, Net Wt. 2.1 oz. (60g), individually packaged in a teal green cardboard box, UPC 850055470217, Dist. By Spring & Mulberry Raleigh, NC 27606. Wholesale product packed 48 bars (caddied)/56 bars (uncaddied) per case. Retail product sold individually or as a 3-pk, 6-pk, or 12-pk (Amazon only).\nCode information: Product Number SMBARML20001 Batch/Lot 025225 and Use By 02/28/2027 Batch/Lot 025255 and Use By 03/31/2027 Batch/Lot 025272 and Use By 03/31/2027 Batch/Lot 025342 and Use By 06/30/2027 Batch/Lot 025364 and Use By 06/30/2027\nReason for recall: Potential Salmonella contamination\nQuantity: 41,159 individual bars\nDistribution: Nationwide",
+   "answer": {
+    "firm_city": "Raleigh",
+    "firm_state": "NC",
+    "firm_zip_code": "27606",
+    "quantity": 41159,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1096-2026%22",
+   "date": "2026-07-01",
+   "tokens": 217
+  },
+  {
+   "id": "openfda-H-0802-2026",
+   "document": "Product: Liposomal Kids Liquid Multivitamin Drops. Dosage: 3mL Liquid. Packaging: Aluminum bottle. 90 ml. Firm Address: Vitaminally LLC Chandler, AZ 85225\nCode information: Distribution Dates: 06/01/2025-04/08/2026 Lot Number KM0625 Expiry Date 06/2027\nReason for recall: Deviations from current Good Manufacturing Practices (cGMP) that could lead to bacterial pathogen and possible C. Botulinum concerns.\nQuantity: 127 bottles\nDistribution: Products were distributed nationwide and the United States Territory of Puerto Rico.",
+   "answer": {
+    "firm_city": "Chandler",
+    "firm_state": "AZ",
+    "firm_zip_code": "85225",
+    "quantity": 127,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0802-2026%22",
+   "date": "2026-05-27",
+   "tokens": 129
+  },
+  {
+   "id": "openfda-H-0642-2026",
+   "document": "Product: MEI HEONG YUEN WALNUT FLAVOR ROASTED PEANUTS; 9.17 oz (260g); Ingredients: Peanuts, Salt, Liquorice, Sugar, Spices, Sodium Cyclamate, Acesulfame-K, Vanilla, Ethyl Maltol; Shelf Life: 18 Months; Manufacturer: Heshan Mei Heong Yuen Food Pte Ltd; Distributor in USA: Super World Trading Inc 28 Varick Ave. Brooklyn, NY 11237; UPC: 6912449124282\nCode information: MFD:20250717, EXP:20270116, FIRM CODE: 401020\nReason for recall: Products contain cyclamates (banned sweetener)\nQuantity: 595 cases (total)\nDistribution: CO, CT, DE, FL, GA, IL, MA, MD, MI, NY, NC, NJ, OH, OR, PA, TX, UT, VA, WA",
+   "answer": {
+    "firm_city": "Brooklyn",
+    "firm_state": "NY",
+    "firm_zip_code": "11237",
+    "quantity": 595,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0642-2026%22",
+   "date": "2026-04-08",
+   "tokens": 204
+  },
+  {
+   "id": "openfda-H-1262-2026",
+   "document": "Product: Sirna & Sons Produce PEPPER JALAPENO BREAK 1LB, repackaged into 1 lb. plastic bags, Product Number: 55255, Packed by Sirna & Sons Produce 7176 State Route 88, Ravenna, OH 44266, distributed for food service use only\nCode information: Lot Numbers: 60947409, 60991812 Pack Dates: 07/13/26, 07/23/26 Internal Product Number: 00184\nReason for recall: Potential Salmonella Javiana contamination\nQuantity: 249 bags\nDistribution: OH, PA (for food service use only)",
+   "answer": {
+    "firm_city": "Ravenna",
+    "firm_state": "OH",
+    "firm_zip_code": "44266",
+    "quantity": 249,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1262-2026%22",
+   "date": "2026-09-02",
+   "tokens": 136
+  },
+  {
+   "id": "openfda-D-0542-2026",
+   "document": "Product: Gas-X, Simethicone 125 mg/ ANTIGAS, 120 SoftGels, Distributed by: Haleon, Warren, NJ 07059, UPC: 3 00674 35041 9.\nCode information: Lot: KB5Y, Expires: 04/2028; MP4B, Expires: 05/2028; SS4F, Expires: 09/2028.\nReason for recall: Labeling: Not Elsewhere Classified- Incomplete inactive ingredient information on the carton labeling.\nQuantity: 285,330 blister cards\nDistribution: U.S. Nationwide.",
+   "answer": {
+    "firm_city": "Warren",
+    "firm_state": "NJ",
+    "firm_zip_code": "07059",
+    "quantity": 285330,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0542-2026%22",
+   "date": "2026-05-27",
+   "tokens": 128
+  },
+  {
+   "id": "openfda-D-0751-2026",
+   "document": "Product: SEMAGLUTIDE 9mg (4.5 mg/mL), 2 mL Sterile Multi-Dose Vial, Rx Only, For Subcutaneous Injection Only, APOLLO care, 3801 Mojave Ct, Ste 102, Columbia, MO 65202. NDC 71170-822-02\nCode information: Lot: AC-017125, Exp. 8/30/2026; AC-017138, AC-017147, AC-017214, AC-017226, AC-017228, Exp. 12/31/2026.\nReason for recall: Presence of Particulate Matter; identified as a nylon/polyamide and silk/proteinaceous-type material\nQuantity: 24,608 vials.\nDistribution: Nationwide within the U.S",
+   "answer": {
+    "firm_city": "Columbia",
+    "firm_state": "MO",
+    "firm_zip_code": "65202",
+    "quantity": 24608,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0751-2026%22",
+   "date": "2026-08-19",
+   "tokens": 168
+  },
+  {
+   "id": "openfda-H-1277-2026",
+   "document": "Product: Byron White FORMULAS A-P Herbal Supplement 1.0 fl. oz./30 mL May Contain Nuts (Juglans nigra hull) Byron White Formulas Inc. 3315 Chanate Rd. Suite 1C Santa Rosa, CA 95404\nCode information: Lot Code Format = MMD,DYY: 120,623. 031,824. 070,324. 100,224. 041,425. 101,625.\nReason for recall: Label does not declare walnuts in English\nQuantity: 3,486 units\nDistribution: Domestic: AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MT, NC, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV, WY. Foreign: Canada, Switzerland, Colombia, Germany, Spain, United Kingdom, Japan, Norway, New Zealand, Saudi Arabia.",
+   "answer": {
+    "firm_city": "Santa Rosa",
+    "firm_state": "CA",
+    "firm_zip_code": "95404",
+    "quantity": 3486,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1277-2026%22",
+   "date": "2026-09-02",
+   "tokens": 253
+  },
+  {
+   "id": "openfda-D-0160-2027",
+   "document": "Product: Tychasis Coats Aloe Creme (Allantoin 0.5%), packaged in a) 4oz (NDC 70211-703-04), and b)16 oz (NDC 70211-703-16) jars, Manufactured for: Tychasis Corporation, Dallas, TX 75227.\nCode information: Lot #: a)0002011787,0001932354, Exp. Date Apr-30-2027; b) 0002049590, Exp. Date Apr-30-2027\nReason for recall: Failed Stability Specifications: OOS stability results included viscosity and appearance results that did not align with the established specifications.\nQuantity: 12,028 jars\nDistribution: TX only",
+   "answer": {
+    "firm_city": "Dallas",
+    "firm_state": "TX",
+    "firm_zip_code": "75227",
+    "quantity": 12028,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0160-2027%22",
+   "date": "2026-11-11",
+   "tokens": 155
+  },
+  {
+   "id": "openfda-H-0536-2026",
+   "document": "Product: Valley Springs Steamed Distilled Water. 1 Gal Net, 128 Fl. Oz. UPC 0 31193-00601 2. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901.\nCode information: All Codes\nReason for recall: Water was bottled under insanitary conditions.\nQuantity: 263,440 units\nDistribution: IL, WI",
+   "answer": {
+    "firm_city": "Portage",
+    "firm_state": "WI",
+    "firm_zip_code": "53901",
+    "quantity": 263440,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0536-2026%22",
+   "date": "2026-03-04",
+   "tokens": 84
+  },
+  {
+   "id": "openfda-H-1104-2026",
+   "document": "Product: Spring & Mulberry Sea Salt Date-Sweetened Chocolate, Net Wt. 2.1 oz. (60g), individually packaged in a grey box, UPC 850055470071, Dist. By Spring & Mulberry Raleigh, NC 27606. Wholesale product packed 48 bars (caddied)/56 bars (uncaddied) per case. Retail product sold individually or as a 3-pk, 6-pk, or 12-pk (Amazon only).\nCode information: Product Number SMBARSS20001 Batch/Lot 026013 and Use By 07/31/2027 Batch/Lot 026014 and Use By 07/31/2027\nReason for recall: Potential Salmonella contamination\nQuantity: 9,932 individual bars\nDistribution: Nationwide",
+   "answer": {
+    "firm_city": "Raleigh",
+    "firm_state": "NC",
+    "firm_zip_code": "27606",
+    "quantity": 9932,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1104-2026%22",
+   "date": "2026-07-01",
+   "tokens": 167
+  },
+  {
+   "id": "openfda-H-0804-2026",
+   "document": "Product: Liposomal Prenatal+Postnatal Liquid Multivitamin Drops - Iron Free. Dosage: 3mL Liquid. Packaging: Aluminum bottle. 90 ml. Firm Address: Vitaminally LLC Chandler, AZ 85225\nCode information: Distribution Dates: 09/01/2024-04/08/2026 Lot Number PN0824 Expiry Date 08/2026\nReason for recall: Deviations from current Good Manufacturing Practices (cGMP) that could lead to bacterial pathogen and possible C. Botulinum concerns.\nQuantity: 25 bottles\nDistribution: Products were distributed nationwide and the United States Territory of Puerto Rico.",
+   "answer": {
+    "firm_city": "Chandler",
+    "firm_state": "AZ",
+    "firm_zip_code": "85225",
+    "quantity": 25,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0804-2026%22",
+   "date": "2026-05-27",
+   "tokens": 137
+  },
+  {
+   "id": "openfda-D-0795-2026",
+   "document": "Product: Atropine Sulfate injection, USP, 1 mg/mL, For intravenous Use, Sterile, packaged in a) 1 mL Single-Dose Vial (NDC 0517-1001-01), and b) 25x1 mL Single-Dose Vial (NDC 0517-1001-25), Rx only, AMERICAN REGENT INC., SHIRLEY, NY 11967.\nCode information: Lot #: 24353, Exp. Date: 9/30/2026.\nReason for recall: Presence of Particulate Matter: Product contaminated with particulate matter identified as hair, glass and/or paraformaldehyde\nQuantity: 89,775 vials\nDistribution: Nationwide within the U.S",
+   "answer": {
+    "firm_city": "SHIRLEY",
+    "firm_state": "NY",
+    "firm_zip_code": "11967",
+    "quantity": 89775,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0795-2026%22",
+   "date": "2026-08-26",
+   "tokens": 159
+  },
+  {
+   "id": "openfda-D-0306-2026",
+   "document": "Product: Doxazosin Tablets, USP, 4 mg, 1000 tablets per bottle, Rx only, distributed by Unichem Pharmaceuticals (USA), Inc., 1 Tower Center Boulevard, Suite 2200, East Brunswick, NJ 08816 USA, manufactured by Unichem Laboratories Limited, Plot Number 15 to 18, Pilerne Industrial Estate, Pilerne, Bardez, Goa (India) 403511, NDC 29300-353-10.\nCode information: Lot # GDSH25006, Exp Date: 08/2027\nReason for recall: Tablets/Capsules Imprinted with Wrong ID\nQuantity: 60,000 tablets\nDistribution: Nationwide",
+   "answer": {
+    "firm_city": "East Brunswick",
+    "firm_state": "NJ",
+    "firm_zip_code": "08816",
+    "quantity": 60000,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0306-2026%22",
+   "date": "2026-02-18",
+   "tokens": 149
+  },
+  {
+   "id": "openfda-H-0535-2026",
+   "document": "Product: Valley Springs 100% Natural Bottled Water. Fluoride Added. 1 Gal Net, 128 Fl. Oz. UPC 0 31193-01301 0. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901.\nCode information: All Codes\nReason for recall: Water was bottled under insanitary conditions.\nQuantity: 7,840 units\nDistribution: IL, WI",
+   "answer": {
+    "firm_city": "Portage",
+    "firm_state": "WI",
+    "firm_zip_code": "53901",
+    "quantity": 7840,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0535-2026%22",
+   "date": "2026-03-04",
+   "tokens": 91
+  },
+  {
+   "id": "openfda-H-0611-2026",
+   "document": "Product: Pepsin 1:10,000 Powder, 10 kg, Item #FTI-G0193-00, American Laboratories 5036 South 33rd Street, Omaha, Nebraska 68107. Packed in double poly-lined cardboard drums or boxes.\nCode information: Manufacturing code: 005 Lot Code: 00560021 Reevaluation date: January 19, 2029\nReason for recall: Potential Salmonella contamination.\nQuantity: 370 kg\nDistribution: 11 direct wholesale accounts located in AZ, CA, FL, MO, NM, OH, SC, UT, WI. 1 direct wholesale account located in Australia.",
+   "answer": {
+    "firm_city": "Omaha",
+    "firm_state": "Nebraska",
+    "firm_zip_code": "68107",
+    "quantity": 370,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0611-2026%22",
+   "date": "2026-04-01",
+   "tokens": 134
+  },
+  {
+   "id": "openfda-H-1237-2026",
+   "document": "Product: KC Everyday Mac & Cheese, 3lb x 6. Item # 20609055. 6 - 3 lb pouches, Net Wt: 18 lb. (8.16Kg). Fully Cooked. Keep Frozen. Distributed By: Kerry Inc, Beloit, WI 53511.\nCode information: Lot Numbers: 0011849964, 0011988192, 0012085206.\nReason for recall: Undeclared allergen (egg)\nQuantity: 6970 Cases\nDistribution: IA, IL, OK, SD, TX",
+   "answer": {
+    "firm_city": "Beloit",
+    "firm_state": "WI",
+    "firm_zip_code": "53511",
+    "quantity": 6970,
+    "fda_classification": null
+   },
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1237-2026%22",
+   "date": "2026-08-12",
+   "tokens": 121
+  }
+ ]
+}

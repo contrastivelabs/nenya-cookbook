@@ -1,0 +1,475 @@
+{
+ "what": "Real rows of the test set benchmarks/data/classification_real/massive_intent.jsonl (sha256 868a66bd0f1277d7), copied unchanged.",
+ "source": "MASSIVE 1.1 (Amazon; FitzGerald et al. 2022), en-US test split",
+ "licence": "CC-BY-4.0",
+ "label_source": "human-annotated intents (SLURP / MASSIVE annotators)",
+ "window": "the whole en-US test split (2,974)",
+ "question": "Which intent does this voice-assistant command express?",
+ "heading": "Command",
+ "second_heading": null,
+ "labels": [
+  "add calendar event or reminder",
+  "ask date or time",
+  "check calendar",
+  "check email",
+  "check weather",
+  "chit-chat or odd request",
+  "factual question",
+  "find recipe",
+  "get news",
+  "play music",
+  "post on social media",
+  "send email"
+ ],
+ "descriptions": null,
+ "examples": [
+  {
+   "id": "3546",
+   "text": "i would like to hear jazz music",
+   "label": "play music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3546)"
+  },
+  {
+   "id": "10023",
+   "text": "what do i need to make lamb pathia",
+   "label": "find recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10023)"
+  },
+  {
+   "id": "360",
+   "text": "what is the current time",
+   "label": "ask date or time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 360)"
+  },
+  {
+   "id": "2545",
+   "text": "how is the weather",
+   "label": "check weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2545)"
+  },
+  {
+   "id": "14440",
+   "text": "what is the capital of mexico",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14440)"
+  },
+  {
+   "id": "16089",
+   "text": "have i received new emails in the last ten minutes",
+   "label": "check email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16089)"
+  }
+ ],
+ "review": [
+  {
+   "id": "13636",
+   "text": "what is arnold schwarzenegger's birthday",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13636)"
+  },
+  {
+   "id": "14033",
+   "text": "tell me when obama was born",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14033)"
+  }
+ ],
+ "sample": [
+  {
+   "id": "3546",
+   "text": "i would like to hear jazz music",
+   "label": "play music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3546)"
+  },
+  {
+   "id": "17052",
+   "text": "search nandy",
+   "label": "check email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 17052)"
+  },
+  {
+   "id": "10023",
+   "text": "what do i need to make lamb pathia",
+   "label": "find recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10023)"
+  },
+  {
+   "id": "360",
+   "text": "what is the current time",
+   "label": "ask date or time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 360)"
+  },
+  {
+   "id": "4119",
+   "text": "i want to know everything that breaks about the dam breaking in california",
+   "label": "get news",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 4119)"
+  },
+  {
+   "id": "14033",
+   "text": "tell me when obama was born",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14033)"
+  },
+  {
+   "id": "13636",
+   "text": "what is arnold schwarzenegger's birthday",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13636)"
+  },
+  {
+   "id": "9966",
+   "text": "what's the easiest way to cook pasta",
+   "label": "find recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 9966)"
+  },
+  {
+   "id": "6785",
+   "text": "what is my next reminder",
+   "label": "check calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6785)"
+  },
+  {
+   "id": "2545",
+   "text": "how is the weather",
+   "label": "check weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2545)"
+  },
+  {
+   "id": "14440",
+   "text": "what is the capital of mexico",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14440)"
+  },
+  {
+   "id": "16089",
+   "text": "have i received new emails in the last ten minutes",
+   "label": "check email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16089)"
+  },
+  {
+   "id": "7100",
+   "text": "remind me the day before my car is due",
+   "label": "add calendar event or reminder",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7100)"
+  },
+  {
+   "id": "15275",
+   "text": "post i am happy to facebook",
+   "label": "post on social media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15275)"
+  },
+  {
+   "id": "15647",
+   "text": "tweet complaint to at",
+   "label": "post on social media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15647)"
+  },
+  {
+   "id": "9918",
+   "text": "how do i make a pizza",
+   "label": "find recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 9918)"
+  },
+  {
+   "id": "3214",
+   "text": "what is the current state of the investigation into trump's ties with russia",
+   "label": "get news",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3214)"
+  },
+  {
+   "id": "2605",
+   "text": "play my favorite music now",
+   "label": "play music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2605)"
+  },
+  {
+   "id": "6596",
+   "text": "when i came back from this place",
+   "label": "chit-chat or odd request",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6596)"
+  },
+  {
+   "id": "6663",
+   "text": "vacation spots",
+   "label": "chit-chat or odd request",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6663)"
+  },
+  {
+   "id": "12951",
+   "text": "what is the highest building in the world",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 12951)"
+  },
+  {
+   "id": "14545",
+   "text": "tell me about india location",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14545)"
+  },
+  {
+   "id": "13854",
+   "text": "when did elvis die",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13854)"
+  },
+  {
+   "id": "16248",
+   "text": "please check my mail",
+   "label": "check email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16248)"
+  },
+  {
+   "id": "2824",
+   "text": "what day is december thirteenth",
+   "label": "ask date or time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2824)"
+  },
+  {
+   "id": "8466",
+   "text": "i have a nine am meeting on wednesday send me a reminder",
+   "label": "add calendar event or reminder",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 8466)"
+  },
+  {
+   "id": "7693",
+   "text": "do i have anything planned for the twenty first",
+   "label": "check calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7693)"
+  },
+  {
+   "id": "8320",
+   "text": "i need to know more about the parade this weekend",
+   "label": "chit-chat or odd request",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 8320)"
+  },
+  {
+   "id": "1513",
+   "text": "what's the temperature outside",
+   "label": "check weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 1513)"
+  },
+  {
+   "id": "15587",
+   "text": "open gallery post picture name",
+   "label": "post on social media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15587)"
+  },
+  {
+   "id": "6370",
+   "text": "what's my upcoming week look like",
+   "label": "check calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6370)"
+  },
+  {
+   "id": "3586",
+   "text": "what is the weather in beijing",
+   "label": "check weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3586)"
+  },
+  {
+   "id": "15845",
+   "text": "how its come to us",
+   "label": "send email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15845)"
+  },
+  {
+   "id": "16401",
+   "text": "text an email to donna hey what are you doing today",
+   "label": "send email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16401)"
+  },
+  {
+   "id": "9156",
+   "text": "remind",
+   "label": "add calendar event or reminder",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 9156)"
+  },
+  {
+   "id": "15933",
+   "text": "what new emails do i have",
+   "label": "check email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15933)"
+  },
+  {
+   "id": "7971",
+   "text": "set a reminder for two days prior of the event",
+   "label": "add calendar event or reminder",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7971)"
+  },
+  {
+   "id": "7397",
+   "text": "is there any events planned for the next three months",
+   "label": "check calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7397)"
+  },
+  {
+   "id": "14967",
+   "text": "how do i figure women out",
+   "label": "chit-chat or odd request",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14967)"
+  },
+  {
+   "id": "13188",
+   "text": "tell me how are the results of assembly elections in delhi going to come out",
+   "label": "get news",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13188)"
+  },
+  {
+   "id": "16145",
+   "text": "show me the most recent emails",
+   "label": "check email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16145)"
+  },
+  {
+   "id": "16385",
+   "text": "please read new emails",
+   "label": "check email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16385)"
+  },
+  {
+   "id": "9923",
+   "text": "how long should i boil an egg",
+   "label": "find recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 9923)"
+  },
+  {
+   "id": "279",
+   "text": "what is today's forecast for berlin",
+   "label": "check weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 279)"
+  },
+  {
+   "id": "5721",
+   "text": "show me tomorrows weather in this area",
+   "label": "check weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 5721)"
+  },
+  {
+   "id": "614",
+   "text": "start playlist",
+   "label": "play music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 614)"
+  },
+  {
+   "id": "7718",
+   "text": "hey send a meeting invite to mr. ross for this friday's meeting and block my calendar for friday afternoon",
+   "label": "add calendar event or reminder",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7718)"
+  },
+  {
+   "id": "3507",
+   "text": "is there snow in the forecast",
+   "label": "check weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3507)"
+  },
+  {
+   "id": "6438",
+   "text": "today i searched all over for my phone and couldn't find it",
+   "label": "chit-chat or odd request",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6438)"
+  },
+  {
+   "id": "8730",
+   "text": "please set a reminder in my calendar for my meeting on march twenty five",
+   "label": "add calendar event or reminder",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 8730)"
+  },
+  {
+   "id": "15721",
+   "text": "tweet a disgusted face about mcdonalds",
+   "label": "post on social media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15721)"
+  },
+  {
+   "id": "4477",
+   "text": "play song next",
+   "label": "play music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 4477)"
+  },
+  {
+   "id": "8767",
+   "text": "is jessica's birthday on april twelfth",
+   "label": "check calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 8767)"
+  },
+  {
+   "id": "10217",
+   "text": "find the recipe for sambar in cookingforu application",
+   "label": "find recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10217)"
+  },
+  {
+   "id": "7879",
+   "text": "what are my next three events",
+   "label": "check calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7879)"
+  },
+  {
+   "id": "3995",
+   "text": "olly what day of the week is halloween",
+   "label": "ask date or time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3995)"
+  },
+  {
+   "id": "10072",
+   "text": "baking times for chicken in the oven",
+   "label": "find recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10072)"
+  },
+  {
+   "id": "13616",
+   "text": "where do most celebrities hang out",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13616)"
+  },
+  {
+   "id": "16593",
+   "text": "that last email needs to be answer a. s. a. p.",
+   "label": "send email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16593)"
+  },
+  {
+   "id": "13297",
+   "text": "who is celebrity",
+   "label": "factual question",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13297)"
+  }
+ ],
+ "skills": [
+  "add calendar event or reminder",
+  "ask date or time",
+  "check calendar",
+  "check email",
+  "check weather",
+  "get news",
+  "play music",
+  "send email"
+ ],
+ "unknown": [
+  {
+   "id": "3546",
+   "text": "i would like to hear jazz music",
+   "label": "play music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3546)"
+  },
+  {
+   "id": "360",
+   "text": "what is the current time",
+   "label": "ask date or time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 360)"
+  },
+  {
+   "id": "15721",
+   "text": "tweet a disgusted face about mcdonalds",
+   "label": "post on social media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15721)"
+  },
+  {
+   "id": "10217",
+   "text": "find the recipe for sambar in cookingforu application",
+   "label": "find recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10217)"
+  }
+ ]
+}

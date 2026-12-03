@@ -1,0 +1,1044 @@
+{
+ "slug": "extract-complaint-details",
+ "built": "2026-12-02T20:45:18Z",
+ "seconds": 7.6,
+ "recipe_sha": "17494cee545b4b44",
+ "data_sha": "1f73ce076bfeaf3e",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 30,
+ "prompt_tokens": 9310,
+ "completion_tokens": 1183,
+ "seconds_per_request": 0.252,
+ "checks": [
+  {
+   "what": "the first complaint's record is the form's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "check it prints 'right' for every field",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the three records are the forms'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "is every value in the text: the count and the complaints printed are the records' ([])",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "measure it: the numbers printed are the records' (24 of 26 complete; {'make': 26, 'model': 24, 'model_year': 26, 'mileage': 26, 'repair_cost_usd': 26})",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "the data": "- make (string): Vehicle make (brand)\n- model (string): Vehicle model name, without the make\n- model_year (integer): Vehicle model year\n- mileage (integer): Odometer reading in miles when the problem happened\n- repair_cost_usd (number): Cost of the repair in US dollars",
+  "the request": "The contact owns a 2024 Jeep Wrangler 4XE. The contact received notification of NHTSA Campaign\nNumber: 25V766000 (Engine); however, the part to do the recall repair was unavailable. The contact\nstated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The\ncontact stated that while driving at highway speeds, the vehicle was unstable. The were an\nabnormally loud sound coming from the engine while driving. The failure was more noticeable while\ndriving in EV Mode. The contact stated that the vehicle had been removed from the Manufacturer's\nwebsite for sale and that there were lawsuits involving the vehicle. The dealer was contacted and\nconfirmed that there was no fix available. The manufacturer was made aware of the issue and opened a\ncase. The manufacturer referred the contact to the NHTSA Hotline to report the failure. The failure\nmileage was 14,317.\n\n{\n  \"make\": \"Jeep\",\n  \"model\": \"Wrangler 4XE\",\n  \"model_year\": 2024,\n  \"mileage\": 14317,\n  \"repair_cost_usd\": null\n}",
+  "check it": "make             'Jeep'          right\nmodel            'Wrangler 4XE'  right\nmodel_year       2024            right\nmileage          14317           right\nrepair_cost_usd  None            right",
+  "three complaints": "{\"make\": \"Jeep\", \"model\": \"Wrangler 4XE\", \"model_year\": 2024, \"mileage\": 14317, \"repair_cost_usd\": null}\n{\"make\": \"Ram\", \"model\": \"2500\", \"model_year\": 2018, \"mileage\": 150000, \"repair_cost_usd\": null}\n{\"make\": \"Jeep\", \"model\": \"Cherokee\", \"model_year\": 2018, \"mileage\": 110000, \"repair_cost_usd\": null}",
+  "is every value in the text?": "26 of 26 records have every value in the text",
+  "measure it": "24 of 26 complaints with every field right\nmake             26 of 26\nmodel            24 of 26\nmodel_year       26 of 26\nmileage          26 of 26\nrepair_cost_usd  26 of 26"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.336,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Jeep\", \"model\": \"Wrangler 4XE\", \"model_year\": 2024, \"mileage\": 14317, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 336,
+    "total_tokens": 378
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"make\": \"Jeep\", \"model\": \"Wrangler 4XE\", \"model_year\": 2024, \"mileage\": 14317, \"repair_cost_usd\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 42,
+     "prompt_tokens": 336,
+     "total_tokens": 378
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from vehicle safety complaints. For each document the user sends, give these fields.\n\nFields:\n- make (string): Vehicle make (brand)\n- model (string): Vehicle model name, without the make\n- model_year (integer): Vehicle model year\n- mileage (integer): Odometer reading in miles when the problem happened\n- repair_cost_usd (number): Cost of the repair in US dollars\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "The contact owns a 2024 Jeep Wrangler 4XE. The contact received notification of NHTSA Campaign Number: 25V766000 (Engine); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while driving at highway speeds, the vehicle was unstable. The were an abnormally loud sound coming from the engine while driving. The failure was more noticeable while driving in EV Mode. The contact stated that the vehicle had been removed from the Manufacturer's website for sale and that there were lawsuits involving the vehicle. The dealer was contacted and confirmed that there was no fix available. The manufacturer was made aware of the issue and opened a case. The manufacturer referred the contact to the NHTSA Hotline to report the failure. The failure mileage was 14,317."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "make": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "model_year": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "mileage": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "repair_cost_usd": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "make",
+        "model",
+        "model_year",
+        "mileage",
+        "repair_cost_usd"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "f78af19a825fae61",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three complaints",
+   "seconds": 0.267,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Jeep\", \"model\": \"Wrangler 4XE\", \"model_year\": 2024, \"mileage\": 14317, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 336,
+    "total_tokens": 378
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"make\": \"Jeep\", \"model\": \"Wrangler 4XE\", \"model_year\": 2024, \"mileage\": 14317, \"repair_cost_usd\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 42,
+     "prompt_tokens": 336,
+     "total_tokens": 378
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from vehicle safety complaints. For each document the user sends, give these fields.\n\nFields:\n- make (string): Vehicle make (brand)\n- model (string): Vehicle model name, without the make\n- model_year (integer): Vehicle model year\n- mileage (integer): Odometer reading in miles when the problem happened\n- repair_cost_usd (number): Cost of the repair in US dollars\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "The contact owns a 2024 Jeep Wrangler 4XE. The contact received notification of NHTSA Campaign Number: 25V766000 (Engine); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while driving at highway speeds, the vehicle was unstable. The were an abnormally loud sound coming from the engine while driving. The failure was more noticeable while driving in EV Mode. The contact stated that the vehicle had been removed from the Manufacturer's website for sale and that there were lawsuits involving the vehicle. The dealer was contacted and confirmed that there was no fix available. The manufacturer was made aware of the issue and opened a case. The manufacturer referred the contact to the NHTSA Hotline to report the failure. The failure mileage was 14,317."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "make": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "model_year": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "mileage": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "repair_cost_usd": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "make",
+        "model",
+        "model_year",
+        "mileage",
+        "repair_cost_usd"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "f78af19a825fae61",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three complaints",
+   "seconds": 0.237,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Ram\", \"model\": \"2500\", \"model_year\": 2018, \"mileage\": 150000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 303,
+    "total_tokens": 341
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "ff40f411f0d67e83",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three complaints",
+   "seconds": 0.263,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Jeep\", \"model\": \"Cherokee\", \"model_year\": 2018, \"mileage\": 110000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 298,
+    "total_tokens": 337
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "9f46a353f409b9ae",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.263,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Jeep\", \"model\": \"Wrangler 4XE\", \"model_year\": 2024, \"mileage\": 14317, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 336,
+    "total_tokens": 378
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"make\": \"Jeep\", \"model\": \"Wrangler 4XE\", \"model_year\": 2024, \"mileage\": 14317, \"repair_cost_usd\": null}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 42,
+     "prompt_tokens": 336,
+     "total_tokens": 378
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from vehicle safety complaints. For each document the user sends, give these fields.\n\nFields:\n- make (string): Vehicle make (brand)\n- model (string): Vehicle model name, without the make\n- model_year (integer): Vehicle model year\n- mileage (integer): Odometer reading in miles when the problem happened\n- repair_cost_usd (number): Cost of the repair in US dollars\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "The contact owns a 2024 Jeep Wrangler 4XE. The contact received notification of NHTSA Campaign Number: 25V766000 (Engine); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while driving at highway speeds, the vehicle was unstable. The were an abnormally loud sound coming from the engine while driving. The failure was more noticeable while driving in EV Mode. The contact stated that the vehicle had been removed from the Manufacturer's website for sale and that there were lawsuits involving the vehicle. The dealer was contacted and confirmed that there was no fix available. The manufacturer was made aware of the issue and opened a case. The manufacturer referred the contact to the NHTSA Hotline to report the failure. The failure mileage was 14,317."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "make": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "model_year": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "mileage": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "repair_cost_usd": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "make",
+        "model",
+        "model_year",
+        "mileage",
+        "repair_cost_usd"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "f78af19a825fae61",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.241,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Ram\", \"model\": \"2500\", \"model_year\": 2018, \"mileage\": 150000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 303,
+    "total_tokens": 341
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "ff40f411f0d67e83",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.239,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Jeep\", \"model\": \"Cherokee\", \"model_year\": 2018, \"mileage\": 110000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 298,
+    "total_tokens": 337
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "9f46a353f409b9ae",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.248,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Dodge\", \"model\": \"Ram 1500\", \"model_year\": 2012, \"mileage\": 165353, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 290,
+    "total_tokens": 331
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "51358f8a679cf507",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.236,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Honda\", \"model\": \"Pilot\", \"model_year\": 2021, \"mileage\": 75670, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 290,
+    "total_tokens": 328
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "660dce9c42f0938f",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.247,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Nissan\", \"model\": \"Ariya\", \"model_year\": 2023, \"mileage\": 21000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 286,
+    "total_tokens": 326
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "48b52032cf6380d4",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.249,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Yamaha\", \"model\": \"XMAX 300\", \"model_year\": 2021, \"mileage\": 2900, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 335,
+    "total_tokens": 376
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "dda64532f5807747",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.24,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Kia\", \"model\": \"Sportage\", \"model_year\": 2025, \"mileage\": 39753, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 254,
+    "total_tokens": 293
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "291492e3418e23e4",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.242,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Chrysler\", \"model\": \"Pacifica\", \"model_year\": 2017, \"mileage\": 123630, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 263,
+    "total_tokens": 303
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "1c2f18a02994f48e",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.239,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Honda\", \"model\": \"Civic\", \"model_year\": 2016, \"mileage\": 1000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 245,
+    "total_tokens": 283
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "b4eb71f670a97f31",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.255,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Ford\", \"model\": \"Expedition\", \"model_year\": 2019, \"mileage\": 128270, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 293,
+    "total_tokens": 332
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "8d69ccd79fba56fd",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.27,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Ram\", \"model\": \"Promaster 3500\", \"model_year\": 2021, \"mileage\": 59000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 300,
+    "total_tokens": 341
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "666315cb203a9005",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.242,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Ford\", \"model\": \"F-150\", \"model_year\": 2022, \"mileage\": 30000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 307,
+    "total_tokens": 346
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "f14486186f93e6cf",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.273,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Hyundai\", \"model\": \"Ioniq 6\", \"model_year\": 2025, \"mileage\": 6112, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 326,
+    "total_tokens": 368
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "8f696aeb5bb48575",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.243,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Hyundai\", \"model\": \"Palisade\", \"model_year\": 2025, \"mileage\": 13500, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 318,
+    "total_tokens": 358
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "99b651d9b3fc46a4",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.241,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Kia\", \"model\": \"Soul\", \"model_year\": 2015, \"mileage\": 200900, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 334,
+    "total_tokens": 373
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "4e3a07ab10ea7fee",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.247,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"BMW\", \"model\": \"X3\", \"model_year\": 2024, \"mileage\": 24000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 438,
+    "total_tokens": 476
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "08de602a14c986b0",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.273,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Dodge\", \"model\": \"Dart\", \"model_year\": 2013, \"mileage\": 150000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 450,
+    "total_tokens": 489
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "285a8a448461e332",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.238,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Honda\", \"model\": \"Pilot\", \"model_year\": 2017, \"mileage\": 120000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 350,
+    "total_tokens": 388
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "90a6aa03a33ed14c",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.244,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Honda\", \"model\": \"CR-V\", \"model_year\": 2010, \"mileage\": 192000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 267,
+    "total_tokens": 305
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "c5aa98e1416c733d",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.243,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Honda\", \"model\": \"Accord\", \"model_year\": 2018, \"mileage\": 150000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 260,
+    "total_tokens": 298
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "c4b7bf74df4222f0",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.241,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Ram\", \"model\": \"1500\", \"model_year\": 2021, \"mileage\": 40000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 278,
+    "total_tokens": 316
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "11ef9ae3dc8287bc",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.242,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Nissan\", \"model\": \"Rogue\", \"model_year\": 2018, \"mileage\": 82000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 258,
+    "total_tokens": 297
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "6d51117e323fbe3e",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.245,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Jeep\", \"model\": \"Cherokee\", \"model_year\": 2015, \"mileage\": 144233, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 303,
+    "total_tokens": 342
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "f51de99976e5a003",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.256,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Volvo\", \"model\": \"V60CC\", \"model_year\": 2023, \"mileage\": 48000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 281,
+    "total_tokens": 321
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "d233d72f8ea1128b",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "is every value in the text?",
+   "seconds": 0.251,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"make\": \"Ford\", \"model\": \"F-150\", \"model_year\": 2017, \"mileage\": 185000, \"repair_cost_usd\": null}",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 374,
+    "total_tokens": 413
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "cc239ea8e3f70292",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

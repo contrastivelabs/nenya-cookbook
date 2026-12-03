@@ -1,0 +1,1562 @@
+{
+ "slug": "extract-accident-reports",
+ "source": "ntsb",
+ "kind": "aviation accident report",
+ "fields": [
+  {
+   "name": "event_date",
+   "type": "string",
+   "description": "Date of the accident, YYYY-MM-DD"
+  },
+  {
+   "name": "city",
+   "type": "string",
+   "description": "City or place nearest to the accident site"
+  },
+  {
+   "name": "state",
+   "type": "string",
+   "description": "US state of the accident site, as written in the report"
+  },
+  {
+   "name": "registration",
+   "type": "string",
+   "description": "Aircraft registration number"
+  },
+  {
+   "name": "aircraft_make",
+   "type": "string",
+   "description": "Aircraft manufacturer (make)"
+  },
+  {
+   "name": "aircraft_model",
+   "type": "string",
+   "description": "Aircraft model designation"
+  },
+  {
+   "name": "cfr_part",
+   "type": "integer",
+   "description": "Title 14 CFR part the flight was operated under, as a number"
+  }
+ ],
+ "measured": "2026-12-02T20:44:12Z",
+ "without": {
+  "field_left_out": "aircraft_make",
+  "fields": [
+   "event_date",
+   "city",
+   "state",
+   "registration",
+   "aircraft_model",
+   "cfr_part"
+  ],
+  "by_field": {
+   "event_date": 27,
+   "city": 27,
+   "state": 27,
+   "registration": 27,
+   "aircraft_model": 1,
+   "cfr_part": 27
+  },
+  "documents_all_right": 1,
+  "answers": [
+   {
+    "id": "ntsb-WPR26FA202",
+    "record": {
+     "event_date": "2026-05-31",
+     "city": "Columbus",
+     "state": "Mississippi",
+     "registration": "N1277P",
+     "aircraft_model": "Pipistrel D O O Sinus 912",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-ERA26LA216",
+    "record": {
+     "event_date": "2026-05-23",
+     "city": "Doerun",
+     "state": "Georgia",
+     "registration": "N8288G",
+     "aircraft_model": "Cessna A188B",
+     "cfr_part": 137
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26LA270",
+    "record": {
+     "event_date": "2026-07-21",
+     "city": "Malad City",
+     "state": "Idaho",
+     "registration": "N8624B",
+     "aircraft_model": "Enstrom F-28F",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-ANC26FA091",
+    "record": {
+     "event_date": "2026-08-26",
+     "city": "Seldovia",
+     "state": "Alaska",
+     "registration": "N9485P",
+     "aircraft_model": "Piper PA-24-260",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN26LA276",
+    "record": {
+     "event_date": "2026-08-02",
+     "city": "Bennett",
+     "state": "Iowa",
+     "registration": "N26KL",
+     "aircraft_model": "Robinson Helicopter Company R44 II",
+     "cfr_part": 137
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN27LA010",
+    "record": {
+     "event_date": "2026-10-08",
+     "city": "Anderson",
+     "state": "Indiana",
+     "registration": "N9068V",
+     "aircraft_model": "Mooney M20F",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN27LA022",
+    "record": {
+     "event_date": "2026-10-19",
+     "city": "Springfield",
+     "state": "Missouri",
+     "registration": "N117RF",
+     "aircraft_model": "Consolidated Aeronautics Inc., Lake LA-4-200",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26FA294",
+    "record": {
+     "event_date": "2026-08-07",
+     "city": "Provo",
+     "state": "Utah",
+     "registration": "N1842E",
+     "aircraft_model": "Textron Aviation Inc. 172S",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN26LA251",
+    "record": {
+     "event_date": "2026-07-10",
+     "city": "Grand Junction",
+     "state": "Colorado",
+     "registration": "N812MM",
+     "aircraft_model": "RV-12",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": true,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-ERA26LA316",
+    "record": {
+     "event_date": "2026-08-27",
+     "city": "New Smyrna Beach",
+     "state": "Florida",
+     "registration": "N2368P",
+     "aircraft_model": "Piper PA-18A 150",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN27LA013",
+    "record": {
+     "event_date": "2026-10-12",
+     "city": "Abita Springs",
+     "state": "Louisiana",
+     "registration": "N9859W",
+     "aircraft_model": "Piper PA-28-140",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26FA217",
+    "record": {
+     "event_date": "2026-06-12",
+     "city": "Hillsboro",
+     "state": "Oregon",
+     "registration": "N10CF",
+     "aircraft_model": "Lancair 235",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26FA262",
+    "record": {
+     "event_date": "2026-07-16",
+     "city": "Yuba City",
+     "state": "California",
+     "registration": "N98GB",
+     "aircraft_model": "Vans RV-4",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN26LA202",
+    "record": {
+     "event_date": "2026-05-22",
+     "city": "Comanche",
+     "state": "Texas",
+     "registration": "N4556Q",
+     "aircraft_model": "Piper PA-32R-300",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26FA233",
+    "record": {
+     "event_date": "2026-06-24",
+     "city": "Pasco",
+     "state": "Washington",
+     "registration": "N3877V",
+     "aircraft_model": "Cessna 195",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-ERA26FA317",
+    "record": {
+     "event_date": "2026-08-30",
+     "city": "Ithaca",
+     "state": "New York",
+     "registration": "N6185V",
+     "aircraft_model": "Consolidated Aeronautics Inc., Lake LA-4-200",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26LA334",
+    "record": {
+     "event_date": "2026-09-08",
+     "city": "Roswell",
+     "state": "New Mexico",
+     "registration": "N393JW",
+     "aircraft_model": "Beech 200",
+     "cfr_part": 135
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26LA347",
+    "record": {
+     "event_date": "2026-09-18",
+     "city": "Creswell",
+     "state": "North Carolina",
+     "registration": "N50141",
+     "aircraft_model": "Bell 206B-III",
+     "cfr_part": 137
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN26LA191",
+    "record": {
+     "event_date": "2026-05-16",
+     "city": "Lee’s Summit",
+     "state": "Missouri",
+     "registration": "N284ST",
+     "aircraft_model": "Vertical Aviation Technologies 300L Hummingbird",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN26FA253",
+    "record": {
+     "event_date": "2026-07-14",
+     "city": "Fredericksburg",
+     "state": "Virginia",
+     "registration": "N448VQ",
+     "aircraft_model": "Montana Coyote",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN26LA254",
+    "record": {
+     "event_date": "2026-07-13",
+     "city": "Larkspur",
+     "state": "Colorado",
+     "registration": "N665TE",
+     "aircraft_model": "Tag Aviation Pty Ltd Titanium Explorer",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26LA302",
+    "record": {
+     "event_date": "2026-08-09",
+     "city": "Salmon",
+     "state": "Idaho",
+     "registration": "N247JP",
+     "aircraft_model": "Cessna 208B",
+     "cfr_part": 135
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-ERA27LA006",
+    "record": {
+     "event_date": "2026-10-07",
+     "city": "Bedford",
+     "state": "Pennsylvania",
+     "registration": "N600AL",
+     "aircraft_model": "Cessna 525",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26LA236",
+    "record": {
+     "event_date": "2026-06-25",
+     "city": "Dome",
+     "state": "Arizona",
+     "registration": "N6040F",
+     "aircraft_model": "Beech S35",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-WPR26FA257",
+    "record": {
+     "event_date": "2026-07-14",
+     "city": "Canton",
+     "state": "Texas",
+     "registration": "N1164K",
+     "aircraft_model": "Luscombe 8A",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-ERA27FA004",
+    "record": {
+     "event_date": "2026-10-06",
+     "city": "Lahmansville",
+     "state": "West Virginia",
+     "registration": "N9390F",
+     "aircraft_model": "Hughes 269B",
+     "cfr_part": 91
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   },
+   {
+    "id": "ntsb-CEN26LA290",
+    "record": {
+     "event_date": "2026-08-14",
+     "city": "St. Louis",
+     "state": "Missouri",
+     "registration": "N406JS",
+     "aircraft_model": "Gulfstream Aerospace G-IV",
+     "cfr_part": 135
+    },
+    "right": {
+     "event_date": true,
+     "city": true,
+     "state": true,
+     "registration": true,
+     "aircraft_model": false,
+     "cfr_part": true
+    }
+   }
+  ]
+ },
+ "reworded": {
+  "field": "aircraft_model",
+  "description": "Aircraft model designation, without the manufacturer's name",
+  "fields": [
+   "event_date",
+   "city",
+   "state",
+   "registration",
+   "aircraft_model",
+   "cfr_part"
+  ],
+  "right": 1,
+  "documents": 27,
+  "said": [
+   "Pipistrel D O O Sinus 912",
+   "Cessna A188B",
+   "Enstrom F-28F",
+   "Piper PA-24-260",
+   "Robinson Helicopter Company R44 II",
+   "Mooney M20F",
+   "Consolidated Aeronautics Inc., Lake LA-4-200",
+   "Textron Aviation Inc. 172S",
+   "RV-12",
+   "Piper PA-18A 150",
+   "Piper PA-28-140",
+   "Lancair 235",
+   "Vans RV-4",
+   "Piper PA-32R-300",
+   "Cessna 195",
+   "Consolidated Aeronautics Inc., Lake LA-4-200",
+   "Beech 200",
+   "Bell 206B-III",
+   "Vertical Aviation Technologies 300L Hummingbird",
+   "Montana Coyote",
+   "Tag Aviation Pty Ltd Titanium Explorer",
+   "Cessna 208B",
+   "Cessna 525",
+   "Beech S35",
+   "Luscombe 8A",
+   "Hughes 269B",
+   "Gulfstream Aerospace G-IV"
+  ]
+ },
+ "documents": 27,
+ "of_the_source": 125,
+ "what": "the cookbook's request (the same fields for every document) on every document of the source whose own field list in the test set has all of them",
+ "documents_all_right": 24,
+ "fields_right": 183,
+ "fields_asked": 189,
+ "stated_right": 183,
+ "stated": 189,
+ "absent_left_null": 0,
+ "absent": 0,
+ "by_field": {
+  "event_date": {
+   "right": 27,
+   "n": 27,
+   "stated_in": 27
+  },
+  "city": {
+   "right": 27,
+   "n": 27,
+   "stated_in": 27
+  },
+  "state": {
+   "right": 27,
+   "n": 27,
+   "stated_in": 27
+  },
+  "registration": {
+   "right": 27,
+   "n": 27,
+   "stated_in": 27
+  },
+  "aircraft_make": {
+   "right": 24,
+   "n": 27,
+   "stated_in": 27
+  },
+  "aircraft_model": {
+   "right": 24,
+   "n": 27,
+   "stated_in": 27
+  },
+  "cfr_part": {
+   "right": 27,
+   "n": 27,
+   "stated_in": 27
+  }
+ },
+ "seconds": 26.3,
+ "answers": [
+  {
+   "id": "ntsb-WPR26FA202",
+   "gold": {
+    "event_date": "2026-05-31",
+    "city": "Columbus",
+    "state": "Mississippi",
+    "registration": "N1277P",
+    "aircraft_make": "Pipistrel D O O",
+    "aircraft_model": "Sinus 912",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-05-31",
+    "city": "Columbus",
+    "state": "Mississippi",
+    "registration": "N1277P",
+    "aircraft_make": "Pipistrel",
+    "aircraft_model": "D O O Sinus 912",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": false,
+    "aircraft_model": false,
+    "cfr_part": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 300
+  },
+  {
+   "id": "ntsb-ERA26LA216",
+   "gold": {
+    "event_date": "2026-05-23",
+    "city": "Doerun",
+    "state": "Georgia",
+    "registration": "N8288G",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "A188B",
+    "cfr_part": 137
+   },
+   "record": {
+    "event_date": "2026-05-23",
+    "city": "Doerun",
+    "state": "Georgia",
+    "registration": "N8288G",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "A188B",
+    "cfr_part": 137
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 147
+  },
+  {
+   "id": "ntsb-WPR26LA270",
+   "gold": {
+    "event_date": "2026-07-21",
+    "city": "Malad City",
+    "state": "Idaho",
+    "registration": "N8624B",
+    "aircraft_make": "Enstrom",
+    "aircraft_model": "F-28F",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-07-21",
+    "city": "Malad City",
+    "state": "Idaho",
+    "registration": "N8624B",
+    "aircraft_make": "Enstrom",
+    "aircraft_model": "F-28F",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 435
+  },
+  {
+   "id": "ntsb-ANC26FA091",
+   "gold": {
+    "event_date": "2026-08-26",
+    "city": "Seldovia",
+    "state": "Alaska",
+    "registration": "N9485P",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-24-260",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-08-26",
+    "city": "Seldovia",
+    "state": "Alaska",
+    "registration": "N9485P",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-24-260",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 496
+  },
+  {
+   "id": "ntsb-CEN26LA276",
+   "gold": {
+    "event_date": "2026-08-02",
+    "city": "Bennett",
+    "state": "Iowa",
+    "registration": "N26KL",
+    "aircraft_make": "Robinson Helicopter Company",
+    "aircraft_model": "R44 II",
+    "cfr_part": 137
+   },
+   "record": {
+    "event_date": "2026-08-02",
+    "city": "Bennett",
+    "state": "Iowa",
+    "registration": "N26KL",
+    "aircraft_make": "Robinson Helicopter Company",
+    "aircraft_model": "R44 II",
+    "cfr_part": 137
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 219
+  },
+  {
+   "id": "ntsb-CEN27LA010",
+   "gold": {
+    "event_date": "2026-10-08",
+    "city": "Anderson",
+    "state": "Indiana",
+    "registration": "N9068V",
+    "aircraft_make": "Mooney",
+    "aircraft_model": "M20F",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-10-08",
+    "city": "Anderson",
+    "state": "Indiana",
+    "registration": "N9068V",
+    "aircraft_make": "Mooney",
+    "aircraft_model": "M20F",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 194
+  },
+  {
+   "id": "ntsb-CEN27LA022",
+   "gold": {
+    "event_date": "2026-10-19",
+    "city": "Springfield",
+    "state": "Missouri",
+    "registration": "N117RF",
+    "aircraft_make": "Consolidated Aeronautics Inc.",
+    "aircraft_model": "Lake LA-4-200",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-10-19",
+    "city": "Springfield",
+    "state": "Missouri",
+    "registration": "N117RF",
+    "aircraft_make": "Consolidated Aeronautics Inc.",
+    "aircraft_model": "Lake LA-4-200",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 324
+  },
+  {
+   "id": "ntsb-WPR26FA294",
+   "gold": {
+    "event_date": "2026-08-07",
+    "city": "Provo",
+    "state": "Utah",
+    "registration": "N1842E",
+    "aircraft_make": "Textron Aviation Inc",
+    "aircraft_model": "172S",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-08-07",
+    "city": "Provo",
+    "state": "Utah",
+    "registration": "N1842E",
+    "aircraft_make": "Textron Aviation Inc.",
+    "aircraft_model": "172S",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 580
+  },
+  {
+   "id": "ntsb-CEN26LA251",
+   "gold": {
+    "event_date": "2026-07-10",
+    "city": "Grand Junction",
+    "state": "Colorado",
+    "registration": "N812MM",
+    "aircraft_make": "Vans Aircraft Inc",
+    "aircraft_model": "RV-12",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-07-10",
+    "city": "Grand Junction",
+    "state": "Colorado",
+    "registration": "N812MM",
+    "aircraft_make": "Vans Aircraft Inc",
+    "aircraft_model": "RV-12",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 205
+  },
+  {
+   "id": "ntsb-ERA26LA316",
+   "gold": {
+    "event_date": "2026-08-27",
+    "city": "New Smyrna Beach",
+    "state": "Florida",
+    "registration": "N2368P",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-18A 150",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-08-27",
+    "city": "New Smyrna Beach",
+    "state": "Florida",
+    "registration": "N2368P",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-18A 150",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 297
+  },
+  {
+   "id": "ntsb-CEN27LA013",
+   "gold": {
+    "event_date": "2026-10-12",
+    "city": "Abita Springs",
+    "state": "Louisiana",
+    "registration": "N9859W",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-28-140",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-10-12",
+    "city": "Abita Springs",
+    "state": "Louisiana",
+    "registration": "N9859W",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-28-140",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 395
+  },
+  {
+   "id": "ntsb-WPR26FA217",
+   "gold": {
+    "event_date": "2026-06-12",
+    "city": "Hillsboro",
+    "state": "Oregon",
+    "registration": "N10CF",
+    "aircraft_make": "Lancair",
+    "aircraft_model": "235",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-06-12",
+    "city": "Hillsboro",
+    "state": "Oregon",
+    "registration": "N10CF",
+    "aircraft_make": "Lancair",
+    "aircraft_model": "235",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 874
+  },
+  {
+   "id": "ntsb-WPR26FA262",
+   "gold": {
+    "event_date": "2026-07-16",
+    "city": "Yuba City",
+    "state": "California",
+    "registration": "N98GB",
+    "aircraft_make": "Vans",
+    "aircraft_model": "RV-4",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-07-16",
+    "city": "Yuba City",
+    "state": "California",
+    "registration": "N98GB",
+    "aircraft_make": "Vans",
+    "aircraft_model": "RV-4",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 294
+  },
+  {
+   "id": "ntsb-CEN26LA202",
+   "gold": {
+    "event_date": "2026-05-22",
+    "city": "Comanche",
+    "state": "Texas",
+    "registration": "N4556Q",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-32R-300",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-05-22",
+    "city": "Comanche",
+    "state": "Texas",
+    "registration": "N4556Q",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-32R-300",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 360
+  },
+  {
+   "id": "ntsb-WPR26FA233",
+   "gold": {
+    "event_date": "2026-06-24",
+    "city": "Pasco",
+    "state": "Washington",
+    "registration": "N3877V",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "195",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-06-24",
+    "city": "Pasco",
+    "state": "Washington",
+    "registration": "N3877V",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "195",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 681
+  },
+  {
+   "id": "ntsb-ERA26FA317",
+   "gold": {
+    "event_date": "2026-08-30",
+    "city": "Ithaca",
+    "state": "New York",
+    "registration": "N6185V",
+    "aircraft_make": "Consolidated Aeronautics Inc.",
+    "aircraft_model": "Lake LA-4-200",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-08-30",
+    "city": "Ithaca",
+    "state": "New York",
+    "registration": "N6185V",
+    "aircraft_make": "Consolidated Aeronautics Inc.",
+    "aircraft_model": "Lake LA-4-200",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 970
+  },
+  {
+   "id": "ntsb-WPR26LA334",
+   "gold": {
+    "event_date": "2026-09-08",
+    "city": "Roswell",
+    "state": "New Mexico",
+    "registration": "N393JW",
+    "aircraft_make": "Beech",
+    "aircraft_model": "200",
+    "cfr_part": 135
+   },
+   "record": {
+    "event_date": "2026-09-08",
+    "city": "Roswell",
+    "state": "New Mexico",
+    "registration": "N393JW",
+    "aircraft_make": "Beech",
+    "aircraft_model": "200",
+    "cfr_part": 135
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 413
+  },
+  {
+   "id": "ntsb-WPR26LA347",
+   "gold": {
+    "event_date": "2026-09-18",
+    "city": "Creswell",
+    "state": "North Carolina",
+    "registration": "N50141",
+    "aircraft_make": "Bell",
+    "aircraft_model": "206B-III",
+    "cfr_part": 137
+   },
+   "record": {
+    "event_date": "2026-09-18",
+    "city": "Creswell",
+    "state": "North Carolina",
+    "registration": "N50141",
+    "aircraft_make": "Bell",
+    "aircraft_model": "206B-III",
+    "cfr_part": 137
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 166
+  },
+  {
+   "id": "ntsb-CEN26LA191",
+   "gold": {
+    "event_date": "2026-05-16",
+    "city": "Lee's Summit",
+    "state": "Missouri",
+    "registration": "N284ST",
+    "aircraft_make": "Vertical Aviation",
+    "aircraft_model": "Hummingbird",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-05-16",
+    "city": "Lee’s Summit",
+    "state": "Missouri",
+    "registration": "N284ST",
+    "aircraft_make": "Vertical Aviation Technologies",
+    "aircraft_model": "300L Hummingbird",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": false,
+    "aircraft_model": false,
+    "cfr_part": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 358
+  },
+  {
+   "id": "ntsb-CEN26FA253",
+   "gold": {
+    "event_date": "2026-07-14",
+    "city": "Fredericksburg",
+    "state": "Virginia",
+    "registration": "N448VQ",
+    "aircraft_make": "Montana",
+    "aircraft_model": "Coyote",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-07-14",
+    "city": "Fredericksburg",
+    "state": "Virginia",
+    "registration": "N448VQ",
+    "aircraft_make": "Montana Coyote",
+    "aircraft_model": "Montana Coyote",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": false,
+    "aircraft_model": false,
+    "cfr_part": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 568
+  },
+  {
+   "id": "ntsb-CEN26LA254",
+   "gold": {
+    "event_date": "2026-07-13",
+    "city": "Larkspur",
+    "state": "Colorado",
+    "registration": "N665TE",
+    "aircraft_make": "Tag Aviation Pty Ltd",
+    "aircraft_model": "Titanium Explorer",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-07-13",
+    "city": "Larkspur",
+    "state": "Colorado",
+    "registration": "N665TE",
+    "aircraft_make": "Tag Aviation Pty Ltd",
+    "aircraft_model": "Titanium Explorer",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 522
+  },
+  {
+   "id": "ntsb-WPR26LA302",
+   "gold": {
+    "event_date": "2026-08-09",
+    "city": "Salmon",
+    "state": "Idaho",
+    "registration": "N247JP",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "208B",
+    "cfr_part": 135
+   },
+   "record": {
+    "event_date": "2026-08-09",
+    "city": "Salmon",
+    "state": "Idaho",
+    "registration": "N247JP",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "208B",
+    "cfr_part": 135
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 318
+  },
+  {
+   "id": "ntsb-ERA27LA006",
+   "gold": {
+    "event_date": "2026-10-07",
+    "city": "Bedford",
+    "state": "Pennsylvania",
+    "registration": "N600AL",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "525",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-10-07",
+    "city": "Bedford",
+    "state": "Pennsylvania",
+    "registration": "N600AL",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "525",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 330
+  },
+  {
+   "id": "ntsb-WPR26LA236",
+   "gold": {
+    "event_date": "2026-06-25",
+    "city": "Dome",
+    "state": "Arizona",
+    "registration": "N6040F",
+    "aircraft_make": "Beech",
+    "aircraft_model": "S35",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-06-25",
+    "city": "Dome",
+    "state": "Arizona",
+    "registration": "N6040F",
+    "aircraft_make": "Beech",
+    "aircraft_model": "S35",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 217
+  },
+  {
+   "id": "ntsb-WPR26FA257",
+   "gold": {
+    "event_date": "2026-07-14",
+    "city": "Canton",
+    "state": "Texas",
+    "registration": "N1164K",
+    "aircraft_make": "Luscombe",
+    "aircraft_model": "8A",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-07-14",
+    "city": "Canton",
+    "state": "Texas",
+    "registration": "N1164K",
+    "aircraft_make": "Luscombe",
+    "aircraft_model": "8A",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 685
+  },
+  {
+   "id": "ntsb-ERA27FA004",
+   "gold": {
+    "event_date": "2026-10-06",
+    "city": "Lahmansville",
+    "state": "West Virginia",
+    "registration": "N9390F",
+    "aircraft_make": "Hughes",
+    "aircraft_model": "269B",
+    "cfr_part": 91
+   },
+   "record": {
+    "event_date": "2026-10-06",
+    "city": "Lahmansville",
+    "state": "West Virginia",
+    "registration": "N9390F",
+    "aircraft_make": "Hughes",
+    "aircraft_model": "269B",
+    "cfr_part": 91
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1631
+  },
+  {
+   "id": "ntsb-CEN26LA290",
+   "gold": {
+    "event_date": "2026-08-14",
+    "city": "St. Louis",
+    "state": "Missouri",
+    "registration": "N406JS",
+    "aircraft_make": "Gulfstream Aerospace",
+    "aircraft_model": "G-IV",
+    "cfr_part": 135
+   },
+   "record": {
+    "event_date": "2026-08-14",
+    "city": "St. Louis",
+    "state": "Missouri",
+    "registration": "N406JS",
+    "aircraft_make": "Gulfstream Aerospace",
+    "aircraft_model": "G-IV",
+    "cfr_part": 135
+   },
+   "right": {
+    "event_date": true,
+    "city": true,
+    "state": true,
+    "registration": true,
+    "aircraft_make": true,
+    "aircraft_model": true,
+    "cfr_part": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 551
+  }
+ ]
+}

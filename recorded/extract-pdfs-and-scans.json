@@ -1,0 +1,436 @@
+{
+ "slug": "extract-pdfs-and-scans",
+ "built": "2026-12-02T21:29:20Z",
+ "seconds": 27.1,
+ "recipe_sha": "1ef3538e1baeb4c0",
+ "data_sha": "d7abaa0e24cbe743",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 3,
+ "prompt_tokens": 2831,
+ "completion_tokens": 229,
+ "seconds_per_request": 0.481,
+ "checks": [
+  {
+   "what": "the PDF came out as text with its narrative and its four tables",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the record from the PDF is the test set's (the state as the PDF's header writes it, or as the narrative does)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "check it says 'right' for six fields and names the narrative's spelling of the state",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the five facts from the tables are the ones in the PDF's text layer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the scan came out as text with the same tables",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the twelve values from the scan are the twelve from the PDF, and the page says so",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "a PDF with a text layer": "[converted in 10 s: 3,620 characters]\n\n<!-- image -->\n\n## Aviation Investigation Preliminary Report\n\nLocation:\n\nDate &amp; Time:\n\nDoerun, GA\n\nAccident Number:\n\nERA26LA216\n\nMay 23, 2026, 15:00 Local Registration:\n\nN8288G\n\nAircraft:\n\nCessna A188B\n\nInjuries:\n\n1 None\n\nFlight Conducted Under: Part 137: Agricultural\n\nOn May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\n\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings.\n\nThe wreckage was retained for further examination.\n\n## Aircraft and Owner/Operator Information\n\n| Aircraft Make:            | Cessna   | Registration:                  | N8288G                      |\n|---------------------------|----------|--------------------------------|-----------------------------|\n| Model/Series:             | A188B    | Aircraft Category:             | Airplane                    |\n| Amateur Built:            |          |                                |                             |\n| Operator:                 | On file  | Operating Certificate(s) Held: | Agricultural aircraft (137) |\n| Operator Designator Code: |          |                                |                             |\n\n## Meteorological Information and Flight Plan\n\n| Conditions at Accident Site:     | VMC                     | Condition of Light:          | Day                       |\n|----------------------------------|-------------------------|------------------------------|---------------------------|\n| Observation Facility, Elevation: | ABY,191 ft msl          | Observation Time:            | 15:00 Local               |\n| Distance from Accident Site:     | 19 Nautical Miles       | Temperature/Dew Point:       | 31°C /21°C                |\n| Lowest Cloud Condition:          | Scattered / 4000 ft AGL | Wind Speed/Gusts, Direction: | 10 knots / 18 knots, 220° |\n| Lowest Ceiling:                  |                         | Visibility:                  | 10 miles                  |\n| Altimeter Setting:               | 30.03 inches Hg         | Type of Flight Plan Filed:   | NONE                      |\n| Departure Point:                 | Doerun, GA              | Destination:                 | Doerun, GA                |\n\n## Wreckage and Impact Information\n\n| Crew Injuries:      | 1 None   | Aircraft Damage:     | Substantial               |\n|---------------------|----------|----------------------|---------------------------|\n| Passenger Injuries: | N/A      | Aircraft Fire:       | None                      |\n| Ground Injuries:    | N/A      | Aircraft Explosion:  | None                      |\n| Total Injuries:     | 1 None   | Latitude, Longitude: | 31.348442,-83.89832 (est) |\n\n## Administrative Information\n\n| Investigator In Charge (IIC):     | Wait, Dennis                                           |\n|-----------------------------------|--------------------------------------------------------|\n| Additional Participating Persons: | Brian Williamson; FAA/FSDO; Atlanta, GA                |\n| Investigation Class:              | Class 3                                                |\n| Note:                             | The NTSB did not travel to the scene of this accident. |",
+  "the request": "{\n  \"event_date\": \"2026-05-23\",\n  \"city\": \"Doerun\",\n  \"state\": \"GA\",\n  \"registration\": \"N8288G\",\n  \"aircraft_make\": \"Cessna\",\n  \"aircraft_model\": \"A188B\",\n  \"cfr_part\": 137\n}",
+  "check it": "event_date      '2026-05-23'   right\ncity            'Doerun'       right\nstate           'GA'           the narrative has 'Georgia'\nregistration    'N8288G'       right\naircraft_make   'Cessna'       right\naircraft_model  'A188B'        right\ncfr_part        137            right",
+  "what only the tables say": "- accident_number (string): NTSB accident number of the case\n- wind_speed_knots (integer): Wind speed in knots at the time of the accident\n- wind_gusts_knots (integer): Wind gusts in knots, if the report gives any\n- visibility_miles (integer): Visibility in miles\n- aircraft_damage (string): Damage to the aircraft, as the report classes it\n\naccident_number   'ERA26LA216'   right\nwind_speed_knots  10             right\nwind_gusts_knots  18             right\nvisibility_miles  10             right\naircraft_damage   'Substantial'  right",
+  "a scan": "[converted in 11 s: 3,620 characters]\n\n## Meteorological Information and Flight Plan\n\n| Conditions at Accident Site:     | VMC                     | Condition of Light:          | Day                       |\n|----------------------------------|-------------------------|------------------------------|---------------------------|\n| Observation Facility, Elevation: | ABY,191 ft msl          | Observation Time:            | 15:00 Local               |\n| Distance from Accident Site:     | 19 Nautical Miles       | Temperature/Dew Point:       | 31℃/21℃                   |\n| Lowest Cloud Condition:          | Scattered / 4000 ft AGL | Wind Speed/Gusts, Direction: | 10 knots / 18 knots, 220° |\n| Lowest Ceiling:                  |                         | Visibility:                  | 10 miles                  |\n| Altimeter Setting:               | 30.03 inches Hg         | Type of Flight Plan Filed:   | NONE                      |\n| Departure Point:                 | Doerun, GA              | Destination:                 | Doerun, GA                |\n\n\nthe same twelve values from the scan as from the PDF: True"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.471,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"GA\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137}",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 919,
+    "total_tokens": 983
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"GA\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 64,
+     "prompt_tokens": 919,
+     "total_tokens": 983
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from aviation accident reports. For each document the user sends, give these fields.\n\nFields:\n- event_date (string): Date of the accident, YYYY-MM-DD\n- city (string): City or place nearest to the accident site\n- state (string): US state of the accident site, as written in the report\n- registration (string): Aircraft registration number\n- aircraft_make (string): Aircraft manufacturer (make)\n- aircraft_model (string): Aircraft model designation\n- cfr_part (integer): Title 14 CFR part the flight was operated under, as a number\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "<!-- image -->\n\n## Aviation Investigation Preliminary Report\n\nLocation:\n\nDate &amp; Time:\n\nDoerun, GA\n\nAccident Number:\n\nERA26LA216\n\nMay 23, 2026, 15:00 Local Registration:\n\nN8288G\n\nAircraft:\n\nCessna A188B\n\nInjuries:\n\n1 None\n\nFlight Conducted Under: Part 137: Agricultural\n\nOn May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\n\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings.\n\nThe wreckage was retained for further examination.\n\n## Aircraft and Owner/Operator Information\n\n| Aircraft Make:            | Cessna   | Registration:                  | N8288G                      |\n|---------------------------|----------|--------------------------------|-----------------------------|\n| Model/Series:             | A188B    | Aircraft Category:             | Airplane                    |\n| Amateur Built:            |          |                                |                             |\n| Operator:                 | On file  | Operating Certificate(s) Held: | Agricultural aircraft (137) |\n| Operator Designator Code: |          |                                |                             |\n\n## Meteorological Information and Flight Plan\n\n| Conditions at Accident Site:     | VMC                     | Condition of Light:          | Day                       |\n|----------------------------------|-------------------------|------------------------------|---------------------------|\n| Observation Facility, Elevation: | ABY,191 ft msl          | Observation Time:            | 15:00 Local               |\n| Distance from Accident Site:     | 19 Nautical Miles       | Temperature/Dew Point:       | 31°C /21°C                |\n| Lowest Cloud Condition:          | Scattered / 4000 ft AGL | Wind Speed/Gusts, Direction: | 10 knots / 18 knots, 220° |\n| Lowest Ceiling:                  |                         | Visibility:                  | 10 miles                  |\n| Altimeter Setting:               | 30.03 inches Hg         | Type of Flight Plan Filed:   | NONE                      |\n| Departure Point:                 | Doerun, GA              | Destination:                 | Doerun, GA                |\n\n## Wreckage and Impact Information\n\n| Crew Injuries:      | 1 None   | Aircraft Damage:     | Substantial               |\n|---------------------|----------|----------------------|---------------------------|\n| Passenger Injuries: | N/A      | Aircraft Fire:       | None                      |\n| Ground Injuries:    | N/A      | Aircraft Explosion:  | None                      |\n| Total Injuries:     | 1 None   | Latitude, Longitude: | 31.348442,-83.89832 (est) |\n\n## Administrative Information\n\n| Investigator In Charge (IIC):     | Wait, Dennis                                           |\n|-----------------------------------|--------------------------------------------------------|\n| Additional Participating Persons: | Brian Williamson; FAA/FSDO; Atlanta, GA                |\n| Investigation Class:              | Class 3                                                |\n| Note:                             | The NTSB did not travel to the scene of this accident. |"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "event_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "city": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "state": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "registration": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_make": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "cfr_part": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "event_date",
+        "city",
+        "state",
+        "registration",
+        "aircraft_make",
+        "aircraft_model",
+        "cfr_part"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "e856b16b2d607493",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "what only the tables say",
+   "seconds": 0.367,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"accident_number\": \"ERA26LA216\", \"wind_speed_knots\": 10, \"wind_gusts_knots\": 18, \"visibility_miles\": 10, \"aircraft_damage\": \"Substantial\"}",
+   "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 906,
+    "total_tokens": 957
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"accident_number\": \"ERA26LA216\", \"wind_speed_knots\": 10, \"wind_gusts_knots\": 18, \"visibility_miles\": 10, \"aircraft_damage\": \"Substantial\"}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 51,
+     "prompt_tokens": 906,
+     "total_tokens": 957
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from aviation accident reports. For each document the user sends, give these fields.\n\nFields:\n- accident_number (string): NTSB accident number of the case\n- wind_speed_knots (integer): Wind speed in knots at the time of the accident\n- wind_gusts_knots (integer): Wind gusts in knots, if the report gives any\n- visibility_miles (integer): Visibility in miles\n- aircraft_damage (string): Damage to the aircraft, as the report classes it\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "<!-- image -->\n\n## Aviation Investigation Preliminary Report\n\nLocation:\n\nDate &amp; Time:\n\nDoerun, GA\n\nAccident Number:\n\nERA26LA216\n\nMay 23, 2026, 15:00 Local Registration:\n\nN8288G\n\nAircraft:\n\nCessna A188B\n\nInjuries:\n\n1 None\n\nFlight Conducted Under: Part 137: Agricultural\n\nOn May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\n\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings.\n\nThe wreckage was retained for further examination.\n\n## Aircraft and Owner/Operator Information\n\n| Aircraft Make:            | Cessna   | Registration:                  | N8288G                      |\n|---------------------------|----------|--------------------------------|-----------------------------|\n| Model/Series:             | A188B    | Aircraft Category:             | Airplane                    |\n| Amateur Built:            |          |                                |                             |\n| Operator:                 | On file  | Operating Certificate(s) Held: | Agricultural aircraft (137) |\n| Operator Designator Code: |          |                                |                             |\n\n## Meteorological Information and Flight Plan\n\n| Conditions at Accident Site:     | VMC                     | Condition of Light:          | Day                       |\n|----------------------------------|-------------------------|------------------------------|---------------------------|\n| Observation Facility, Elevation: | ABY,191 ft msl          | Observation Time:            | 15:00 Local               |\n| Distance from Accident Site:     | 19 Nautical Miles       | Temperature/Dew Point:       | 31°C /21°C                |\n| Lowest Cloud Condition:          | Scattered / 4000 ft AGL | Wind Speed/Gusts, Direction: | 10 knots / 18 knots, 220° |\n| Lowest Ceiling:                  |                         | Visibility:                  | 10 miles                  |\n| Altimeter Setting:               | 30.03 inches Hg         | Type of Flight Plan Filed:   | NONE                      |\n| Departure Point:                 | Doerun, GA              | Destination:                 | Doerun, GA                |\n\n## Wreckage and Impact Information\n\n| Crew Injuries:      | 1 None   | Aircraft Damage:     | Substantial               |\n|---------------------|----------|----------------------|---------------------------|\n| Passenger Injuries: | N/A      | Aircraft Fire:       | None                      |\n| Ground Injuries:    | N/A      | Aircraft Explosion:  | None                      |\n| Total Injuries:     | 1 None   | Latitude, Longitude: | 31.348442,-83.89832 (est) |\n\n## Administrative Information\n\n| Investigator In Charge (IIC):     | Wait, Dennis                                           |\n|-----------------------------------|--------------------------------------------------------|\n| Additional Participating Persons: | Brian Williamson; FAA/FSDO; Atlanta, GA                |\n| Investigation Class:              | Class 3                                                |\n| Note:                             | The NTSB did not travel to the scene of this accident. |"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "accident_number": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "wind_speed_knots": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "wind_gusts_knots": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "visibility_miles": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "aircraft_damage": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "accident_number",
+        "wind_speed_knots",
+        "wind_gusts_knots",
+        "visibility_miles",
+        "aircraft_damage"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "e856b16b2d607493",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "a scan",
+   "seconds": 0.604,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"GA\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137, \"accident_number\": \"ERA26LA216\", \"wind_speed_knots\": 10, \"wind_gusts_knots\": 18, \"visibility_miles\": 10, \"aircraft_damage\": \"Substantial\"}",
+   "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 1006,
+    "total_tokens": 1120
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"GA\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137, \"accident_number\": \"ERA26LA216\", \"wind_speed_knots\": 10, \"wind_gusts_knots\": 18, \"visibility_miles\": 10, \"aircraft_damage\": \"Substantial\"}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 114,
+     "prompt_tokens": 1006,
+     "total_tokens": 1120
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from aviation accident reports. For each document the user sends, give these fields.\n\nFields:\n- event_date (string): Date of the accident, YYYY-MM-DD\n- city (string): City or place nearest to the accident site\n- state (string): US state of the accident site, as written in the report\n- registration (string): Aircraft registration number\n- aircraft_make (string): Aircraft manufacturer (make)\n- aircraft_model (string): Aircraft model designation\n- cfr_part (integer): Title 14 CFR part the flight was operated under, as a number\n- accident_number (string): NTSB accident number of the case\n- wind_speed_knots (integer): Wind speed in knots at the time of the accident\n- wind_gusts_knots (integer): Wind gusts in knots, if the report gives any\n- visibility_miles (integer): Visibility in miles\n- aircraft_damage (string): Damage to the aircraft, as the report classes it\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "<!-- image -->\n\n## Aviation Investigation Preliminary Report\n\nLocation:\n\nDate &amp; Time:\n\nDoerun, GA\n\nAccident Number:\n\nERA26LA216\n\nMay 23, 2026,15:00 Local Registration:\n\nN8288G\n\nAircraft:\n\nCessna A188B\n\nInjuries:\n\n1 None\n\nFlight Conducted Under:\n\nPart 137: Agricultural\n\nOn May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\n\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings.\n\nThe wreckage was retained for further examination.\n\n## Aircraft and Owner/Operator Information\n\n| Aircraft Make:            | Cessna   | Registration:                  | N8288G                      |\n|---------------------------|----------|--------------------------------|-----------------------------|\n| Model/Series:             | A188B    | Aircraft Category:             | Airplane                    |\n| Amateur Built:            |          |                                |                             |\n| Operator:                 | On file  | Operating Certificate(s) Held: | Agricultural aircraft (137) |\n| Operator Designator Code: |          |                                |                             |\n\n## Meteorological Information and Flight Plan\n\n| Conditions at Accident Site:     | VMC                     | Condition of Light:          | Day                       |\n|----------------------------------|-------------------------|------------------------------|---------------------------|\n| Observation Facility, Elevation: | ABY,191 ft msl          | Observation Time:            | 15:00 Local               |\n| Distance from Accident Site:     | 19 Nautical Miles       | Temperature/Dew Point:       | 31℃/21℃                   |\n| Lowest Cloud Condition:          | Scattered / 4000 ft AGL | Wind Speed/Gusts, Direction: | 10 knots / 18 knots, 220° |\n| Lowest Ceiling:                  |                         | Visibility:                  | 10 miles                  |\n| Altimeter Setting:               | 30.03 inches Hg         | Type of Flight Plan Filed:   | NONE                      |\n| Departure Point:                 | Doerun, GA              | Destination:                 | Doerun, GA                |\n\n## Wreckage and Impact Information\n\n| Crew Injuries:      | 1 None   | Aircraft Damage:     | Substantial               |\n|---------------------|----------|----------------------|---------------------------|\n| Passenger Injuries: | N/A      | Aircraft Fire:       | None                      |\n| Ground Injuries:    | N/A      | Aircraft Explosion:  | None                      |\n| Total Injuries:     | 1 None   | Latitude, Longitude: | 31.348442,-83.89832 (est) |\n\n## Administrative Information\n\n| Investigator In Charge (IIC):     | Wait, Dennis                                           |\n|-----------------------------------|--------------------------------------------------------|\n| Additional Participating Persons: | Brian Williamson; FAA/FSDO; Atlanta, GA                |\n| Investigation Class:              | Class 3                                                |\n| Note:                             | The NTSB did not travel to the scene of this accident. |"
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "event_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "city": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "state": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "registration": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_make": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "cfr_part": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "accident_number": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "wind_speed_knots": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "wind_gusts_knots": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "visibility_miles": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "aircraft_damage": {
+         "type": [
+          "string",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "event_date",
+        "city",
+        "state",
+        "registration",
+        "aircraft_make",
+        "aircraft_model",
+        "cfr_part",
+        "accident_number",
+        "wind_speed_knots",
+        "wind_gusts_knots",
+        "visibility_miles",
+        "aircraft_damage"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "33e07fe0487c2d47",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

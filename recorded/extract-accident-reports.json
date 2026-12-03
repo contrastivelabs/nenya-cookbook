@@ -1,0 +1,1274 @@
+{
+ "slug": "extract-accident-reports",
+ "built": "2026-12-02T20:45:01Z",
+ "seconds": 11.9,
+ "recipe_sha": "2e21853fca5f1627",
+ "data_sha": "70698c7044f33881",
+ "models": [
+  "nenya-1"
+ ],
+ "requests": 34,
+ "prompt_tokens": 21260,
+ "completion_tokens": 2181,
+ "seconds_per_request": 0.338,
+ "checks": [
+  {
+   "what": "the first report's record is the NTSB's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "check it prints 'right' for every field",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "the three records are the NTSB's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "asked without a make field, the model field comes back with the make in it (all three)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "what": "measure it: the numbers printed are the replies' (24 of 27 complete; {'event_date': 27, 'city': 27, 'state': 27, 'registration': 27, 'aircraft_make': 24, 'aircraft_model': 24, 'cfr_part': 27})",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "printed": {
+  "the data": "- event_date (string): Date of the accident, YYYY-MM-DD\n- city (string): City or place nearest to the accident site\n- state (string): US state of the accident site, as written in the report\n- registration (string): Aircraft registration number\n- aircraft_make (string): Aircraft manufacturer (make)\n- aircraft_model (string): Aircraft model designation\n- cfr_part (integer): Title 14 CFR part the flight was operated under, as a number",
+  "the request": "On May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged\nwhen it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane\nwas operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight. According to\nthe pilot, during his fourth flight of the day the airplane sustained a total loss of engine power\nwhile en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field,\nduring which the airplane struck trees before it came to rest upright, resulting in substantial\ndamage to the fuselage and wings.  The wreckage was retained for further examination.\n\n{\n  \"event_date\": \"2026-05-23\",\n  \"city\": \"Doerun\",\n  \"state\": \"Georgia\",\n  \"registration\": \"N8288G\",\n  \"aircraft_make\": \"Cessna\",\n  \"aircraft_model\": \"A188B\",\n  \"cfr_part\": 137\n}",
+  "check it": "event_date      '2026-05-23'   right\ncity            'Doerun'       right\nstate           'Georgia'      right\nregistration    'N8288G'       right\naircraft_make   'Cessna'       right\naircraft_model  'A188B'        right\ncfr_part        137            right",
+  "three reports": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"Georgia\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137}\n{\"event_date\": \"2026-07-21\", \"city\": \"Malad City\", \"state\": \"Idaho\", \"registration\": \"N8624B\", \"aircraft_make\": \"Enstrom\", \"aircraft_model\": \"F-28F\", \"cfr_part\": 91}\n{\"event_date\": \"2026-08-26\", \"city\": \"Seldovia\", \"state\": \"Alaska\", \"registration\": \"N9485P\", \"aircraft_make\": \"Piper\", \"aircraft_model\": \"PA-24-260\", \"cfr_part\": 91}",
+  "one field for each fact": "asked with aircraft_make: 'A188B'      asked without it: 'Cessna A188B'\nasked with aircraft_make: 'F-28F'      asked without it: 'Enstrom F-28F'\nasked with aircraft_make: 'PA-24-260'  asked without it: 'Piper PA-24-260'",
+  "measure it": "24 of 27 reports with every field right\nevent_date      27 of 27\ncity            27 of 27\nstate           27 of 27\nregistration    27 of 27\naircraft_make   24 of 27\naircraft_model  24 of 27\ncfr_part        27 of 27"
+ },
+ "log": [
+  {
+   "section": "the request",
+   "seconds": 0.414,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"Georgia\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137}",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 337,
+    "total_tokens": 401
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"Georgia\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 64,
+     "prompt_tokens": 337,
+     "total_tokens": 401
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from aviation accident reports. For each document the user sends, give these fields.\n\nFields:\n- event_date (string): Date of the accident, YYYY-MM-DD\n- city (string): City or place nearest to the accident site\n- state (string): US state of the accident site, as written in the report\n- registration (string): Aircraft registration number\n- aircraft_make (string): Aircraft manufacturer (make)\n- aircraft_model (string): Aircraft model designation\n- cfr_part (integer): Title 14 CFR part the flight was operated under, as a number\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "On May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings. \nThe wreckage was retained for further examination."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "event_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "city": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "state": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "registration": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_make": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "cfr_part": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "event_date",
+        "city",
+        "state",
+        "registration",
+        "aircraft_make",
+        "aircraft_model",
+        "cfr_part"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "d405b881200d85a1",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three reports",
+   "seconds": 0.323,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"Georgia\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137}",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 337,
+    "total_tokens": 401
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"Georgia\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 64,
+     "prompt_tokens": 337,
+     "total_tokens": 401
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from aviation accident reports. For each document the user sends, give these fields.\n\nFields:\n- event_date (string): Date of the accident, YYYY-MM-DD\n- city (string): City or place nearest to the accident site\n- state (string): US state of the accident site, as written in the report\n- registration (string): Aircraft registration number\n- aircraft_make (string): Aircraft manufacturer (make)\n- aircraft_model (string): Aircraft model designation\n- cfr_part (integer): Title 14 CFR part the flight was operated under, as a number\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "On May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings. \nThe wreckage was retained for further examination."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "event_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "city": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "state": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "registration": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_make": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "cfr_part": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "event_date",
+        "city",
+        "state",
+        "registration",
+        "aircraft_make",
+        "aircraft_model",
+        "cfr_part"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "d405b881200d85a1",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three reports",
+   "seconds": 0.36,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-07-21\", \"city\": \"Malad City\", \"state\": \"Idaho\", \"registration\": \"N8624B\", \"aircraft_make\": \"Enstrom\", \"aircraft_model\": \"F-28F\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 625,
+    "total_tokens": 690
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "382af47f56d1680c",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "three reports",
+   "seconds": 0.376,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-26\", \"city\": \"Seldovia\", \"state\": \"Alaska\", \"registration\": \"N9485P\", \"aircraft_make\": \"Piper\", \"aircraft_model\": \"PA-24-260\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 686,
+    "total_tokens": 753
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "e1c1b79796a75e9f",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "one field for each fact",
+   "seconds": 0.306,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"Georgia\", \"registration\": \"N8288G\", \"aircraft_model\": \"Cessna A188B\", \"cfr_part\": 137}",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 326,
+    "total_tokens": 383
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"Georgia\", \"registration\": \"N8288G\", \"aircraft_model\": \"Cessna A188B\", \"cfr_part\": 137}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 57,
+     "prompt_tokens": 326,
+     "total_tokens": 383
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from aviation accident reports. For each document the user sends, give these fields.\n\nFields:\n- event_date (string): Date of the accident, YYYY-MM-DD\n- city (string): City or place nearest to the accident site\n- state (string): US state of the accident site, as written in the report\n- registration (string): Aircraft registration number\n- aircraft_model (string): Aircraft model designation\n- cfr_part (integer): Title 14 CFR part the flight was operated under, as a number\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "On May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings. \nThe wreckage was retained for further examination."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "event_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "city": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "state": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "registration": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "cfr_part": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "event_date",
+        "city",
+        "state",
+        "registration",
+        "aircraft_model",
+        "cfr_part"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "d405b881200d85a1",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "one field for each fact",
+   "seconds": 0.328,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-07-21\", \"city\": \"Malad City\", \"state\": \"Idaho\", \"registration\": \"N8624B\", \"aircraft_model\": \"Enstrom F-28F\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 614,
+    "total_tokens": 672
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "382af47f56d1680c",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "one field for each fact",
+   "seconds": 0.335,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-26\", \"city\": \"Seldovia\", \"state\": \"Alaska\", \"registration\": \"N9485P\", \"aircraft_model\": \"Piper PA-24-260\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 675,
+    "total_tokens": 735
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "e1c1b79796a75e9f",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.342,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-31\", \"city\": \"Columbus\", \"state\": \"Mississippi\", \"registration\": \"N1277P\", \"aircraft_make\": \"Pipistrel\", \"aircraft_model\": \"D O O Sinus 912\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 490,
+    "total_tokens": 560
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "reply": {
+    "model": "nenya-1",
+    "choices": [
+     {
+      "message": {
+       "content": "{\"event_date\": \"2026-05-31\", \"city\": \"Columbus\", \"state\": \"Mississippi\", \"registration\": \"N1277P\", \"aircraft_make\": \"Pipistrel\", \"aircraft_model\": \"D O O Sinus 912\", \"cfr_part\": 91}",
+       "role": "assistant"
+      },
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "completion_tokens": 70,
+     "prompt_tokens": 490,
+     "total_tokens": 560
+    }
+   },
+   "body": {
+    "model": "nenya",
+    "messages": [
+     {
+      "role": "system",
+      "content": "You extract structured data from aviation accident reports. For each document the user sends, give these fields.\n\nFields:\n- event_date (string): Date of the accident, YYYY-MM-DD\n- city (string): City or place nearest to the accident site\n- state (string): US state of the accident site, as written in the report\n- registration (string): Aircraft registration number\n- aircraft_make (string): Aircraft manufacturer (make)\n- aircraft_model (string): Aircraft model designation\n- cfr_part (integer): Title 14 CFR part the flight was operated under, as a number\n\nAnswer with one JSON object with exactly these keys. Use null for a field the text does not give."
+     },
+     {
+      "role": "user",
+      "content": "On May 31, 2026, about 1236 central daylight time, a Pipistrel D O O Sinus 912, N1277P, was destroyed when it was involved in an accident near Columbus, Mississippi. The pilot was fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nAccording to the airport manager from Columbus-Lowndes County Airport (UBS), Columbus, Mississippi, the pilot was observed arriving at the airport around noon. Airport security video showed the airplane takeoff a short time later.\nPreliminary ADS-B revealed that the airplane departed UBS about 1207 and flew in a northeasterly direction for about 15 minutes. The flight track indicated a turn to the west-southwest in a direction back toward UBS. ADS-B data ended about 8 miles northeast of UBS. \nExamination of the accident site revealed that the airplane was destroyed in a postcrash fire and came to rest upright adjacent to a field, near a rural residential area, about 5 miles northeast of UBS. The main wreckage came to rest on a magnetic heading of 148° at the base of a power transmission pole. The first identified point of contact (FIPC) was a power transmission line about 25 ft southwest of the transmission pole. All major structural components of the airplane were located at the accident site.\nThe airplane was recovered to a secure facility for further examination."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 800,
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "record",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "event_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "city": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "state": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "registration": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_make": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "aircraft_model": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "cfr_part": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       },
+       "required": [
+        "event_date",
+        "city",
+        "state",
+        "registration",
+        "aircraft_make",
+        "aircraft_model",
+        "cfr_part"
+       ],
+       "additionalProperties": false
+      }
+     }
+    }
+   },
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "453d2def08acca18",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.317,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-23\", \"city\": \"Doerun\", \"state\": \"Georgia\", \"registration\": \"N8288G\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"A188B\", \"cfr_part\": 137}",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 337,
+    "total_tokens": 401
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "d405b881200d85a1",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.362,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-07-21\", \"city\": \"Malad City\", \"state\": \"Idaho\", \"registration\": \"N8624B\", \"aircraft_make\": \"Enstrom\", \"aircraft_model\": \"F-28F\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 625,
+    "total_tokens": 690
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "382af47f56d1680c",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.36,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-26\", \"city\": \"Seldovia\", \"state\": \"Alaska\", \"registration\": \"N9485P\", \"aircraft_make\": \"Piper\", \"aircraft_model\": \"PA-24-260\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 686,
+    "total_tokens": 753
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "e1c1b79796a75e9f",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.332,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-02\", \"city\": \"Bennett\", \"state\": \"Iowa\", \"registration\": \"N26KL\", \"aircraft_make\": \"Robinson Helicopter Company\", \"aircraft_model\": \"R44 II\", \"cfr_part\": 137}",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 409,
+    "total_tokens": 475
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "2374b312d6421706",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.306,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-10-08\", \"city\": \"Anderson\", \"state\": \"Indiana\", \"registration\": \"N9068V\", \"aircraft_make\": \"Mooney\", \"aircraft_model\": \"M20F\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 384,
+    "total_tokens": 445
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "314a9812f02ac7db",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.367,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-10-19\", \"city\": \"Springfield\", \"state\": \"Missouri\", \"registration\": \"N117RF\", \"aircraft_make\": \"Consolidated Aeronautics Inc.\", \"aircraft_model\": \"Lake LA-4-200\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 514,
+    "total_tokens": 585
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "a1aa1bece65dbe7d",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.337,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-07\", \"city\": \"Provo\", \"state\": \"Utah\", \"registration\": \"N1842E\", \"aircraft_make\": \"Textron Aviation Inc.\", \"aircraft_model\": \"172S\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 770,
+    "total_tokens": 834
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "1e9292807229e8f8",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.314,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-07-10\", \"city\": \"Grand Junction\", \"state\": \"Colorado\", \"registration\": \"N812MM\", \"aircraft_make\": \"Vans Aircraft Inc\", \"aircraft_model\": \"RV-12\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 395,
+    "total_tokens": 458
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "e135b5b0d2ceb828",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.328,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-27\", \"city\": \"New Smyrna Beach\", \"state\": \"Florida\", \"registration\": \"N2368P\", \"aircraft_make\": \"Piper\", \"aircraft_model\": \"PA-18A 150\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 487,
+    "total_tokens": 554
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "3d1d6957c2b6e919",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.353,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-10-12\", \"city\": \"Abita Springs\", \"state\": \"Louisiana\", \"registration\": \"N9859W\", \"aircraft_make\": \"Piper\", \"aircraft_model\": \"PA-28-140\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 585,
+    "total_tokens": 651
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "d5b8200f878e9919",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.346,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-06-12\", \"city\": \"Hillsboro\", \"state\": \"Oregon\", \"registration\": \"N10CF\", \"aircraft_make\": \"Lancair\", \"aircraft_model\": \"235\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 1064,
+    "total_tokens": 1126
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "deac6235b048a50b",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.313,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-07-16\", \"city\": \"Yuba City\", \"state\": \"California\", \"registration\": \"N98GB\", \"aircraft_make\": \"Vans\", \"aircraft_model\": \"RV-4\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 484,
+    "total_tokens": 546
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "8681e6715bf78720",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.341,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-22\", \"city\": \"Comanche\", \"state\": \"Texas\", \"registration\": \"N4556Q\", \"aircraft_make\": \"Piper\", \"aircraft_model\": \"PA-32R-300\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 550,
+    "total_tokens": 615
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "478c78cdb6588172",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.33,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-06-24\", \"city\": \"Pasco\", \"state\": \"Washington\", \"registration\": \"N3877V\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"195\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 871,
+    "total_tokens": 932
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "4ad8adb61d65039b",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.37,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-30\", \"city\": \"Ithaca\", \"state\": \"New York\", \"registration\": \"N6185V\", \"aircraft_make\": \"Consolidated Aeronautics Inc.\", \"aircraft_model\": \"Lake LA-4-200\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 1160,
+    "total_tokens": 1233
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "692b07813064947c",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.327,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-09-08\", \"city\": \"Roswell\", \"state\": \"New Mexico\", \"registration\": \"N393JW\", \"aircraft_make\": \"Beech\", \"aircraft_model\": \"200\", \"cfr_part\": 135}",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 603,
+    "total_tokens": 665
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "ad41d4b0409713d1",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.323,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-09-18\", \"city\": \"Creswell\", \"state\": \"North Carolina\", \"registration\": \"N50141\", \"aircraft_make\": \"Bell\", \"aircraft_model\": \"206B-III\", \"cfr_part\": 137}",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 356,
+    "total_tokens": 419
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "c9ae47d79d1175e5",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.338,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-05-16\", \"city\": \"Lee’s Summit\", \"state\": \"Missouri\", \"registration\": \"N284ST\", \"aircraft_make\": \"Vertical Aviation Technologies\", \"aircraft_model\": \"300L Hummingbird\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 548,
+    "total_tokens": 614
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "64292592f4d8062f",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.347,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-07-14\", \"city\": \"Fredericksburg\", \"state\": \"Virginia\", \"registration\": \"N448VQ\", \"aircraft_make\": \"Montana Coyote\", \"aircraft_model\": \"Montana Coyote\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 758,
+    "total_tokens": 825
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "96929f94edd4ff95",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.337,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-07-13\", \"city\": \"Larkspur\", \"state\": \"Colorado\", \"registration\": \"N665TE\", \"aircraft_make\": \"Tag Aviation Pty Ltd\", \"aircraft_model\": \"Titanium Explorer\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 712,
+    "total_tokens": 777
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "07f58c74881dbfdb",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.313,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-09\", \"city\": \"Salmon\", \"state\": \"Idaho\", \"registration\": \"N247JP\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"208B\", \"cfr_part\": 135}",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 508,
+    "total_tokens": 570
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "13481b6441265af4",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.323,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-10-07\", \"city\": \"Bedford\", \"state\": \"Pennsylvania\", \"registration\": \"N600AL\", \"aircraft_make\": \"Cessna\", \"aircraft_model\": \"525\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 520,
+    "total_tokens": 581
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "4fd508e19f0e2aa9",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.309,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-06-25\", \"city\": \"Dome\", \"state\": \"Arizona\", \"registration\": \"N6040F\", \"aircraft_make\": \"Beech\", \"aircraft_model\": \"S35\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 407,
+    "total_tokens": 469
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "9ceb529f64351d69",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.327,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-07-14\", \"city\": \"Canton\", \"state\": \"Texas\", \"registration\": \"N1164K\", \"aircraft_make\": \"Luscombe\", \"aircraft_model\": \"8A\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 875,
+    "total_tokens": 937
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "c2eaa39d412b6720",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.34,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-10-06\", \"city\": \"Lahmansville\", \"state\": \"West Virginia\", \"registration\": \"N9390F\", \"aircraft_make\": \"Hughes\", \"aircraft_model\": \"269B\", \"cfr_part\": 91}",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 1821,
+    "total_tokens": 1885
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "1bcb3b269398af36",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  },
+  {
+   "section": "measure it",
+   "seconds": 0.337,
+   "model": "nenya-1",
+   "finish_reason": "stop",
+   "content": "{\"event_date\": \"2026-08-14\", \"city\": \"St. Louis\", \"state\": \"Missouri\", \"registration\": \"N406JS\", \"aircraft_make\": \"Gulfstream Aerospace\", \"aircraft_model\": \"G-IV\", \"cfr_part\": 135}",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 741,
+    "total_tokens": 806
+   },
+   "confidence": null,
+   "tool_calls": null,
+   "request": {
+    "messages": 2,
+    "last_role": "user",
+    "last_sha": "df145c5710a54f70",
+    "tools": 0,
+    "keys": [
+     "max_tokens",
+     "response_format",
+     "temperature"
+    ]
+   }
+  }
+ ]
+}

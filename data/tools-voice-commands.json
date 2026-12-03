@@ -1,0 +1,634 @@
+{
+ "what": "Real rows of the test set benchmarks/data/classification_real/massive_intent.jsonl, copied unchanged, each with the slots MASSIVE's annotators marked in it (`annotated`, the public file's annot_utt) and the tool of this cookbook that answers its intent (`tool`).",
+ "source": "MASSIVE 1.1 (Amazon; FitzGerald et al. 2022), en-US test split",
+ "licence": "CC-BY-4.0",
+ "tool_for": {
+  "add calendar event or reminder": "add_calendar_event",
+  "check calendar": "get_calendar",
+  "ask date or time": "get_date_time",
+  "check email": "check_email",
+  "send email": "send_email",
+  "check weather": "get_weather",
+  "get news": "get_news",
+  "play music": "play_music",
+  "post on social media": "post_to_social_media",
+  "find recipe": "find_recipe",
+  "chit-chat or odd request": "no_matching_tool",
+  "factual question": "no_matching_tool"
+ },
+ "argument_for": {
+  "add_calendar_event": {
+   "event_name": "title",
+   "date": "date",
+   "time": "time",
+   "timeofday": "time",
+   "place_name": "place"
+  },
+  "get_calendar": {
+   "date": "date",
+   "event_name": "event"
+  },
+  "get_date_time": {
+   "place_name": "place",
+   "time_zone": "place"
+  },
+  "check_email": {
+   "person": "sender",
+   "relation": "sender"
+  },
+  "send_email": {
+   "person": "to",
+   "relation": "to",
+   "email_address": "to"
+  },
+  "get_weather": {
+   "place_name": "place",
+   "date": "date"
+  },
+  "get_news": {
+   "news_topic": "topic",
+   "media_type": "source"
+  },
+  "play_music": {
+   "song_name": "query",
+   "artist_name": "query",
+   "music_genre": "query",
+   "playlist_name": "query"
+  },
+  "post_to_social_media": {
+   "media_type": "network"
+  },
+  "find_recipe": {
+   "food_type": "dish",
+   "meal_type": "dish"
+  }
+ },
+ "examples": [
+  {
+   "id": "1722",
+   "text": "what is the minimum temperature of london",
+   "intent": "check weather",
+   "annotated": "what is the minimum [weather_descriptor : temperature] of [place_name : london]",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 1722)"
+  },
+  {
+   "id": "10107",
+   "text": "i need a recipe of veg pulav",
+   "intent": "find recipe",
+   "annotated": "i need a recipe of [food_type : veg pulav]",
+   "tool": "find_recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10107)"
+  },
+  {
+   "id": "2438",
+   "text": "send tech news",
+   "intent": "get news",
+   "annotated": "send [news_topic : tech] news",
+   "tool": "get_news",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2438)"
+  },
+  {
+   "id": "2717",
+   "text": "i want to hear purple haze",
+   "intent": "play music",
+   "annotated": "i want to hear [song_name : purple haze]",
+   "tool": "play_music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2717)"
+  },
+  {
+   "id": "16356",
+   "text": "did i email tom on the subject of gun control",
+   "intent": "check email",
+   "annotated": "did i email [person : tom] on the subject of gun control",
+   "tool": "check_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16356)"
+  },
+  {
+   "id": "5997",
+   "text": "what time is it in central time zone",
+   "intent": "ask date or time",
+   "annotated": "what time is it in [time_zone : central] time zone",
+   "tool": "get_date_time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 5997)"
+  }
+ ],
+ "nothing_fits": [
+  {
+   "id": "14912",
+   "text": "where was president madison born",
+   "intent": "factual question",
+   "annotated": "where was president [person : madison] born",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14912)"
+  },
+  {
+   "id": "14449",
+   "text": "does pink have a new baby",
+   "intent": "factual question",
+   "annotated": "does [person : pink] have a new baby",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14449)"
+  }
+ ],
+ "made_up": [
+  {
+   "id": "7693",
+   "text": "do i have anything planned for the twenty first",
+   "intent": "check calendar",
+   "annotated": "do i have anything planned for the [date : twenty first]",
+   "tool": "get_calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7693)"
+  },
+  {
+   "id": "6815",
+   "text": "remind me my mom's birthday a week before",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me my [relation : mom's] [event_name : birthday] [time : a week before]",
+   "tool": "add_calendar_event",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6815)"
+  }
+ ],
+ "sample": [
+  {
+   "id": "7718",
+   "text": "hey send a meeting invite to mr. ross for this friday's meeting and block my calendar for friday afternoon",
+   "intent": "add calendar event or reminder",
+   "annotated": "hey send a [event_name : meeting] invite to [person : mr. ross] for [date : this friday's] meeting and block my calendar for [date : friday afternoon]",
+   "tool": "add_calendar_event",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7718)"
+  },
+  {
+   "id": "614",
+   "text": "start playlist",
+   "intent": "play music",
+   "annotated": "start playlist",
+   "tool": "play_music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 614)"
+  },
+  {
+   "id": "1722",
+   "text": "what is the minimum temperature of london",
+   "intent": "check weather",
+   "annotated": "what is the minimum [weather_descriptor : temperature] of [place_name : london]",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 1722)"
+  },
+  {
+   "id": "12999",
+   "text": "how old is mariah carey",
+   "intent": "factual question",
+   "annotated": "how old is [person : mariah carey]",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 12999)"
+  },
+  {
+   "id": "7693",
+   "text": "do i have anything planned for the twenty first",
+   "intent": "check calendar",
+   "annotated": "do i have anything planned for the [date : twenty first]",
+   "tool": "get_calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7693)"
+  },
+  {
+   "id": "6785",
+   "text": "what is my next reminder",
+   "intent": "check calendar",
+   "annotated": "what is my next reminder",
+   "tool": "get_calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6785)"
+  },
+  {
+   "id": "13473",
+   "text": "when was the us got freedom",
+   "intent": "factual question",
+   "annotated": "when was the [place_name : us] got freedom",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13473)"
+  },
+  {
+   "id": "16559",
+   "text": "send a reply to mike with the answer four hundred and thirty from his email he sent this morning",
+   "intent": "send email",
+   "annotated": "send a reply to [person : mike] with the answer four hundred and thirty from his email he sent this [timeofday : morning]",
+   "tool": "send_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16559)"
+  },
+  {
+   "id": "6815",
+   "text": "remind me my mom's birthday a week before",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me my [relation : mom's] [event_name : birthday] [time : a week before]",
+   "tool": "add_calendar_event",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6815)"
+  },
+  {
+   "id": "10107",
+   "text": "i need a recipe of veg pulav",
+   "intent": "find recipe",
+   "annotated": "i need a recipe of [food_type : veg pulav]",
+   "tool": "find_recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10107)"
+  },
+  {
+   "id": "7455",
+   "text": "remind me about the party tomorrow",
+   "intent": "add calendar event or reminder",
+   "annotated": "remind me about the [event_name : party] [date : tomorrow]",
+   "tool": "add_calendar_event",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7455)"
+  },
+  {
+   "id": "3507",
+   "text": "is there snow in the forecast",
+   "intent": "check weather",
+   "annotated": "is there [weather_descriptor : snow] in the forecast",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3507)"
+  },
+  {
+   "id": "9977",
+   "text": "please search the internet and display the suitable youtube videos for cooking italian foods",
+   "intent": "find recipe",
+   "annotated": "please search the internet and display the suitable [media_type : youtube videos] for cooking [food_type : italian] foods",
+   "tool": "find_recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 9977)"
+  },
+  {
+   "id": "5758",
+   "text": "how's the weather in the capital city",
+   "intent": "check weather",
+   "annotated": "how's the weather in [place_name : the capital city]",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 5758)"
+  },
+  {
+   "id": "4477",
+   "text": "play song next",
+   "intent": "play music",
+   "annotated": "play song next",
+   "tool": "play_music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 4477)"
+  },
+  {
+   "id": "16703",
+   "text": "i would like to reply to the most recent email",
+   "intent": "send email",
+   "annotated": "i would like to reply to the most recent email",
+   "tool": "send_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16703)"
+  },
+  {
+   "id": "299",
+   "text": "what is the weather",
+   "intent": "check weather",
+   "annotated": "what is the weather",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 299)"
+  },
+  {
+   "id": "17052",
+   "text": "search nandy",
+   "intent": "check email",
+   "annotated": "search nandy",
+   "tool": "check_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 17052)"
+  },
+  {
+   "id": "4400",
+   "text": "what are the trending articles on the new york times",
+   "intent": "get news",
+   "annotated": "what are the trending articles on the [media_type : new york times]",
+   "tool": "get_news",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 4400)"
+  },
+  {
+   "id": "17123",
+   "text": "email form for regional v. p.",
+   "intent": "send email",
+   "annotated": "email form for [relation : regional v. p.]",
+   "tool": "send_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 17123)"
+  },
+  {
+   "id": "15598",
+   "text": "open company name and find complaints",
+   "intent": "post on social media",
+   "annotated": "open [business_name : company name] and find complaints",
+   "tool": "post_to_social_media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15598)"
+  },
+  {
+   "id": "5301",
+   "text": "what is the weather going to be like on march twentieth two thousand and seventeen",
+   "intent": "check weather",
+   "annotated": "what is the weather going to be like on [date : march twentieth two thousand and seventeen]",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 5301)"
+  },
+  {
+   "id": "1202",
+   "text": "present time in new york",
+   "intent": "ask date or time",
+   "annotated": "present time in [place_name : new york]",
+   "tool": "get_date_time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 1202)"
+  },
+  {
+   "id": "2438",
+   "text": "send tech news",
+   "intent": "get news",
+   "annotated": "send [news_topic : tech] news",
+   "tool": "get_news",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2438)"
+  },
+  {
+   "id": "15789",
+   "text": "olly do i have any new emails",
+   "intent": "check email",
+   "annotated": "olly do i have any new emails",
+   "tool": "check_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15789)"
+  },
+  {
+   "id": "2717",
+   "text": "i want to hear purple haze",
+   "intent": "play music",
+   "annotated": "i want to hear [song_name : purple haze]",
+   "tool": "play_music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2717)"
+  },
+  {
+   "id": "41",
+   "text": "i want the status on my screen brightness",
+   "intent": "chit-chat or odd request",
+   "annotated": "i want the status on my screen brightness",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 41)"
+  },
+  {
+   "id": "14033",
+   "text": "tell me when obama was born",
+   "intent": "factual question",
+   "annotated": "tell me when [person : obama] was born",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14033)"
+  },
+  {
+   "id": "9955",
+   "text": "show me a video on cooking fried chicken",
+   "intent": "find recipe",
+   "annotated": "show me a [media_type : video] on cooking [food_type : fried chicken]",
+   "tool": "find_recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 9955)"
+  },
+  {
+   "id": "5703",
+   "text": "time now",
+   "intent": "ask date or time",
+   "annotated": "time now",
+   "tool": "get_date_time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 5703)"
+  },
+  {
+   "id": "10023",
+   "text": "what do i need to make lamb pathia",
+   "intent": "find recipe",
+   "annotated": "what do i need to make [food_type : lamb pathia]",
+   "tool": "find_recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10023)"
+  },
+  {
+   "id": "9941",
+   "text": "how do i cook butter chicken",
+   "intent": "find recipe",
+   "annotated": "how do i [cooking_type : cook] [food_type : butter chicken]",
+   "tool": "find_recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 9941)"
+  },
+  {
+   "id": "7449",
+   "text": "please schedule a meeting with this person",
+   "intent": "add calendar event or reminder",
+   "annotated": "please schedule a [event_name : meeting] with this person",
+   "tool": "add_calendar_event",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7449)"
+  },
+  {
+   "id": "3586",
+   "text": "what is the weather in beijing",
+   "intent": "check weather",
+   "annotated": "what is the weather in [place_name : beijing]",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3586)"
+  },
+  {
+   "id": "14917",
+   "text": "when's mark lanegan's next album out",
+   "intent": "factual question",
+   "annotated": "when's [person : mark lanegan's] next album out",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 14917)"
+  },
+  {
+   "id": "15721",
+   "text": "tweet a disgusted face about mcdonalds",
+   "intent": "post on social media",
+   "annotated": "[media_type : tweet] a disgusted face about [business_name : mcdonalds]",
+   "tool": "post_to_social_media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15721)"
+  },
+  {
+   "id": "4487",
+   "text": "will it be raining on thursday",
+   "intent": "check weather",
+   "annotated": "will it be [weather_descriptor : raining] on [date : thursday]",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 4487)"
+  },
+  {
+   "id": "13867",
+   "text": "where is yosemite park",
+   "intent": "factual question",
+   "annotated": "where is [place_name : yosemite park]",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13867)"
+  },
+  {
+   "id": "16401",
+   "text": "text an email to donna hey what are you doing today",
+   "intent": "send email",
+   "annotated": "text an email to [person : donna] hey what are you doing [date : today]",
+   "tool": "send_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16401)"
+  },
+  {
+   "id": "10081",
+   "text": "tell me how to cook meatballs",
+   "intent": "find recipe",
+   "annotated": "tell me how to cook [food_type : meatballs]",
+   "tool": "find_recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10081)"
+  },
+  {
+   "id": "6596",
+   "text": "when i came back from this place",
+   "intent": "chit-chat or odd request",
+   "annotated": "when i came back from [place_name : this place]",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6596)"
+  },
+  {
+   "id": "5678",
+   "text": "august fifteenth is what day of the week",
+   "intent": "ask date or time",
+   "annotated": "[date : august fifteenth] is what day of the week",
+   "tool": "get_date_time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 5678)"
+  },
+  {
+   "id": "2198",
+   "text": "what day of the week was december four one thousand nine hundred and eighty two",
+   "intent": "ask date or time",
+   "annotated": "what day of the week was [date : december four one thousand nine hundred and eighty two]",
+   "tool": "get_date_time",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 2198)"
+  },
+  {
+   "id": "6293",
+   "text": "hey olly i met one of my old classmates today",
+   "intent": "chit-chat or odd request",
+   "annotated": "hey olly i met one of my old classmates [date : today]",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6293)"
+  },
+  {
+   "id": "366",
+   "text": "please tell me the latest news",
+   "intent": "get news",
+   "annotated": "please tell me the latest news",
+   "tool": "get_news",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 366)"
+  },
+  {
+   "id": "5721",
+   "text": "show me tomorrows weather in this area",
+   "intent": "check weather",
+   "annotated": "show me [date : tomorrows] weather in [place_name : this area]",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 5721)"
+  },
+  {
+   "id": "16029",
+   "text": "please compose a new email to coworker",
+   "intent": "send email",
+   "annotated": "please compose a new email to [relation : coworker]",
+   "tool": "send_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16029)"
+  },
+  {
+   "id": "10016",
+   "text": "thanksgiving turkey cooking procedure in five sentences is what",
+   "intent": "find recipe",
+   "annotated": "[food_type : thanksgiving turkey] cooking procedure in five sentences is what",
+   "tool": "find_recipe",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 10016)"
+  },
+  {
+   "id": "13154",
+   "text": "do you know jessica snout's phone number",
+   "intent": "factual question",
+   "annotated": "do you know [person : jessica snout's] phone number",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13154)"
+  },
+  {
+   "id": "6411",
+   "text": "what's the weather next wednesday",
+   "intent": "check weather",
+   "annotated": "what's the weather next [date : wednesday]",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6411)"
+  },
+  {
+   "id": "15444",
+   "text": "two thumbs down at companyname",
+   "intent": "post on social media",
+   "annotated": "two thumbs down [business_name : at companyname]",
+   "tool": "post_to_social_media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15444)"
+  },
+  {
+   "id": "16356",
+   "text": "did i email tom on the subject of gun control",
+   "intent": "check email",
+   "annotated": "did i email [person : tom] on the subject of gun control",
+   "tool": "check_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16356)"
+  },
+  {
+   "id": "13926",
+   "text": "what is the birthday of hemingway",
+   "intent": "factual question",
+   "annotated": "what is the birthday of [person : hemingway]",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 13926)"
+  },
+  {
+   "id": "17098",
+   "text": "show me any emails received in the last hour",
+   "intent": "check email",
+   "annotated": "show me any emails received in the [time : last hour]",
+   "tool": "check_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 17098)"
+  },
+  {
+   "id": "7319",
+   "text": "what is going on today from two four p. m.",
+   "intent": "check calendar",
+   "annotated": "what is going on [date : today] from [time : two four p. m.]",
+   "tool": "get_calendar",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 7319)"
+  },
+  {
+   "id": "6424",
+   "text": "hello how is your day",
+   "intent": "chit-chat or odd request",
+   "annotated": "hello how is your day",
+   "tool": "no_matching_tool",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 6424)"
+  },
+  {
+   "id": "5339",
+   "text": "low cooling condition",
+   "intent": "check weather",
+   "annotated": "low cooling condition",
+   "tool": "get_weather",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 5339)"
+  },
+  {
+   "id": "16131",
+   "text": "this new email should be added to my contact",
+   "intent": "send email",
+   "annotated": "this new email should be added to my contact",
+   "tool": "send_email",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 16131)"
+  },
+  {
+   "id": "3911",
+   "text": "i want to hear any songs that got grammys this year",
+   "intent": "play music",
+   "annotated": "i want to hear any songs that got grammys this year",
+   "tool": "play_music",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 3911)"
+  },
+  {
+   "id": "15610",
+   "text": "post a tweet as follows very bad follow up by a. b. c. company not satisfied in my account",
+   "intent": "post on social media",
+   "annotated": "post a [media_type : tweet] as follows very bad follow up by a. b. c. company not satisfied in my account",
+   "tool": "post_to_social_media",
+   "url": "https://huggingface.co/datasets/AmazonScience/massive (en-US test, id 15610)"
+  }
+ ]
+}

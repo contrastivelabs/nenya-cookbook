@@ -1,0 +1,443 @@
+{
+ "what": "Real documents of the test set benchmarks/data/extraction_real/nhtsa.jsonl (sha256 40a0d8963b4491f1), copied unchanged. `answer` is the test set's: the value of the public record the document was written from, or null when the document does not state it.",
+ "source": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2025-2026.zip",
+ "licence": "US federal government record (NHTSA ODI), public domain",
+ "kind": "vehicle safety complaint",
+ "fields": [
+  {
+   "name": "make",
+   "type": "string",
+   "description": "Vehicle make (brand)"
+  },
+  {
+   "name": "model",
+   "type": "string",
+   "description": "Vehicle model name, without the make"
+  },
+  {
+   "name": "model_year",
+   "type": "integer",
+   "description": "Vehicle model year"
+  },
+  {
+   "name": "mileage",
+   "type": "integer",
+   "description": "Odometer reading in miles when the problem happened"
+  },
+  {
+   "name": "repair_cost_usd",
+   "type": "number",
+   "description": "Cost of the repair in US dollars"
+  }
+ ],
+ "examples": [
+  {
+   "id": "nhtsa-11719092",
+   "document": "The contact owns a 2024 Jeep Wrangler 4XE. The contact received notification of NHTSA Campaign Number: 25V766000 (Engine); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while driving at highway speeds, the vehicle was unstable. The were an abnormally loud sound coming from the engine while driving. The failure was more noticeable while driving in EV Mode. The contact stated that the vehicle had been removed from the Manufacturer's website for sale and that there were lawsuits involving the vehicle. The dealer was contacted and confirmed that there was no fix available. The manufacturer was made aware of the issue and opened a case. The manufacturer referred the contact to the NHTSA Hotline to report the failure. The failure mileage was 14,317.",
+   "answer": {
+    "make": "Jeep",
+    "model": "Wrangler 4XE",
+    "model_year": 2024,
+    "mileage": 14317,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11719092",
+   "date": "2026-02-19",
+   "tokens": 180
+  },
+  {
+   "id": "nhtsa-11759127",
+   "document": "The contact owns a 2018 Ram 2500. The contact stated that while driving approximately 35-40 MPH and depressing the brake, the vehicle slid in the rain. The ABS, traction control, and engine warning lights were illuminated. The contact received notification of NHTSA Campaign Number: 24V896000 (Service Brakes, Hydraulic). The local dealer was contacted, and the vehicle was diagnosed, and it was determined that the hydraulic control unit needed to be replaced. The vehicle was not repaired. The manufacturer was contacted and opened a case The contact was unable to reach a supervisor to escalate the issue. The phone call was disconnected before the connection with the supervisor. The approximate failure mileage was 150,000.",
+   "answer": {
+    "make": "Ram",
+    "model": "2500",
+    "model_year": 2018,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11759127",
+   "date": "2026-08-24",
+   "tokens": 147
+  },
+  {
+   "id": "nhtsa-11736261",
+   "document": "The contact owns a 2018 Jeep Cherokee. The contact stated that while driving at an undisclosed speed, the 4WD warning light illuminated, rendering the 4WD inoperable. The vehicle automatically switched to the Rear Wheel Drive mode. The vehicle was taken to both an independent mechanic and the dealer, who determined that the PTU had failed and needed to be replaced, but the part was on backorder. The vehicle was not repaired. The contact related the failure to NHTSA Campaign Number: 25V011000 (Power Train); however, the VIN was not included in the recall. The manufacturer was not made aware of the failure. The failure mileage was approximately 110,000.",
+   "answer": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2018,
+    "mileage": 110000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11736261",
+   "date": "2026-05-07",
+   "tokens": 142
+  }
+ ],
+ "sample": [
+  {
+   "id": "nhtsa-11719092",
+   "document": "The contact owns a 2024 Jeep Wrangler 4XE. The contact received notification of NHTSA Campaign Number: 25V766000 (Engine); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while driving at highway speeds, the vehicle was unstable. The were an abnormally loud sound coming from the engine while driving. The failure was more noticeable while driving in EV Mode. The contact stated that the vehicle had been removed from the Manufacturer's website for sale and that there were lawsuits involving the vehicle. The dealer was contacted and confirmed that there was no fix available. The manufacturer was made aware of the issue and opened a case. The manufacturer referred the contact to the NHTSA Hotline to report the failure. The failure mileage was 14,317.",
+   "answer": {
+    "make": "Jeep",
+    "model": "Wrangler 4XE",
+    "model_year": 2024,
+    "mileage": 14317,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11719092",
+   "date": "2026-02-19",
+   "tokens": 180
+  },
+  {
+   "id": "nhtsa-11759127",
+   "document": "The contact owns a 2018 Ram 2500. The contact stated that while driving approximately 35-40 MPH and depressing the brake, the vehicle slid in the rain. The ABS, traction control, and engine warning lights were illuminated. The contact received notification of NHTSA Campaign Number: 24V896000 (Service Brakes, Hydraulic). The local dealer was contacted, and the vehicle was diagnosed, and it was determined that the hydraulic control unit needed to be replaced. The vehicle was not repaired. The manufacturer was contacted and opened a case The contact was unable to reach a supervisor to escalate the issue. The phone call was disconnected before the connection with the supervisor. The approximate failure mileage was 150,000.",
+   "answer": {
+    "make": "Ram",
+    "model": "2500",
+    "model_year": 2018,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11759127",
+   "date": "2026-08-24",
+   "tokens": 147
+  },
+  {
+   "id": "nhtsa-11736261",
+   "document": "The contact owns a 2018 Jeep Cherokee. The contact stated that while driving at an undisclosed speed, the 4WD warning light illuminated, rendering the 4WD inoperable. The vehicle automatically switched to the Rear Wheel Drive mode. The vehicle was taken to both an independent mechanic and the dealer, who determined that the PTU had failed and needed to be replaced, but the part was on backorder. The vehicle was not repaired. The contact related the failure to NHTSA Campaign Number: 25V011000 (Power Train); however, the VIN was not included in the recall. The manufacturer was not made aware of the failure. The failure mileage was approximately 110,000.",
+   "answer": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2018,
+    "mileage": 110000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11736261",
+   "date": "2026-05-07",
+   "tokens": 142
+  },
+  {
+   "id": "nhtsa-11729012",
+   "document": "The contact's ex-wife owns a 2012 Dodge Ram 1500. The contact stated that while his ex-wife was driving at an undisclosed speed, the vehicle stalled. There was no warning light illuminated. The driver shifted into park(P) and then restarted the vehicle. The contact stated that the starter and key fob were replaced twice. The vehicle was not diagnosed or repaired by an independent mechanic or dealer. The contact related the failure to NHTSA Campaign Number: 23V265000 (Power Train); however, the VIN was not included in the recall. The manufacturer was not made aware of the failure. The failure mileage was 165,353.",
+   "answer": {
+    "make": "Dodge",
+    "model": "Ram 1500",
+    "model_year": 2012,
+    "mileage": 165353,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11729012",
+   "date": "2026-04-03",
+   "tokens": 134
+  },
+  {
+   "id": "nhtsa-11737767",
+   "document": "The contact owns a 2021 Honda Pilot. The contact stated that while driving at an undisclosed speed, the vehicle's rear brakes rub significantly to the point of prematurely wearing out the brake pads. Additionally, the instrument panel is failing and displaying all warning lights, and the side mirrors flicker while driving. The vehicle was taken to a local dealer where it was diagnosed to be NHTSA Campaign Number: 20V439000 (BACK OVER PREVENTION, ELECTRICAL SYSTEM) however, the VIN was not included in the recall repair. The vehicle was not repaired. The manufacturer was not notified of the failure. The failure mileage was 75,670.",
+   "answer": {
+    "make": "Honda",
+    "model": "Pilot",
+    "model_year": 2021,
+    "mileage": 75670,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11737767",
+   "date": "2026-05-14",
+   "tokens": 134
+  },
+  {
+   "id": "nhtsa-11763715",
+   "document": "The contact owns a 2023 Nissan Ariya. The contact stated that while driving 75 MPH and attempting to accelerate, the vehicle failed to respond and lost automotive power. There was no warning light illuminated. The contact pulled over to the side of the road, restarted the vehicle, and continued driving. The vehicle was taken to a dealer to be diagnosed; however, the dealer was unable to duplicate the failure. The vehicle was not repaired. The contact associated the failure with NHTSA Campaign Number: 23V657000 (ELECTRICAL SYSTEM). The manufacturer was notified of the failure. The failure mileage was 21,000.",
+   "answer": {
+    "make": "Nissan",
+    "model": "Ariya",
+    "model_year": 2023,
+    "mileage": 21000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11763715",
+   "date": "2026-09-11",
+   "tokens": 130
+  },
+  {
+   "id": "nhtsa-11751856",
+   "document": "The contact owns a 2021 Yamaha XMAX 300 Motorcycle. The contact stated that shortly after the motorcycle was repaired under NHTSA Campaign Number: 25V778000 (ENGINE AND ENGINE COOLING); while riding approximately 55 MPH, the motorcycle suddenly decelerated and stalled. The motorcycle was towed to a local mechanic nearby and the contact was informed that the cam shaft bolt was missing from the motorcycle. The motorcycle was later towed back to the local dealer, and the contact was informed that the cam shaft bolt had sheared off. The motorcycle was repaired by the dealer, but the contact was not provided the information about the repair. After retrieving and starting the motorcycle, engine oil immediately started pouring from the engine onto the ground. The cause of the failure was not yet determined. The manufacturer was notified of the failure. The failure mileage was 2,900.",
+   "answer": {
+    "make": "Yamaha",
+    "model": "XMAX",
+    "model_year": 2021,
+    "mileage": 2900,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11751856",
+   "date": "2026-07-21",
+   "tokens": 179
+  },
+  {
+   "id": "nhtsa-11777097",
+   "document": "The contact owns a 2025 Kia Sportage. The contact stated that while driving at approximately 60 MPH, there was a booming sound coming from the vehicle. After driving to work and parking the vehicle, the contact discovered that the fixed front glass panel between the windshield and panoramic sunroof had shattered. There was no impact to cause the failure. The local dealer was notified of the failure. The cause of the failure was not yet determined. The failure mileage was 39,753.",
+   "answer": {
+    "make": "Kia",
+    "model": "Sportage",
+    "model_year": 2025,
+    "mileage": 39753,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11777097",
+   "date": "2026-11-10",
+   "tokens": 98
+  },
+  {
+   "id": "nhtsa-11749011",
+   "document": "The contact owns a 2017 Chrysler Pacifica. The contact stated that while driving at 60 MPH, the steering wheel would stick when turned approximately to the one o'clock position, requiring to be jerked to operate as intended. The contact stated that when the failure occurred, the auto start-stop warning light illuminated, and the check engine warning light would intermittently flash on and off. The dealer and the manufacturer were not made aware of the failure. No further information was available. The failure mileage was approximately 123,630.",
+   "answer": {
+    "make": "Chrysler",
+    "model": "Pacifica",
+    "model_year": 2017,
+    "mileage": 123630,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11749011",
+   "date": "2026-07-08",
+   "tokens": 107
+  },
+  {
+   "id": "nhtsa-11761689",
+   "document": "The contact owns a 2016 Honda Civic. The contact stated while driving 50 MPH, the steering wheel jerked, and the steering wheel was sticking. The contact stated that the failure was a known failure with the vehicle. The contact referenced an unknown recall; however, the VIN was not associated with a recall associated with the failure. The dealer was made aware of the failure by phone. The failure mileage was approximately 1,000.",
+   "answer": {
+    "make": "Honda",
+    "model": "Civic",
+    "model_year": 2016,
+    "mileage": 1000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11761689",
+   "date": "2026-09-02",
+   "tokens": 89
+  },
+  {
+   "id": "nhtsa-11757023",
+   "document": "The contact owns a 2019 Ford Expedition. The contact was unable to extend the driver’s side seat belt to securely buckle the seat belt. The failure was a recurring failure. The \"Supplemental Restraint System\" warning light was illuminated. The dealer was contacted and associated the failure with NHTSA Campaign Number: 24V099000 (Seat Belts); however, the remedy was not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was made aware of the failure and referred the contact to the NHTSA Hotline to report the failure. The failure mileage was approximately 128,270.",
+   "answer": {
+    "make": "Ford",
+    "model": "Expedition",
+    "model_year": 2019,
+    "mileage": 128270,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11757023",
+   "date": "2026-08-14",
+   "tokens": 137
+  },
+  {
+   "id": "nhtsa-11709065",
+   "document": "The contact owns a 2021 Ram Promaster 3500. The contact received notification of NHTSA Campaign Number: 25V552000 (Back Over Prevention). The contact stated that the camera had stopped operating in 2024. Additionally, the contact had stopped driving the vehicle due to a recent recall letter received for NHTSA Campaign Number: 25V720000 (Engine and Engine Cooling). The contact made several calls to the local dealer but was advised that the parts for the recall repairs were not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repairs. The manufacturer was not informed of the failure. The failure mileage was approximately 59,000.",
+   "answer": {
+    "make": "Ram",
+    "model": "Promaster",
+    "model_year": 2021,
+    "mileage": 59000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11709065",
+   "date": "2026-01-06",
+   "tokens": 144
+  },
+  {
+   "id": "nhtsa-11728374",
+   "document": "The contact owns a 2022 Ford F-150. The contact received notification of NHTSA Campaign Number: 25V455000 (FUEL SYSTEM, GASOLINE); however, the part to do the recall repair was not yet available. The contact stated that while driving at an undisclosed speed, the vehicle hesitated. While stopped at a traffic light, there was an abnormal sound coming from the engine. The vehicle was idling rough. No warning lights were illuminated. The local dealer was contacted. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that the vehicle was unsafe to drive. The manufacturer was made aware of the failure. The failure mileage was approximately 30,000.",
+   "answer": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2022,
+    "mileage": 30000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11728374",
+   "date": "2026-03-31",
+   "tokens": 151
+  },
+  {
+   "id": "nhtsa-11728986",
+   "document": "The contact owns a 2025 Hyundai Ioniq 6. The contact stated that as his wife was pulling into the residence driveway at approximately 3 MPH, the vehicle inadvertently accelerated. The contact stated that the front end of the vehicle crashed into the side of the house. The contact stated that there was damage to the house and damage to the front bumper of the vehicle. The contact stated that his wife was unhurt but was shaken up by the crash. The contact stated that as a precaution, he drove her to the emergency room for examination and was cleared by the hospital. The contact stated that he called the police, who wrote a report. The vehicle was not taken to a dealer or mechanic. The vehicle was not diagnosed and was not repaired. The manufacturer was not informed of the failure. The failure mileage was 6,112.",
+   "answer": {
+    "make": "Hyundai",
+    "model": "Ioniq 6",
+    "model_year": 2025,
+    "mileage": 6112,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11728986",
+   "date": "2026-04-03",
+   "tokens": 170
+  },
+  {
+   "id": "nhtsa-11728837",
+   "document": "The contact owns a 2025 Hyundai Palisade. The contact stated that while driving approximately 65-70 MPH, there was a loud explosion before the sound of wind started coming from the sunroof. The contact stated that the sunroof cover was closed, but the contact heard glass shattering while driving. The contact drove to her daughter's residence and discovered that the sunroof had exploded. There was no impact to the sunroof to cause the sunroof glass to explode. There were no injuries sustained. The vehicle was taken to the dealer, and the sunroof glass was vacuumed, and pictures were taken to be sent to the manufacturer for assistance with the repair. The vehicle was not yet repaired. The manufacturer was made aware of the failure. The failure mileage was approximately 13,500.",
+   "answer": {
+    "make": "Hyundai",
+    "model": "Palisade",
+    "model_year": 2025,
+    "mileage": 13500,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11728837",
+   "date": "2026-04-02",
+   "tokens": 162
+  },
+  {
+   "id": "nhtsa-11721691",
+   "document": "The contact owns a 2015 Kia Soul. While driving at an undisclosed speed, the check engine warning light illuminated, indicating a failure with the catalytic converter. The vehicle was taken to an independent mechanic, where it was diagnosed, and the mechanic associated the failure with NHTSA ID Number: 19V120000 (Engine, Engine and Engine Cooling). The vehicle was then taken to the dealer for the recall repair. Approximately 20,000 miles later, the failure reoccurred, and the vehicle was returned to the independent mechanic. The mechanic stated that the failure had reoccurred and informed the contact that the parts were possibly not repaired or replaced during the recall repair. The failure reoccurred three times. The dealer was notified of the failure, but the vehicle was not repaired. The manufacturer was notified of the failure. The failure mileage was 200,900.",
+   "answer": {
+    "make": "Kia",
+    "model": "Soul",
+    "model_year": 2015,
+    "mileage": 200900,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11721691",
+   "date": "2026-03-03",
+   "tokens": 178
+  },
+  {
+   "id": "nhtsa-11777842",
+   "document": "The contact owns a 2024 BMW X3. The contact stated that while driving at an undisclosed speed, the vehicle unexpectedly hesitated with a rumbling sound, and the check engine warning light illuminated. The contact stated that while the vehicle was parked and turned off, the tailgate unexpectedly opened. After the failure, the tailgate warning light illuminated. Additionally, while driving 65 MPH, the contact became aware that the engine START/STOP button was extremely hot to the touch. The contact stated that there was an electrical odor while entering and operating the vehicle. The contact stated that the failure had occurred on several occasions and the vehicle was towed to the dealer. The contact stated that the failure had occurred after the vehicle was repaired under recall for the starter. The vehicle was towed to another dealer, where the contact was informed that the engine mount was close to collapsing and needed to be replaced. The vehicle was repaired. The contact stated that the vehicle was taken to several service centers, where the contact was diagnosed with a battery failure and a fuel cap failure. The contact was informed that there were issues with the engine. The contact stated that the START/STOP button failures resulted in a crash and almost caused a crash with another vehicle. The contact was concerned that the failure presented a safety risk. The manufacturer was made aware of the failure by telephone. The failure mileage was approximately 24,000.",
+   "answer": {
+    "make": "BMW",
+    "model": "X3",
+    "model_year": 2024,
+    "mileage": 24000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11777842",
+   "date": "2026-11-13",
+   "tokens": 282
+  },
+  {
+   "id": "nhtsa-11727877",
+   "document": "The contact owns a 2013 Dodge Dart. The contact received notification of NHTSA Campaign Number: 25V674000 (Power Train); however, the part to do the recall repair was unavailable. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while depressing the brake pedal, the braking distance was extended. The vehicle was towed to the dealer and was repaired under NHTSA Campaign Number: 15V800000 (Service Brakes, Hydraulic); however, the brake failure persisted. Additionally, while driving at various speeds, the RPM became elevated; however, the transmission failed shift above 2nd gear. While attempting to park, the transmission remained in neutral and failed to shift to park. The vehicle was parked, and the wheels were chocked to keep the vehicle from rolling away. The vehicle was towed to a certified mechanic, where the contact was informed that the shifter cable had detached from the transmission. The contact was informed that the failure was related to NHTSA Campaign Number: 25V674000 (Power Train). The dealer was contacted, and it was confirmed that the part was not yet available for the recall repair. The vehicle was not repaired. The manufacturer was made aware of the failure and informed the contact that if the recall had not caused the failure, there would be no assistance with any additional repairs. The failure mileage was approximately 150,000.",
+   "answer": {
+    "make": "Dodge",
+    "model": "Dart",
+    "model_year": 2013,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11727877",
+   "date": "2026-03-30",
+   "tokens": 294
+  },
+  {
+   "id": "nhtsa-11715955",
+   "document": "The contact owns a 2017 Honda Pilot. The contact stated that while driving between with the RPM between 2,000 and 2,500, the vehicle bucked. There was no warning light illuminated. The vehicle was taken to the dealer, where a transmission triple flush was performed; however, the failure recurred within 1-2 months. The vehicle was taken to an independent mechanic, where the transmission was serviced several times; however, the failure reoccurred. Transmission fluid was added to the vehicle; however, the failure persisted. The dealer was notified of the failure and advised the contact that another diagnostic test was needed. The vehicle was not repaired. The contact related the failure to TSB: 16-091 (Judder from the Torque Converter Lock-Up Clutch); however, the model year was not included. The manufacturer was notified of the failure, but no assistance was provided. The failure mileage was approximately 120,000.",
+   "answer": {
+    "make": "Honda",
+    "model": "Pilot",
+    "model_year": 2017,
+    "mileage": 120000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11715955",
+   "date": "2026-02-05",
+   "tokens": 194
+  },
+  {
+   "id": "nhtsa-11764185",
+   "document": "The contact owns a 2010 Honda CR-V. The contact stated that there was rust on the rear of the vehicle. The vehicle was towed to the dealer, where it was diagnosed that the rear frame and trailing arm were severely corroded. The contact was informed that the frame could not be repaired or replaced. The contact associated the failure with NHTSA Campaign Number: 23V228000 (Structure). The manufacturer was made aware of the failure by telephone, and a case was opened. The failure mileage was approximately 192,000.",
+   "answer": {
+    "make": "Honda",
+    "model": "CR-V",
+    "model_year": 2010,
+    "mileage": 192000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11764185",
+   "date": "2026-09-14",
+   "tokens": 111
+  },
+  {
+   "id": "nhtsa-11766520",
+   "document": "The contact owns a 2018 Honda Accord. The contact stated that on several occasions while driving, the vehicle lost automotive power with several unknown warning lights illuminated. The vehicle was taken to an independent mechanic where it was diagnosed, and the contact was informed that the head gasket was allowing coolant to leak into the cylinders which caused the vehicle to lose automotive power. The contact was informed that the head gasket needed to be replaced. The manufacturer was not notified of the failure. The failure mileage was 150,000.",
+   "answer": {
+    "make": "Honda",
+    "model": "Accord",
+    "model_year": 2018,
+    "mileage": 150000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11766520",
+   "date": "2026-09-23",
+   "tokens": 104
+  },
+  {
+   "id": "nhtsa-11719123",
+   "document": "The contact owns a 2021 Ram 1500. While driving 65 MPH in inclement weather and attempting to clean the windshield, the windshield washer fluid failed to spray onto the windshield. The contact was unable to see the road clearly and pulled over to the side of the road to inspect the vehicle. The contact became aware that the windshield washer fluid hose was cracked. The vehicle was taken to a dealer, where it was determined that the windshield washer fluid hose needed to be replaced. The manufacturer was notified of the failure, and a complaint was filed. The failure mileage was approximately 40,000.",
+   "answer": {
+    "make": "Ram",
+    "model": "1500",
+    "model_year": 2021,
+    "mileage": 40000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11719123",
+   "date": "2026-02-19",
+   "tokens": 122
+  },
+  {
+   "id": "nhtsa-11731060",
+   "document": "The contact owns a 2018 Nissan Rogue. The contact stated that while attempting to reverse, the rear-view camera became inoperable. The contact stated that the rear-view camera image was intermittently frozen and occasionally reset while the vehicle was in reverse. The dealer was contacted. The vehicle was not diagnosed or repaired. The manufacturer was made aware of the failure and referred the contact to the NHTSA Hotline for assistance. The approximate failure mileage was 82,000. The VIN was not available.",
+   "answer": {
+    "make": "Nissan",
+    "model": "Rogue",
+    "model_year": 2018,
+    "mileage": 82000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11731060",
+   "date": "2026-04-14",
+   "tokens": 102
+  },
+  {
+   "id": "nhtsa-11760251",
+   "document": "The contact owns a 2015 Jeep Cherokee. The contact stated that there was an abnormal burning odor coming from the A/C unit while in operation. The contact also stated that after starting the vehicle, the vehicle hesitated upon depression of the accelerator pedal. Additionally, the vehicle shifted into neutral(N) without warning and rolled backward. The vehicle was taken to an independent mechanic, who associated the failure with NHTSA Campaign Number: 16V529000 (Power Train) and referred the contact to the manufacturer. The manufacturer initially informed the contact that the vehicle was included in the recall; however, the contact was later informed that the VIN was not included. The vehicle was not repaired. The failure mileage was 144,233.",
+   "answer": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "model_year": 2015,
+    "mileage": 144233,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11760251",
+   "date": "2026-08-28",
+   "tokens": 147
+  },
+  {
+   "id": "nhtsa-11752409",
+   "document": "The contact owns a 2023 Volvo V60CC. The contact stated that while driving approximately 52 MPH, the vehicle drove over a small bump on the road, causing the front driver’s side seat belt to tighten and pull the contact closer to the seat by the neck after locking. The contact stated that the seat belt left a bruise on the neck after several seconds when the vehicle returned to normal operation. No warning lights were illuminated. The vehicle was not diagnosed or repaired. The vehicle was taken back to the residence. The manufacturer was not notified of the failure. The failure mileage was approximately 48,000.",
+   "answer": {
+    "make": "Volvo",
+    "model": "V60CC",
+    "model_year": 2023,
+    "mileage": 48000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11752409",
+   "date": "2026-07-23",
+   "tokens": 125
+  },
+  {
+   "id": "nhtsa-11756512",
+   "document": "The contact owns a 2017 Ford F-150. The contact stated that while driving at various speeds, the transmission unexpectedly downshifted to a lower gear, causing the powertrain warning light to illuminate. The contact received notification of NHTSA Campaign Number: 26V237000 (Power Train), and the vehicle was taken to a dealer where the PCM software update was completed; however, the failure recurred two days later. An independent mechanic was contacted, but the contact later received a remedy notification letter that the molded leadframe would be replaced as necessary under an extended coverage program. The vehicle was returned to the dealer, where it was diagnosed and determined that the leadframe had failed and needed to be replaced; however, the contact was informed that the repair was not covered under the recall or program because the diagnostic trouble code did not match the required specifications. The manufacturer was notified of the failure, but no assistance was provided. The contact stated that the manufacturer had failed to honor the recall repair. The vehicle was not repaired. The failure mileage was approximately 185,000.",
+   "answer": {
+    "make": "Ford",
+    "model": "F-150",
+    "model_year": 2017,
+    "mileage": 185000,
+    "repair_cost_usd": null
+   },
+   "url": "https://www.nhtsa.gov/?nhtsaId=11756512",
+   "date": "2026-08-12",
+   "tokens": 218
+  }
+ ]
+}

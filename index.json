@@ -1,0 +1,225 @@
+{
+ "cookbooks": [
+  {
+   "slug": "classify-safety-complaints",
+   "title": "Route a vehicle safety complaint to the right engineering team",
+   "job": "Classify",
+   "data": "Customer complaints",
+   "summary": "Reads a complaint as the customer wrote it, names the component it is about, and says how sure it is, so the sure ones are routed and the rest go to a person.",
+   "measured": "74.8% agree with the filer on 250 complaints; 91.1% where the model is at least 95% sure (half of them)",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T20:36:08Z",
+   "requests": 71,
+   "answers_checked": 5,
+   "files": {
+    "page": "classify-safety-complaints.md",
+    "recipe": "classify-safety-complaints.py",
+    "data": "data/classify-safety-complaints.json",
+    "recorded": "recorded/classify-safety-complaints.json"
+   }
+  },
+  {
+   "slug": "classify-voice-commands",
+   "title": "Route a spoken command to the skill that handles it",
+   "job": "Classify",
+   "data": "Voice commands",
+   "summary": "Names the intent of a short spoken command in about a seventh of a second, and says \"none\" or shows doubt when the assistant has no skill for it.",
+   "measured": "78.4% right on 250 commands and twelve intents; 93.0% where the model is at least 90% sure; 85% of the commands with no skill are caught",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T20:36:19Z",
+   "requests": 71,
+   "answers_checked": 4,
+   "files": {
+    "page": "classify-voice-commands.md",
+    "recipe": "classify-voice-commands.py",
+    "data": "data/classify-voice-commands.json",
+    "recorded": "recorded/classify-voice-commands.json"
+   }
+  },
+  {
+   "slug": "classify-research-papers",
+   "title": "File a research paper under its subject area",
+   "job": "Classify",
+   "data": "Papers",
+   "summary": "Reads a title and an abstract and names the subject area, and shows why you check every label before you trust the total.",
+   "measured": "73.2% right on 250 papers and eight areas; 90.1% where the model is at least 90% sure; one area it never gets",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T20:36:30Z",
+   "requests": 67,
+   "answers_checked": 3,
+   "files": {
+    "page": "classify-research-papers.md",
+    "recipe": "classify-research-papers.py",
+    "data": "data/classify-research-papers.json",
+    "recorded": "recorded/classify-research-papers.json"
+   }
+  },
+  {
+   "slug": "classify-forum-questions",
+   "title": "Send a question to the community that can answer it",
+   "job": "Classify",
+   "data": "Forum questions",
+   "summary": "Routes a question to one of ten communities, sixty questions in about a second, and shows how the confidence turns 90% right into 97% right on what you act on.",
+   "measured": "90.0% right on 250 questions and ten communities; 97.2% where the model is at least 90% sure (72% of them)",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T20:36:32Z",
+   "requests": 67,
+   "answers_checked": 4,
+   "files": {
+    "page": "classify-forum-questions.md",
+    "recipe": "classify-forum-questions.py",
+    "data": "data/classify-forum-questions.json",
+    "recorded": "recorded/classify-forum-questions.json"
+   }
+  },
+  {
+   "slug": "extract-accident-reports",
+   "title": "Turn an accident report into a database row",
+   "job": "Extract",
+   "data": "Reports",
+   "summary": "Pulls the date, the place, the aircraft and the kind of flight out of a narrative report as one JSON record, with dates in the format you ask for.",
+   "measured": "183 of 189 fields right on 27 reports (24 reports with every field right); 87.2 field F1 on all 125 reports of the test set",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T20:45:01Z",
+   "requests": 34,
+   "answers_checked": 5,
+   "files": {
+    "page": "extract-accident-reports.md",
+    "recipe": "extract-accident-reports.py",
+    "data": "data/extract-accident-reports.json",
+    "recorded": "recorded/extract-accident-reports.json"
+   }
+  },
+  {
+   "slug": "extract-recall-notices",
+   "title": "Pull the recalling firm and the quantity out of a recall notice",
+   "job": "Extract",
+   "data": "Notices",
+   "summary": "Turns a batch of short, densely written recall notices into rows, eight requests at a time, and checks every row with rules before it is stored.",
+   "measured": "85 of 85 fields right on 17 notices; 81.9 field F1 on all 125 notices of the test set",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T20:45:02Z",
+   "requests": 18,
+   "answers_checked": 5,
+   "files": {
+    "page": "extract-recall-notices.md",
+    "recipe": "extract-recall-notices.py",
+    "data": "data/extract-recall-notices.json",
+    "recorded": "recorded/extract-recall-notices.json"
+   }
+  },
+  {
+   "slug": "extract-warning-letters",
+   "title": "Log who an FDA warning letter went to, from which office and when",
+   "job": "Extract",
+   "data": "Letters",
+   "summary": "Reads a letter of about six thousand characters for three facts, and shows what to do with the one fact the model gets wrong: a rule for the letters that follow a pattern.",
+   "measured": "date 22 of 22 and issuing office 21 of 22 on 22 letters; the addressee 9 of 22 from the model alone and 21 of 22 with one rule; 78.4 field F1 on all 125 letters of the test set",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T21:56:07Z",
+   "requests": 28,
+   "answers_checked": 6,
+   "files": {
+    "page": "extract-warning-letters.md",
+    "recipe": "extract-warning-letters.py",
+    "data": "data/extract-warning-letters.json",
+    "recorded": "recorded/extract-warning-letters.json"
+   }
+  },
+  {
+   "slug": "extract-complaint-details",
+   "title": "Pull the vehicle and the mileage out of a consumer complaint",
+   "job": "Extract",
+   "data": "Customer complaints",
+   "summary": "Reads a complaint in the customer's words and returns the make, the model, the year and the mileage, leaves out what was not said, and checks that every value stands in the text.",
+   "measured": "128 of 130 fields right on 26 complaints (24 complaints with every field right); 84.1 field F1 on all 125 complaints of the test set",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T20:45:18Z",
+   "requests": 30,
+   "answers_checked": 5,
+   "files": {
+    "page": "extract-complaint-details.md",
+    "recipe": "extract-complaint-details.py",
+    "data": "data/extract-complaint-details.json",
+    "recorded": "recorded/extract-complaint-details.json"
+   }
+  },
+  {
+   "slug": "extract-pdfs-and-scans",
+   "title": "Extract from a PDF or a scan",
+   "job": "Extract",
+   "data": "PDFs and scans",
+   "summary": "Turns a PDF into text on your own machine with Docling, tables included, and runs the extraction recipe on that text unchanged. A scan takes one more option.",
+   "measured": "70 of 72 fields right on three real reports as PDFs and as scans; the page's report 12 of 12 from the PDF and 12 of 12 from the scan; 5 to 13 seconds a file on four CPU threads",
+   "install": [
+    "openai",
+    "docling"
+   ],
+   "built": "2026-12-02T21:29:20Z",
+   "requests": 3,
+   "answers_checked": 6,
+   "files": {
+    "page": "extract-pdfs-and-scans.md",
+    "recipe": "extract-pdfs-and-scans.py",
+    "data": "data/extract-pdfs-and-scans.json",
+    "recorded": "recorded/extract-pdfs-and-scans.json"
+   }
+  },
+  {
+   "slug": "tools-voice-commands",
+   "title": "Turn a spoken command into one function call",
+   "job": "Call tools",
+   "data": "Voice commands",
+   "summary": "Picks the function for a spoken command and fills in its arguments. One request does it; two requests, a classification and then an extraction, do it ten points better, and a check keeps out the dates the user never said.",
+   "measured": "the right function for 79.6% of 250 commands with two requests, against 70.0% with one; the words the annotators marked are in the arguments 79% of the time; a third of the calls that take a day or a time held one the user had not said, none after the check",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T21:18:01Z",
+   "requests": 195,
+   "answers_checked": 5,
+   "files": {
+    "page": "tools-voice-commands.md",
+    "recipe": "tools-voice-commands.py",
+    "data": "data/tools-voice-commands.json",
+    "recorded": "recorded/tools-voice-commands.json"
+   }
+  },
+  {
+   "slug": "tools-recall-lookup",
+   "title": "Answer a customer from your own records",
+   "job": "Call tools",
+   "data": "Safety complaints and recall records",
+   "summary": "The model reads a customer's message, calls your look-up with the vehicle and the recall number, and words an answer from the record that comes back. The look-up is exact because your code does it.",
+   "measured": "28 of 29 real complaints answered as NHTSA's records have it, with one look-up each; 22 of 29 when the tool returned the vehicle's whole list of recalls",
+   "install": [
+    "openai"
+   ],
+   "built": "2026-12-02T21:50:22Z",
+   "requests": 126,
+   "answers_checked": 6,
+   "files": {
+    "page": "tools-recall-lookup.md",
+    "recipe": "tools-recall-lookup.py",
+    "data": "data/tools-recall-lookup.json",
+    "recorded": "recorded/tools-recall-lookup.json"
+   }
+  }
+ ]
+}

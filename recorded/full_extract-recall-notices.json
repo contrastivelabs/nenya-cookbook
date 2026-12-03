@@ -1,0 +1,532 @@
+{
+ "slug": "extract-recall-notices",
+ "source": "openfda_recalls",
+ "kind": "product recall report",
+ "fields": [
+  {
+   "name": "firm_city",
+   "type": "string",
+   "description": "City of the recalling firm"
+  },
+  {
+   "name": "firm_state",
+   "type": "string",
+   "description": "US state of the recalling firm, as written in the report"
+  },
+  {
+   "name": "firm_zip_code",
+   "type": "string",
+   "description": "Five-digit ZIP code of the recalling firm"
+  },
+  {
+   "name": "quantity",
+   "type": "integer",
+   "description": "Number of units recalled, as a number without the unit"
+  },
+  {
+   "name": "fda_classification",
+   "type": "string",
+   "description": "FDA recall classification: Class I, Class II or Class III"
+  }
+ ],
+ "measured": "2026-12-02T20:44:16Z",
+ "documents": 17,
+ "of_the_source": 125,
+ "what": "the cookbook's request (the same fields for every document) on every document of the source whose own field list in the test set has all of them",
+ "documents_all_right": 17,
+ "fields_right": 85,
+ "fields_asked": 85,
+ "stated_right": 68,
+ "stated": 68,
+ "absent_left_null": 17,
+ "absent": 17,
+ "by_field": {
+  "firm_city": {
+   "right": 17,
+   "n": 17,
+   "stated_in": 17
+  },
+  "firm_state": {
+   "right": 17,
+   "n": 17,
+   "stated_in": 17
+  },
+  "firm_zip_code": {
+   "right": 17,
+   "n": 17,
+   "stated_in": 17
+  },
+  "quantity": {
+   "right": 17,
+   "n": 17,
+   "stated_in": 17
+  },
+  "fda_classification": {
+   "right": 17,
+   "n": 17,
+   "stated_in": 0
+  }
+ },
+ "seconds": 4.1,
+ "answers": [
+  {
+   "id": "openfda-D-0315-2026",
+   "gold": {
+    "firm_city": "Birmingham",
+    "firm_state": "AL",
+    "firm_zip_code": "35211",
+    "quantity": 715,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Birmingham",
+    "firm_state": "AL",
+    "firm_zip_code": "35211",
+    "quantity": 715,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 96
+  },
+  {
+   "id": "openfda-H-1096-2026",
+   "gold": {
+    "firm_city": "Raleigh",
+    "firm_state": "NC",
+    "firm_zip_code": "27606",
+    "quantity": 41159,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Raleigh",
+    "firm_state": "NC",
+    "firm_zip_code": "27606",
+    "quantity": 41159,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 217
+  },
+  {
+   "id": "openfda-H-0802-2026",
+   "gold": {
+    "firm_city": "Chandler",
+    "firm_state": "AZ",
+    "firm_zip_code": "85225",
+    "quantity": 127,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Chandler",
+    "firm_state": "AZ",
+    "firm_zip_code": "85225",
+    "quantity": 127,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 129
+  },
+  {
+   "id": "openfda-H-0642-2026",
+   "gold": {
+    "firm_city": "Brooklyn",
+    "firm_state": "NY",
+    "firm_zip_code": "11237",
+    "quantity": 595,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Brooklyn",
+    "firm_state": "NY",
+    "firm_zip_code": "11237",
+    "quantity": 595,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 204
+  },
+  {
+   "id": "openfda-H-1262-2026",
+   "gold": {
+    "firm_city": "Ravenna",
+    "firm_state": "OH",
+    "firm_zip_code": "44266",
+    "quantity": 249,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Ravenna",
+    "firm_state": "OH",
+    "firm_zip_code": "44266",
+    "quantity": 249,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 136
+  },
+  {
+   "id": "openfda-D-0542-2026",
+   "gold": {
+    "firm_city": "Warren",
+    "firm_state": "NJ",
+    "firm_zip_code": "07059",
+    "quantity": 285330,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Warren",
+    "firm_state": "NJ",
+    "firm_zip_code": "07059",
+    "quantity": 285330,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 128
+  },
+  {
+   "id": "openfda-D-0751-2026",
+   "gold": {
+    "firm_city": "Columbia",
+    "firm_state": "MO",
+    "firm_zip_code": "65202",
+    "quantity": 24608,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Columbia",
+    "firm_state": "MO",
+    "firm_zip_code": "65202",
+    "quantity": 24608,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 168
+  },
+  {
+   "id": "openfda-H-1277-2026",
+   "gold": {
+    "firm_city": "Santa Rosa",
+    "firm_state": "CA",
+    "firm_zip_code": "95404",
+    "quantity": 3486,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Santa Rosa",
+    "firm_state": "CA",
+    "firm_zip_code": "95404",
+    "quantity": 3486,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 253
+  },
+  {
+   "id": "openfda-D-0160-2027",
+   "gold": {
+    "firm_city": "Dallas",
+    "firm_state": "TX",
+    "firm_zip_code": "75227",
+    "quantity": 12028,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Dallas",
+    "firm_state": "TX",
+    "firm_zip_code": "75227",
+    "quantity": 12028,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 155
+  },
+  {
+   "id": "openfda-H-0536-2026",
+   "gold": {
+    "firm_city": "Portage",
+    "firm_state": "WI",
+    "firm_zip_code": "53901",
+    "quantity": 263440,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Portage",
+    "firm_state": "WI",
+    "firm_zip_code": "53901",
+    "quantity": 263440,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 84
+  },
+  {
+   "id": "openfda-H-1104-2026",
+   "gold": {
+    "firm_city": "Raleigh",
+    "firm_state": "NC",
+    "firm_zip_code": "27606",
+    "quantity": 9932,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Raleigh",
+    "firm_state": "NC",
+    "firm_zip_code": "27606",
+    "quantity": 9932,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 167
+  },
+  {
+   "id": "openfda-H-0804-2026",
+   "gold": {
+    "firm_city": "Chandler",
+    "firm_state": "AZ",
+    "firm_zip_code": "85225",
+    "quantity": 25,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Chandler",
+    "firm_state": "AZ",
+    "firm_zip_code": "85225",
+    "quantity": 25,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 137
+  },
+  {
+   "id": "openfda-D-0795-2026",
+   "gold": {
+    "firm_city": "SHIRLEY",
+    "firm_state": "NY",
+    "firm_zip_code": "11967",
+    "quantity": 89775,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "SHIRLEY",
+    "firm_state": "NY",
+    "firm_zip_code": "11967",
+    "quantity": 89775,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 159
+  },
+  {
+   "id": "openfda-D-0306-2026",
+   "gold": {
+    "firm_city": "East Brunswick",
+    "firm_state": "NJ",
+    "firm_zip_code": "08816",
+    "quantity": 60000,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "East Brunswick",
+    "firm_state": "NJ",
+    "firm_zip_code": "08816",
+    "quantity": 60000,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 149
+  },
+  {
+   "id": "openfda-H-0535-2026",
+   "gold": {
+    "firm_city": "Portage",
+    "firm_state": "WI",
+    "firm_zip_code": "53901",
+    "quantity": 7840,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Portage",
+    "firm_state": "WI",
+    "firm_zip_code": "53901",
+    "quantity": 7840,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 91
+  },
+  {
+   "id": "openfda-H-0611-2026",
+   "gold": {
+    "firm_city": "Omaha",
+    "firm_state": "Nebraska",
+    "firm_zip_code": "68107",
+    "quantity": 370,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Omaha",
+    "firm_state": "Nebraska",
+    "firm_zip_code": "68107",
+    "quantity": 370,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 134
+  },
+  {
+   "id": "openfda-H-1237-2026",
+   "gold": {
+    "firm_city": "Beloit",
+    "firm_state": "WI",
+    "firm_zip_code": "53511",
+    "quantity": 6970,
+    "fda_classification": null
+   },
+   "record": {
+    "firm_city": "Beloit",
+    "firm_state": "WI",
+    "firm_zip_code": "53511",
+    "quantity": 6970,
+    "fda_classification": null
+   },
+   "right": {
+    "firm_city": true,
+    "firm_state": true,
+    "firm_zip_code": true,
+    "quantity": true,
+    "fda_classification": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 121
+  }
+ ]
+}

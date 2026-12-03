@@ -1,0 +1,527 @@
+{
+ "what": "Real documents of the test set benchmarks/data/extraction_real/ntsb.jsonl (sha256 0024d05511559eb2), copied unchanged. `answer` is the test set's: the value of the public record the document was written from, or null when the document does not state it.",
+ "source": "https://data.ntsb.gov/avdata",
+ "licence": "US federal government record (NTSB), public domain",
+ "kind": "aviation accident report",
+ "fields": [
+  {
+   "name": "event_date",
+   "type": "string",
+   "description": "Date of the accident, YYYY-MM-DD"
+  },
+  {
+   "name": "city",
+   "type": "string",
+   "description": "City or place nearest to the accident site"
+  },
+  {
+   "name": "state",
+   "type": "string",
+   "description": "US state of the accident site, as written in the report"
+  },
+  {
+   "name": "registration",
+   "type": "string",
+   "description": "Aircraft registration number"
+  },
+  {
+   "name": "aircraft_make",
+   "type": "string",
+   "description": "Aircraft manufacturer (make)"
+  },
+  {
+   "name": "aircraft_model",
+   "type": "string",
+   "description": "Aircraft model designation"
+  },
+  {
+   "name": "cfr_part",
+   "type": "integer",
+   "description": "Title 14 CFR part the flight was operated under, as a number"
+  }
+ ],
+ "examples": [
+  {
+   "id": "ntsb-ERA26LA216",
+   "document": "On May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings. \nThe wreckage was retained for further examination.",
+   "answer": {
+    "event_date": "2026-05-23",
+    "city": "Doerun",
+    "state": "Georgia",
+    "registration": "N8288G",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "A188B",
+    "cfr_part": 137
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260527203057&key=0",
+   "date": "2026-05-23",
+   "tokens": 147
+  },
+  {
+   "id": "ntsb-WPR26LA270",
+   "document": "On July 21, 2026, about 0815 mountain daylight time, an Enstrom F-28F helicopter, N8624B, was substantially damaged when it was involved in an accident near Malad City, Idaho. The pilot and pilot-rated passenger were not injured. The helicopter was operated as a Title 14 Code of Federal Regulations Part 91 personal flight. \nThe pilot in command, who was positioned in the left seat reported that the intent for the flight was to fly around the local area. After conducting a preflight inspection with no anomalies noted, he started the engine, conducted engine runup checks, increased the engine and rotor RPM to 100 percent and ascended to a hover. While conducting the helicopters in ground effect hover checks, he noticed that the manifold pressure was high, but still in the green. The pilot air taxied from the hangar parking area to the north toward the taxiway intersection near the approach end of runway 35 and saw that the manifold pressure was abnormally high. He landed the helicopter on the asphalt ramp to assess the instruments and conduct another magneto check, but when he rolled the throttle to flight idle, the engine lost total power. \nThe pilot stated that with the engine and rotor RPM still married, he immediately engaged the starter and the engine restarted, but he noticed smoke emanating from the right side of the engine compartment, and there were flames on the lower left side of the engine. He attempted to shut down the engine by pulling the fuel/air mixture control on the instrument panel to the idle cut off position, but the engine continued to operate. He then turned the ignition switch to the off position to no avail, and he engaged the manual fuel shut-off located between the pilot and passenger seat, but the engine continued to operate. Unable to shut down the engine, the pilot and the passenger egressed the helicopter and searched for a fire extinguisher. Unable to locate a fire extinguisher, they contacted first responders, remained a safe distance from the burning helicopter and waited for the fire department to extinguish the blaze.\nThe wreckage has been recovered to a secure facility for further examination.",
+   "answer": {
+    "event_date": "2026-07-21",
+    "city": "Malad City",
+    "state": "Idaho",
+    "registration": "N8624B",
+    "aircraft_make": "Enstrom",
+    "aircraft_model": "F-28F",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260721203436&key=0",
+   "date": "2026-07-21",
+   "tokens": 435
+  },
+  {
+   "id": "ntsb-ANC26FA091",
+   "document": "On August 26, 2026 about 1317 Alaska daylight time, a Piper PA-24-260 airplane, N9485P, was substantially damaged when it was involved in an accident near Seldovia, Alaska. The pilot and three passengers were fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nThe pilot and three passengers departed from Merrill Field Airport (PAMR), Anchorage, Alaska, for a day flight to Seldovia Airport (PASO), Seldovia, Alaska. A witness at the Seldovia airport heard the airplane approaching to land on runway 16 and the airplane appeared to be coming in fast. He then heard a series of bounces which sounded hard and abnormal. The first bounce was loud and not a normal touchdown sound. He heard a second bounce which also sounded hard and abnormal. He visually saw the third bounce and believed that the nosewheel hit the ground first. He then heard the engine go to full throttle. He stated that the aircraft pitched up very high and possibly had a tail strike. A witness working with heavy equipment near the end of the runway saw the airplane and noted the airplane was unusually low to the ground just past the end of the runway. He further noted that the accident airplane had attempted to land in the opposite direction of other airplanes that had been landing. Multiple ground witnesses reported seeing the airplane unusually low to the ground, the engine being very loud, and the airplane impacting a tree before descending into the water. \nThe FAA’s chart supplement for the airport notes that surface of the Seldovia Airport runway is gravel and the length is 1,845 ft. The slope to clear obstructions for runway 16 is 11:1. The supplement notes 158 ft trees, 1,735 ft from runway 16 and 110 ft left of the centerline. For runway 34, the supplement notes an 89 ft tree, 995 ft from the runway, and 140 ft right of the centerline.\nThe Automated Surface Observing System (ASOS) weather station at the airport at the time of the accident was reporting wind from 020 at 5 knots with wind gusts at 9 knots. \nThe airplane came to rest about 2,200 ft from the end of runway 16 into the Seldovia Slough. A detailed wreckage examination is pending.",
+   "answer": {
+    "event_date": "2026-08-26",
+    "city": "Seldovia",
+    "state": "Alaska",
+    "registration": "N9485P",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-24-260",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260826203672&key=0",
+   "date": "2026-08-26",
+   "tokens": 496
+  }
+ ],
+ "sample": [
+  {
+   "id": "ntsb-WPR26FA202",
+   "document": "On May 31, 2026, about 1236 central daylight time, a Pipistrel D O O Sinus 912, N1277P, was destroyed when it was involved in an accident near Columbus, Mississippi. The pilot was fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nAccording to the airport manager from Columbus-Lowndes County Airport (UBS), Columbus, Mississippi, the pilot was observed arriving at the airport around noon. Airport security video showed the airplane takeoff a short time later.\nPreliminary ADS-B revealed that the airplane departed UBS about 1207 and flew in a northeasterly direction for about 15 minutes. The flight track indicated a turn to the west-southwest in a direction back toward UBS. ADS-B data ended about 8 miles northeast of UBS. \nExamination of the accident site revealed that the airplane was destroyed in a postcrash fire and came to rest upright adjacent to a field, near a rural residential area, about 5 miles northeast of UBS. The main wreckage came to rest on a magnetic heading of 148° at the base of a power transmission pole. The first identified point of contact (FIPC) was a power transmission line about 25 ft southwest of the transmission pole. All major structural components of the airplane were located at the accident site.\nThe airplane was recovered to a secure facility for further examination.",
+   "answer": {
+    "event_date": "2026-05-31",
+    "city": "Columbus",
+    "state": "Mississippi",
+    "registration": "N1277P",
+    "aircraft_make": "Pipistrel D O O",
+    "aircraft_model": "Sinus 912",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260531203085&key=0",
+   "date": "2026-05-31",
+   "tokens": 300
+  },
+  {
+   "id": "ntsb-ERA26LA216",
+   "document": "On May 23, 2026, about 1500 eastern daylight time, a Cessna A188B, N8288G, was substantially damaged when it was involved in an accident near Doerun, Georgia. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\nAccording to the pilot, during his fourth flight of the day the airplane sustained a total loss of engine power while en route to apply fertilizer to a corn field. The pilot initiated a forced landing to a field, during which the airplane struck trees before it came to rest upright, resulting in substantial damage to the fuselage and wings. \nThe wreckage was retained for further examination.",
+   "answer": {
+    "event_date": "2026-05-23",
+    "city": "Doerun",
+    "state": "Georgia",
+    "registration": "N8288G",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "A188B",
+    "cfr_part": 137
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260527203057&key=0",
+   "date": "2026-05-23",
+   "tokens": 147
+  },
+  {
+   "id": "ntsb-WPR26LA270",
+   "document": "On July 21, 2026, about 0815 mountain daylight time, an Enstrom F-28F helicopter, N8624B, was substantially damaged when it was involved in an accident near Malad City, Idaho. The pilot and pilot-rated passenger were not injured. The helicopter was operated as a Title 14 Code of Federal Regulations Part 91 personal flight. \nThe pilot in command, who was positioned in the left seat reported that the intent for the flight was to fly around the local area. After conducting a preflight inspection with no anomalies noted, he started the engine, conducted engine runup checks, increased the engine and rotor RPM to 100 percent and ascended to a hover. While conducting the helicopters in ground effect hover checks, he noticed that the manifold pressure was high, but still in the green. The pilot air taxied from the hangar parking area to the north toward the taxiway intersection near the approach end of runway 35 and saw that the manifold pressure was abnormally high. He landed the helicopter on the asphalt ramp to assess the instruments and conduct another magneto check, but when he rolled the throttle to flight idle, the engine lost total power. \nThe pilot stated that with the engine and rotor RPM still married, he immediately engaged the starter and the engine restarted, but he noticed smoke emanating from the right side of the engine compartment, and there were flames on the lower left side of the engine. He attempted to shut down the engine by pulling the fuel/air mixture control on the instrument panel to the idle cut off position, but the engine continued to operate. He then turned the ignition switch to the off position to no avail, and he engaged the manual fuel shut-off located between the pilot and passenger seat, but the engine continued to operate. Unable to shut down the engine, the pilot and the passenger egressed the helicopter and searched for a fire extinguisher. Unable to locate a fire extinguisher, they contacted first responders, remained a safe distance from the burning helicopter and waited for the fire department to extinguish the blaze.\nThe wreckage has been recovered to a secure facility for further examination.",
+   "answer": {
+    "event_date": "2026-07-21",
+    "city": "Malad City",
+    "state": "Idaho",
+    "registration": "N8624B",
+    "aircraft_make": "Enstrom",
+    "aircraft_model": "F-28F",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260721203436&key=0",
+   "date": "2026-07-21",
+   "tokens": 435
+  },
+  {
+   "id": "ntsb-ANC26FA091",
+   "document": "On August 26, 2026 about 1317 Alaska daylight time, a Piper PA-24-260 airplane, N9485P, was substantially damaged when it was involved in an accident near Seldovia, Alaska. The pilot and three passengers were fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nThe pilot and three passengers departed from Merrill Field Airport (PAMR), Anchorage, Alaska, for a day flight to Seldovia Airport (PASO), Seldovia, Alaska. A witness at the Seldovia airport heard the airplane approaching to land on runway 16 and the airplane appeared to be coming in fast. He then heard a series of bounces which sounded hard and abnormal. The first bounce was loud and not a normal touchdown sound. He heard a second bounce which also sounded hard and abnormal. He visually saw the third bounce and believed that the nosewheel hit the ground first. He then heard the engine go to full throttle. He stated that the aircraft pitched up very high and possibly had a tail strike. A witness working with heavy equipment near the end of the runway saw the airplane and noted the airplane was unusually low to the ground just past the end of the runway. He further noted that the accident airplane had attempted to land in the opposite direction of other airplanes that had been landing. Multiple ground witnesses reported seeing the airplane unusually low to the ground, the engine being very loud, and the airplane impacting a tree before descending into the water. \nThe FAA’s chart supplement for the airport notes that surface of the Seldovia Airport runway is gravel and the length is 1,845 ft. The slope to clear obstructions for runway 16 is 11:1. The supplement notes 158 ft trees, 1,735 ft from runway 16 and 110 ft left of the centerline. For runway 34, the supplement notes an 89 ft tree, 995 ft from the runway, and 140 ft right of the centerline.\nThe Automated Surface Observing System (ASOS) weather station at the airport at the time of the accident was reporting wind from 020 at 5 knots with wind gusts at 9 knots. \nThe airplane came to rest about 2,200 ft from the end of runway 16 into the Seldovia Slough. A detailed wreckage examination is pending.",
+   "answer": {
+    "event_date": "2026-08-26",
+    "city": "Seldovia",
+    "state": "Alaska",
+    "registration": "N9485P",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-24-260",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260826203672&key=0",
+   "date": "2026-08-26",
+   "tokens": 496
+  },
+  {
+   "id": "ntsb-CEN26LA276",
+   "document": "On August 2, 2026, about 1318 central daylight time, a Robinson Helicopter Company R44 II helicopter, N26KL, was substantially damaged when it was involved in an accident near Bennett, Iowa. The pilot was not injured. The helicopter was operated as a Title 14 Code of Federal Regulations Part 137 agricultural flight.\n\nThe pilot reported that as the helicopter passed over a tree line he felt a vibration in the airframe and when the vibration increased he decided to perform an autorotation into the next field. According to the pilot, the helicopter descended rapidly from about 20 ft above the ground which resulted in a hard landing.\n\nA witness to the accident reported hearing an “awful” noise before the helicopter passed over a tree. The witness stated that as the helicopter descended the main rotor blades almost stopped rotating when the helicopter was about 10 to 15 ft above the ground, and then the helicopter dropped vertically into the field.\n\nThe airframe and tailboom sustained substantial damage during the hard landing.\n\nThe helicopter was recovered to a secure facility pending an examination.",
+   "answer": {
+    "event_date": "2026-08-02",
+    "city": "Bennett",
+    "state": "Iowa",
+    "registration": "N26KL",
+    "aircraft_make": "Robinson Helicopter Company",
+    "aircraft_model": "R44 II",
+    "cfr_part": 137
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260804203517&key=0",
+   "date": "2026-08-02",
+   "tokens": 219
+  },
+  {
+   "id": "ntsb-CEN27LA010",
+   "document": "On October 8, 2026, about 1400 central daylight time, a Mooney M20F airplane, N9068V, was substantially damaged when it was involved in an accident near Anderson, Indiana. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 flight test.\nThe pilot reported that the purpose of the flight was to conduct a post-maintenance test flight. Shortly after takeoff, the pilot observed a pronounced left rolling tendency, and he decided to return to land at the airport. The pilot stated that during the approach the airplane was stable, but needed significant right aileron correction. After the main landing gear touched down, the airplane veered to the left, and the pilot was unable to regain control. The airplane exited the runway to the left and struck a taxiway sign, which resulted in substantial damage to the left wing. \nThe airplane was retained for further examination.",
+   "answer": {
+    "event_date": "2026-10-08",
+    "city": "Anderson",
+    "state": "Indiana",
+    "registration": "N9068V",
+    "aircraft_make": "Mooney",
+    "aircraft_model": "M20F",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20261013203989&key=0",
+   "date": "2026-10-08",
+   "tokens": 194
+  },
+  {
+   "id": "ntsb-CEN27LA022",
+   "document": "On October 19, 2026, about 1703 central daylight time, a Consolidated Aeronautics Inc., Lake LA-4-200 airplane, N117RF, was substantially damaged when it was involved in an accident near Springfield, Missouri. The pilot and pilot-rated passenger received minor injuries. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nThe pilot reported that the airplane had been fueled about 30 minutes before he attempted to start the engine. He stated that when he engaged the engine starter, they heard and felt a large explosion from behind them. After several seconds, while shutting down the engine and airplane, they noticed dust and debris floating around them along with smoke. The pilot-rated-passenger also stated that their clothing was torn from the explosion. Video surveillance footage recorded shortly after the explosion showed light grey smoke emanating from the fuselage and both the pilot and pilot-rated-passenger were already outside of the airplane. The explosion and a subsequent interior fire resulted in substantial damage to the fuselage and empennage.\nWitnesses inside the nearby fixed base operator facility stated that the explosion rattled the building windows from about 300 ft away and was louder than a typical engine exhaust backfire.\nPostaccident examination of the fuselage hull revealed thermal damage to the interior structure of the lower right rear of the fuselage hull along with several burned electrical wiring bundles. Additional damage to the empennage hull and skin was observed with the skin being pillowed outward which was consistent with an overpressure event. \nThe airplane was retained for further examination.",
+   "answer": {
+    "event_date": "2026-10-19",
+    "city": "Springfield",
+    "state": "Missouri",
+    "registration": "N117RF",
+    "aircraft_make": "Consolidated Aeronautics Inc.",
+    "aircraft_model": "Lake LA-4-200",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20261020204036&key=0",
+   "date": "2026-10-19",
+   "tokens": 324
+  },
+  {
+   "id": "ntsb-WPR26FA294",
+   "document": "On August 7, 2026, about 1549 mountain daylight time, a Textron Aviation Inc. 172S, N1842E, was substantially damaged when it was involved in an accident near Provo, Utah. The flight instructor sustained serious injuries, and the pilot undergoing instruction was fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 instructional flight.\n\nThe flight was operated by ATP Flight School under the callsign Career Track (CXK) 138 and was intended to provide preparation for the pilot undergoing instruction’s upcoming instrument checkride. The airplane was scheduled to depart for the practice area south of the airport via the “Golf Course” departure, a route that would have initially taken the airplane east over Provo Bay.\n\nPreliminary air traffic control audio indicated that multiple aircraft operating in the vicinity of Provo Municipal Airport (PVU) in the period before the accident reported moderate to severe turbulence. One of those airplanes, which was also operated by ATP, reported descent rates exceeding 1,000 ft per minute while approaching Bird Island, a reporting point in Utah Lake about 5 miles southwest of the airport.\n\nAt about 1546, the accident airplane was cleared for takeoff from runway 18. ADS-B data showed that the airplane began a climbing left turn to the southeast with a groundspeed that varied between 68 and 75 knots. A few seconds later, the airplane began a rapid descent, accelerating to a groundspeed of about 96 knots before the last ADS-B target was recorded approximately 160 ft above the water, and 350 ft short of the accident site.\n\n\n\nFigure 1 – ADS-B track\n\nSecurity camera footage from multiple buildings located on the east side of the airport, facing west and south-southwest, showed several areas of tall dust formations moving through the surface area along and south of the airport during the time preceding the accident. One dust formation appeared to move across the departure end of runway 18 as the airplane entered the video frame in the upper-right portion of one of the cameras. A few seconds later, the airplane began to descend, and a splash was observed about 30 seconds later as the airplane impacted the water.\n\nThe airplane came to rest in marshland within Provo Bay, about 6,000 ft south-southeast of the departure end of runway 18. The main wreckage was semi-submerged in about 18 inches of water and resting on soft mud. The debris field extended about 100 ft in length. The first identified point of impact was the nose landing gear assembly, which had separated from the airframe. The remaining wreckage was concentrated to the east of that location.\n\nThe forward cabin section, engine, and both wings were submerged, with a section of a propeller blade tip visible above the water.\n\nThe wreckage was recovered for further examination.",
+   "answer": {
+    "event_date": "2026-08-07",
+    "city": "Provo",
+    "state": "Utah",
+    "registration": "N1842E",
+    "aircraft_make": "Textron Aviation Inc",
+    "aircraft_model": "172S",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260808203552&key=0",
+   "date": "2026-08-07",
+   "tokens": 580
+  },
+  {
+   "id": "ntsb-CEN26LA251",
+   "document": "On July 10, 2026, about 1023 mountain daylight time, an experimental amateur-built Vans Aircraft Inc RV-12 airplane, N812MM, sustained substantial damage when it was involved in an accident near Grand Junction, Colorado. The pilot and a passenger were uninjured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nThe pilot stated that he picked up the airplane at Blake Field Airport (AJZ), Delta, Colorado, after a condition inspection was completed and planned to fly to Mineral County Memorial Airport, Creede, Colorado. After departure from AJZ, the Garmin G3X Touch display dimmed and shut down, which was immediately followed by a total loss of engine power. The pilot stated there was no electrical power to the starter switch, but the communication radio continued for function. The pilot then performed a forced landing to a field during which the airplane sustained substantial damage to the horizontal stabilizer.\nThe airplane was retained for further examination.",
+   "answer": {
+    "event_date": "2026-07-10",
+    "city": "Grand Junction",
+    "state": "Colorado",
+    "registration": "N812MM",
+    "aircraft_make": "Vans Aircraft Inc",
+    "aircraft_model": "RV-12",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260714203384&key=0",
+   "date": "2026-07-10",
+   "tokens": 205
+  },
+  {
+   "id": "ntsb-ERA26LA316",
+   "document": "On August 27, 2026, about 1051 eastern daylight time, a Piper PA-18A 150, N2368P, was substantially damaged when it was involved in an accident near New Smyrna Beach, Florida. The pilot was not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 banner tow flight.\nAccording to the pilot, he conducted a normal preflight inspection in preparation for banner towing operations. During the inspection, he noted that the engine oil quantity was one quart low. He added one quart of oil and completed the remainder of the preflight inspection. The pilot confirmed that the fuel tanks were full and reported no other anomalies.\nAfter takeoff, the pilot completed a successful banner pickup. He reported climbing to approximately 1,000 ft before reaching the shoreline. As the airplane crossed the shoreline, the pilot turned north and initiated a descent. While descending through about 600 ft above ground level (agl), the pilot began adding engine power to level off at 500 ft agl. When he advanced the throttle, he heard a loud pop, followed by a total loss of engine power.\nWhile maintaining control of the airplane, the pilot determined that the beach was too crowded to safely conduct a forced landing. He elected to perform a forced landing to the water instead. The airplane touched down on the water and subsequently nosed over, coming to rest inverted. \nThe wreckage was retained for further examination.",
+   "answer": {
+    "event_date": "2026-08-27",
+    "city": "New Smyrna Beach",
+    "state": "Florida",
+    "registration": "N2368P",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-18A 150",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260827203674&key=0",
+   "date": "2026-08-27",
+   "tokens": 297
+  },
+  {
+   "id": "ntsb-CEN27LA013",
+   "document": "On October 12, 2026, at 1540 central daylight time, a Piper PA-28-140 airplane, N9859W, sustained substantial damage when it was involved in an accident near Abita Springs, Louisiana. The private pilot was uninjured. The airplane was operated as a Title 14 Code of Federal Regulations (CFR) Part 91 personal flight.\nThe pilot stated that he topped off the airplane fuel level for a personal flight that was to remain in the local area. He stated the engine runup for the flight was performed with a left fuel tank selection, the runup was normal, and he did not change fuel tank positions for the duration of the flight. He then performed two full stop takeoff and landings without incident prior to attempting a third takeoff. During the third takeoff roll and rotation, the engine instrument indications were normal. While the airplane climbed through 700 ft above ground level and entered a left turn for the downwind leg of the airport traffic pattern, the engine “sputtered.” The pilot stated that he verified the mixture control was in the full rich position and the fuel pump was on and “checked the carburetor heat with no apparent effect.” Shortly afterwards, the airplane experienced a total loss of engine power. The pilot stated that he engaged the engine starter, heard the starter operate, and saw the propeller turn, but the engine did not restart. He initially turned the airplane toward the departure runway but determined that the airplane would not have sufficient altitude to clear the trees along the return course. He identified an open field to his right, with a dirt road running through it, and selected that area for landing. During landing, the airplane impacted terrain and sustained substantial damage to the airplane’s left wing.\nThe airplane owner stated that the airplane had not received a current annual inspection under CFR Part 91.409 at the time of the accident.\nThe airplane was retained for further examination.",
+   "answer": {
+    "event_date": "2026-10-12",
+    "city": "Abita Springs",
+    "state": "Louisiana",
+    "registration": "N9859W",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-28-140",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20261013203995&key=0",
+   "date": "2026-10-12",
+   "tokens": 395
+  },
+  {
+   "id": "ntsb-WPR26FA217",
+   "document": "On June 12, 2026, at about 1508 Pacific daylight time, a Lancair 235, N10CF, was destroyed when it was involved in an accident near Hillsboro, Oregon. The pilot was fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight. \nA pilot-rated witness located near the runway, just south of midfield, observed the accident sequence. During the airplane’s takeoff roll on runway 02, he reported the airplane’s nosewheel lifted off the runway surface within the first third of the runway and subsequently settled back to the runway. He observed the nosewheel rise off the runway a second time, followed by a reduction of engine noise. He also noted that the airplane appeared to decelerate. As the airplane crossed about the runway midpoint, he heard the engine noise increase. He lost sight of the airplane as it passed behind a rise in the terrain. He then heard sounds that he associated with the airplane impacting terrain.\nA second pilot-rated witness stated he observed the airplane start its takeoff roll and observed the nose lift off about halfway down the runway, though the airplane was not yet airborne. The airplane briefly passed behind a building, obscuring his view, at which time he heard a reduction in engine noise. He then heard a sound he associated with heavy braking, followed by the application of engine power. About two seconds later, he heard a second reduction in power and a sound of “locked up brakes.” The airplane came back into his field of view, and he observed white smoke from the tires.\nAnother witness, who was located about 500 ft northeast of the departure end of runway 02, stated that he heard tires “chirping” followed by the sound of an engine “rev.” He then saw an airplane come off the end of the runway at a low altitude. He stated that the nose of the airplane pitched up and then the airplane rolled left. He observed the left wing impact terrain and the airplane cart-wheel before coming to rest and catching fire.\nDashcam footage obtained from the driver of a privately owned vehicle traveling eastbound on SW River Road depicted the accident airplane exiting the departure end of runway 02 in a nose-high attitude. The camera’s view of the airplane was temporarily obstructed by vegetation; it then reappeared in a left-bank attitude as the left wing impacted terrain.\n\nFigure 1 Map depicting location of witness's, skid marks and main wreckage. The red lines represent skid marks.\nExamination of the runway surface revealed parallel, dark skid marks consistent with the accident airplane’s main landing gear tire tread and track width. The skid marks began about 1,000 ft from the start of runway 02, beginning with an intermittent mark from the right tire about 90 ft long, then continuing with marks from both tires for about 160 additional feet. A second set of skid marks was identified, beginning about 1,800 ft from the start of runway 02 and continuing for about 660 ft. A 66-inch-long gouge was observed in the pavement, extending off the departure end of runway 02. The gouge contained abraded material consistent with composite rudder material from the accident airplane.\nThe wreckage was located in an area of uneven terrain in tall vegetation. All major structures were accounted for at the accident site. The airplane came to rest about 350 feet north of the runway on a magnetic heading of 195°. The first identified point of contact was disturbed soil located about 33 feet south of the main wreckage, where a single propeller blade was embedded. The fuselage and cabin area were mostly consumed by fire. The left wing was also consumed by fire. The right wing was thermally damaged and mostly intact, and the right-wing fuel tank was thermally damaged and breached. The empennage was separated from the fuselage and located adjacent to and north of the main wreckage; it sustained thermal damage, but was largely intact. The engine and firewall structure were thermally damaged, separated from the fuselage and located alongside and north of the main wreckage. The lower edge of the rudder exhibited abraded material consistent with the pavement gouge observed at the departure end of runway 02.\nThe wreckage was retained for further examination.",
+   "answer": {
+    "event_date": "2026-06-12",
+    "city": "Hillsboro",
+    "state": "Oregon",
+    "registration": "N10CF",
+    "aircraft_make": "Lancair",
+    "aircraft_model": "235",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260612203169&key=0",
+   "date": "2026-06-12",
+   "tokens": 874
+  },
+  {
+   "id": "ntsb-WPR26FA262",
+   "document": "On July 16, 2026, at 0701 Pacific daylight time, an experimental amateur built Vans RV-4, N98GB, was substantially damaged when it was involved in an accident near Yuba City, California. The pilot was fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nA review of recorded video from the Sutter County Airport, Yuba City, California, and a neighboring business, captured the airplane at various portions of the accident flight. One video showed the airplane departing runway 17 and then initiating a turn back to the airport. The airplane overshot runway 35 and traveled out of the frame of the camera. As the airplane traveled into view of a neighboring business’s video, it appeared the airplane was on the ground traveling in a northerly direction before it rotated along its vertical axis to the left about 270° and came to rest upright in an open field.\nThe airplane’s first identified point of contact (FIPC) was the airport’s northern perimeter chain link fence. The debris field was about 230 ft in length, oriented on a 348° heading and consisted of portions of wooden propeller blades and the rudder. The airplane came to rest upright on a 056° heading and remained mostly intact. Flight control continuity was established from the cockpit to all the flight control surfaces. \nThe airplane was recovered to a secure location for further examination.",
+   "answer": {
+    "event_date": "2026-07-16",
+    "city": "Yuba City",
+    "state": "California",
+    "registration": "N98GB",
+    "aircraft_make": "Vans",
+    "aircraft_model": "RV-4",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260716203407&key=0",
+   "date": "2026-07-16",
+   "tokens": 294
+  },
+  {
+   "id": "ntsb-CEN26LA202",
+   "document": "On May 22, 2026, about 1840 central daylight time, a Piper PA-32R-300 airplane, N4556Q, was substantially damaged during an accident near Comanche, Texas. The pilot and passenger were not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 business flight.\n\nThe pilot reported that the airplane fuel system contained about 94 gallons of fuel before the flight and there were no issues with engine operation during a before takeoff engine runup. The pilot stated that the airplane was configured for takeoff with wing flaps at 25°, the fuel selector positioned to the left tank, and the auxiliary fuel pump turned on. The takeoff was conducted on runway 17. \n\nAfter an uneventful takeoff roll and liftoff, the pilot established a positive rate climb, retracted the landing gear, and retracted the wing flaps. The pilot was about to enter a left turn to west when the airplane had a sudden reduction in engine power. The pilot immediately turned left to enter a left traffic pattern for runway 17 as he verified that the engine throttle was full forward, the mixture control was full rich, the auxiliary fuel pump was on, and he selected the right fuel tank. The airplane was unable to maintain altitude and eventually there was a total loss of engine power. \n\nThe pilot conducted a forced landing in a field on a heading of north. The pilot was able to extend the landing gear and wing flaps before landing in the field, but the airplane struck a barbed-wire fence and descended a hill. The airplane sustained substantial damage to both wings and the empennage during the accident.\n\nThe airplane wreckage was recovered to a secure location where an examination will be conducted.",
+   "answer": {
+    "event_date": "2026-05-22",
+    "city": "Comanche",
+    "state": "Texas",
+    "registration": "N4556Q",
+    "aircraft_make": "Piper",
+    "aircraft_model": "PA-32R-300",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260529203075&key=0",
+   "date": "2026-05-22",
+   "tokens": 360
+  },
+  {
+   "id": "ntsb-WPR26FA233",
+   "document": "On June 24, 2026, about 1428 Pacific daylight time, a float equipped Cessna 195, N3877V, was substantially damaged when it was involved in an accident near Pasco, Washington. The pilot and passenger were fatally injured. The airplane was operated under Title 14 Code of Federal Regulations as a Part 91 personal flight. \nPreliminary recordings from the Tri-Cities Airport (PSC) Air Traffic Control Tower (ATCT) indicated that the accident pilot transmitted to the ATCT about 1421, when they were about 15 miles south of PSC and stated that they were a float plane with the intent to land on the Columbia River. The controller stated that landing would be at their own risk and requested that they report when their landing was assured. The pilot responded that they would report when their landing was assured. The controller transmitted PSC’s current wind and altimeter setting to the accident pilot, with no further transmissions received from the pilot. \nAccording to multiple witness accounts and videos received, the accident airplane overflew the Ed Hendler Bridge from east to west and crossed the bridge between the north tower and the river’s eastern shoreline. It continued over the river on a westerly heading for about 9 seconds, then abruptly pitched nose down for 1 second before it struck a high tension transmission line, about 1,040 ft west of the bridge. Subsequently, the accident airplane descended vertically into the Columbia River and came to rest in the river inverted, about 100-200 ft from the river’s eastern shoreline. (see Figure 1.)\n\nFigure 1. Accident sequence over river.\nAccording to personnel at the Port of Kennewick, located on Clover Island in Kennewick, Washington, the pilot of the accident airplane contacted the Port by telephone, prior to the date of the accident and inquired about fuel availability at the Port’s marina. Employees at the Port communicated with the accident pilot regarding fueling options via the Port’s dock side fueling station and offered additional information for a local company who offered mobile fueling services for the same type of fuel, should the airplane need more fuel than the Port could provide. \nAccording to the passenger’s family members, the flight originated from the airplane’s base of operations on the Napa River, near Napa, California, on the morning of the accident. The intended destination was the Tanglefoot Seaplane Base (D28), Cavanaugh Bay, Idaho.\nThe airplane was removed from the river by crane and set down on its right side, about 1,500 ft downriver from the impact site. Examination of the wreckage revealed that the floats and float struts, the empennage, engine and propeller assembly all remained attached to the fuselage. Both wings were observed separated from the fuselage at their roots and displayed leading edge crushing and denting. The left wing displayed tearing, crushing, and scraping at mid span, from the leading edge to the trailing edge. The left aileron was not observed with the recovered wreckage. Both wing flaps were observed in the extended position. Members of the Benton County Sheriff’s Office Marine Unit and Columbia Basin Dive Rescue team conducted a search for the aileron, however, it was not located. \nThe wreckage was recovered to a secure location for further examination.",
+   "answer": {
+    "event_date": "2026-06-24",
+    "city": "Pasco",
+    "state": "Washington",
+    "registration": "N3877V",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "195",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260625203243&key=0",
+   "date": "2026-06-24",
+   "tokens": 681
+  },
+  {
+   "id": "ntsb-ERA26FA317",
+   "document": "On August 30, 2026, about 1250 eastern daylight time, a Consolidated Aeronautics Inc., Lake LA-4-200, N6185V, was substantially damaged when it was involved in an accident near Ithaca, New York. The pilot and passenger were fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nAccording to preliminary ADS-B data received from the FAA, the airplane departed Ithaca Tompkins International Airport (ITH), Ithaca, New York about 1156. The flight track data was consistent with the airplane performing low approaches or landings at multiple lakes during the flight. According to FAA air traffic control audio recordings provided by the FAA, the pilot contacted ITH air traffic control tower, and reported that he was 8 miles west of the airport. The pilot was instructed by the controller to report when the airplane was 4 miles from the airport. At 1233:01 the final segment of the flight track showed the airplane began a gradual descent from 2,300 ft mean sea level (msl) at 113 knots ground speed. At 1233:30 the airplane continued its descent through 2,200 feet msl and began a 180º right turn and had decelerated to 87 knots ground speed. At 1234:18 the airplane continued descending through 1,500 ft msl and stabilized at 61 knots ground speed. At 1234:25 the last track data point showed the airplane on a westerly ground track, at 1,401 ft msl (about 300 ft above the elevation of ITH), and 61 knots ground speed. \nThe wreckage was located in a wooded, rural area at the end of a gravel driveway. The airplane came to rest in a nose-down attitude, and all major components of the airplane were accounted for at the accident site. The final approach heading was about 262º magnetic. Broken branches were observed in a tree that was about 40 ft high and 120 ft before the initial ground impact point. \nThe airplane fuselage was a hull-type designed for water landings. The nose of the airplane was substantially damaged, with aft crushing and crumpling. The empennage remained attached to the fuselage and sustained no damage. The engine was mounted above the fuselage on a structural pylon located aft of the cabin and between the wings and drove a two-blade pusher propeller. The forward engine cowlings were impact-fractured and cracked.\nThe outboard section of the right wing was impact fractured and crushed along the leading edge and contained embedded vegetation. The left wing exhibited aft crushing along the leading edge, buckling at the midpoint, and was torn at the rivet line above the left-wing float. \nThe instrument panel was fragmented. Flight control continuity was established from the flight control surfaces through impact-fractured control tubes and cables to the cockpit area. The fuel valve was positioned to ON, and fuel line continuity was established from the main fuel tank to the engine.\nThe airplane fuel system consisted of a bladder-type 40-gallon main tank under the pylon and two 7-gallon auxiliary tanks located in each of the wing floats. The tanks were intact with no evidence of breaching. No fuel was present in the main tank or auxiliary tanks. The finger screen was observed at the bottom of the main tank, was clear of debris, and was unobstructed. \nThe three electrically-operated boost pumps were tested with a 12-volt power source and operated normally. The fuel lines were tested for restriction by blowing air through them from the main tank to the engine they were found to be unobstructed. After wing removal, the auxiliary fuel lines from the wing float tanks to the fuselage were tested for restriction by blowing air through them and they were found to be unobstructed; however, the auxiliary fuel lines could not be tested from the fuselage to the main tank\nMechanical continuity of the engine was established by rotating the propeller by hand. Thumb compression and suction were confirmed on all cylinders during post-accident examination of the engine. The engine was equipped with two standard magnetos that remained secured in their housing and both produced spark on all the leads when tested. Oil was present in the oil sump, and no contamination or metal particles were present inside the oil filter. Trace amounts of fuel were observed within the engine-driven fuel pump and fuel servo inlet line. No fuel was observed in the flow divider. All of the fuel injection nozzle lines were secure and the injection nozzle lines and nozzles were unobstructed. \nThe wreckage was recovered and retained for further examination.",
+   "answer": {
+    "event_date": "2026-08-30",
+    "city": "Ithaca",
+    "state": "New York",
+    "registration": "N6185V",
+    "aircraft_make": "Consolidated Aeronautics Inc.",
+    "aircraft_model": "Lake LA-4-200",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260830203687&key=0",
+   "date": "2026-08-30",
+   "tokens": 970
+  },
+  {
+   "id": "ntsb-WPR26LA334",
+   "document": "On September 8, 2026, about 0044 mountain daylight time, N393JW, a Beech 200, was substantially damaged when it was involved in an accident near Roswell, New Mexico. The two pilots and two of the medical crew members were not injured, a third medical crew member received minor injuries. The airplane was operated as a Title 14 Code of Federal Regulations Part 135 Air Medical flight. \nThe airplane departed Albuquerque International Sunport (ABQ), Albuquerque, New Mexico, about 2350, on an instrument flight rules (IFR) flight plan to Roswell Air Center (ROW), Roswell, New Mexico. \nAccording to the pilots, the pilot flying was performing his initial operating experience (IOE) flight, the pilot observing was evaluating the IOE flight, and the flight had been uneventful. A stable approach to runway 17 was flown, and both pilots confirmed seeing 3 green landing gear down indicator lights. The pilots stated that the airplane crossed the runway threshold at 110 kts and the pilot flying began the airplane’s landing flare. The airplane touched down harder and sooner than he expected, and the airplane bounced. During the bounce, the airplane began to roll to the left, and the pilot observing announced, “my controls.” The pilot observing assumed control of the airplane, leveled the wings, and reestablished the airplane’s landing flare. During the second landing flare, the pilot observing (now flying) retracted the flaps “to settle the aircraft”, and thought the airplane was rolling on its landing gear. The airplane continued to sink toward the runway and the pilots subsequently heard the fuselage scraping the pavement. The pilot observing (now flying) secured the engines to assist with slowing the airplane, and it came to a stop about 1/3rd down the length of the runway. \nPostaccident examination of the airplane revealed that both main landing gear were collapsed, and the lower fuselage sustained substantial damage. \nThe wreckage was retained for further examination.",
+   "answer": {
+    "event_date": "2026-09-08",
+    "city": "Roswell",
+    "state": "New Mexico",
+    "registration": "N393JW",
+    "aircraft_make": "Beech",
+    "aircraft_model": "200",
+    "cfr_part": 135
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260910203778&key=0",
+   "date": "2026-09-08",
+   "tokens": 413
+  },
+  {
+   "id": "ntsb-WPR26LA347",
+   "document": "On September 18, 2026, at 1018 eastern daylight time, a Bell 206B-III, N50141, was substantially damaged when it was involved in an accident near Creswell, North Carolina. The pilot was not injured. The helicopter was being operated as a Title 14 Code of Federal Regulations Part 137 aerial application flight.\nAccording to the pilot, the helicopter was 40-50 ft above the ground on approach to land when he heard a “whooshing” noise and noticed the engine lost partial power and main rotor RPM had begun to decay. Subsequently, the helicopter landed hard, which resulted in substantial damage to the tail boom. The engine continued to operate after landing until it was shut down normally by the pilot.\nThe helicopter was recovered to a secure location for further examination.",
+   "answer": {
+    "event_date": "2026-09-18",
+    "city": "Creswell",
+    "state": "North Carolina",
+    "registration": "N50141",
+    "aircraft_make": "Bell",
+    "aircraft_model": "206B-III",
+    "cfr_part": 137
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260921203850&key=0",
+   "date": "2026-09-18",
+   "tokens": 166
+  },
+  {
+   "id": "ntsb-CEN26LA191",
+   "document": "On May 16, 2026, about 0950 central daylight time, a Vertical Aviation Technologies 300L Hummingbird helicopter, N284ST, was substantially damaged when it was involved in an accident near Lee’s Summit, Missouri. One passenger sustained minor injuries. The pilot and second passenger were not injured. The helicopter was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nThe pilot reported that after completing his initial preflight actions, he departed from his home base in Milan, Missouri, for Trenton Municipal Airport (TRX) in Trenton, Missouri. After refueling at TRX, he then departed to Kansas City/Lee's Summit Regional Airport (LXT), Lee’s Summit, Missouri, to participate in an EAA Young Eagles flight.\nAccording to the pilot, the passengers were given a safety briefing after they were loaded into the helicopter. After the engine was started, the engine oil temperature was observed to be within the required range to engage the rotor systems, and the pilot initiated a low hover. The pilot stated that after he turned about 90° to the right and flew south about 15 ft above ground level, the helicopter yawed to the left and fell to the ground. The helicopter impacted sloped terrain and came to rest on its right side, which resulted in substantial damage to its vertical and horizontal stabilizers. \nVideo footage of the accident depicted the helicopter entering translational flight and turning to the right. After about 5 seconds, the helicopter climbed about 15 ft above ground level (AGL). A sudden increase of engine RPM can be heard, followed immediately by a loss of control, during which the helicopter rotated counterclockwise and impacted the terrain.\nThe wreckage was retained for further investigation.",
+   "answer": {
+    "event_date": "2026-05-16",
+    "city": "Lee's Summit",
+    "state": "Missouri",
+    "registration": "N284ST",
+    "aircraft_make": "Vertical Aviation",
+    "aircraft_model": "Hummingbird",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260518203011&key=0",
+   "date": "2026-05-16",
+   "tokens": 358
+  },
+  {
+   "id": "ntsb-CEN26FA253",
+   "document": "On July 14, 2026, about 1105 eastern daylight time, an experimental Montana Coyote airplane, N448VQ, was substantially damaged when it was involved in an accident near Fredericksburg, Virginia. The pilot was fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 test flight.\nFamily members reported that the pilot was conducting a flight test after completing repairs to the airplane after a landing ground loop during a Phase 1 flight test on May 17, 2024. \nVideo surveillance showed the airplane departing about 1049 from runway 24 at the Shannon Airport (EZF) in Fredericksburg, Virgina. ADS-B radar data then showed the airplane departing the traffic pattern to the south before returning to airport a few minutes after departure. At 1102, additional video surveillance showed the airplane on a final approach to runway 24. Starting at 1102:57, the start of a level right turn was captured with the airplane deviating to the right of the runway centerline to the right. At 1103:57, the bank angle suddenly increased followed by a drop of the nose with the airplane entering a descending right spiral. At 1103:05, the airplane disappeared behind a treeline in a nose low inverted right bank. A pilot-rated witness stated that everything seemed normal and that he could hear the engine operating normally with an increase in engine noise when the airplane was in the descending spiral. \nThe airplane came to rest in an equipment storage lot about 0.13 nautical miles from the threshold of runway 24. The airframe was found on its right side with the right wing separated at the wing root. The left wing was partially separated at the forward spar. A small depression was located under the forward fuselage that contained fragments of the composite propeller and cowl.\nFlight control continuity was established for the elevator, rudder, and right aileron from the control surfaces to their respective cockpit controls. However, the left aileron torque tube was found separated from the fuselage bellcrank with no bending or witness marks observed on the tube or bellcrank attachment housing. The right aileron torque tube remained secure in the bellcrank attachment housing. The torque tube was attached to the housing using four equally spaced rivets around the circumference of the tube.\nThe engine crankshaft was unable to be rotated by hand due to damage of the forward engine case. The magnetos were removed and rotated with a drill with spark observed on all leads. The fuel system was found compromised in numerous locations. Fuel was only observed in the fuel selector. \nThe airplane’s Dynon SV-HDX1100 and both aileron torque tube and bellcrank assemblies were retained for further examination.",
+   "answer": {
+    "event_date": "2026-07-14",
+    "city": "Fredericksburg",
+    "state": "Virginia",
+    "registration": "N448VQ",
+    "aircraft_make": "Montana",
+    "aircraft_model": "Coyote",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260714203389&key=0",
+   "date": "2026-07-14",
+   "tokens": 568
+  },
+  {
+   "id": "ntsb-CEN26LA254",
+   "document": "On July 13, 2026, about 800 mountain daylight time, a Tag Aviation Pty Ltd Titanium Explorer gyrocopter, N665TE was substantially damaged when it was involved in an accident near Larkspur, Colorado. The pilot passed away in the hospital five days after the accident. The gyrocopter was operated under Title 14 Code of Federal Regulations Part 91 as a personal flight. \nAccording to a friend of the pilot, the pilot flew the gyrocopter from Meadowlake Airport (FLY) Peyton, Colorado, to Central Colorado Airport (AEJ) Buena Vista, Colorado, 4 days before the accident. The pilot and his friend flew their respective gyrocopters around the Buena Vista area several times during that four-day period. The friend said that the gyrocopter was performing normally. \nOn the morning of July 13th, the pilot filled the fuel tank with 91 Octane motor gas before he departed back toward FLY. The friend said that the pilot planned to circumnavigate Davis Airfield (AFF) Colorado Springs, Colorado, to the north and then fly back toward the east toward Peyton, Colorado. The pilot departed AEJ about 700. While enroute, he called another friend on his cellular phone to let him know that he was flying over Lake George in Park County, Colorado. He told the friend that everything was fine and he would call him again when he landed safely at FLY.\nAbout 800, a witness walking her dog outside her home said that she heard the gyrocopter fly overhead. She said the gyrocopter was low and the engine was “struggling.” Then, the engine stopped and the gyrocopter fell through the trees. She reported that the pilot was conscious but not speaking and that fuel was dripping out of the fuel tank. \nThe gyrocopter was relatively intact and came to rest on its right side under a group of trees. The rotor blades were bent and cracked. One of the rotor blade tips was sheared off. The three-bladed propeller was still attached at the hub, and the blades were flat and smooth. The needle on the Aviasport gyro rotor tachometer was fully in the red zone at 500 rpm.\nAccording to the engine and airframe logbooks, N665TE would have been due for an annual condition inspection in September 2026. At the time of the accident, the airframe had accumulated about 50 hours, and the engine had accumulated about 400 hours.\nThe gyrocopter was retained for further examination.",
+   "answer": {
+    "event_date": "2026-07-13",
+    "city": "Larkspur",
+    "state": "Colorado",
+    "registration": "N665TE",
+    "aircraft_make": "Tag Aviation Pty Ltd",
+    "aircraft_model": "Titanium Explorer",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260714203391&key=0",
+   "date": "2026-07-13",
+   "tokens": 522
+  },
+  {
+   "id": "ntsb-WPR26LA302",
+   "document": "On August 9, 2026, at 1420 mountain daylight time, a Cessna 208B airplane, N247JP, was substantially damaged when it was involved in an accident near Salmon, Idaho. The pilot and eight passengers were not injured. The airplane was operated as a Title 14 Code of Federal Regulations (CFR) Part 135 on-demand air taxi flight.\n\nThe pilot reported that, after an uneventful flight from the departure airport, he joined the downwind leg of the traffic pattern for runway 17. While turning onto the base leg, he extended the wing flaps in preparation for landing and subsequently heard a loud “pop.” Immediately thereafter, the airplane made an aggressive, uncommanded roll to the left and banked to about 45°. The pilot attempted to regain lateral control by applying right aileron. He moved the control yoke to the full right aileron position and adjusted the aileron trim to the full right setting. The airplane touched down normally, and the pilot taxied it to the ramp without further incident.\n\nFollowing the landing, a company mechanic examined the flight control systems and found substantial damage to the left wing spar. A preliminary examination identified a loose flap bolt that allowed the lower portion of the aft bellcrank to move freely. The aft bellcrank was designed to attach to the airplane with a bolt secured to an anchor nut assembly on its lower surface (see figure 1). The hardware will be retained for further examination.\n\n\nFigure 1: Diagram showing the location of the loose bolt",
+   "answer": {
+    "event_date": "2026-08-09",
+    "city": "Salmon",
+    "state": "Idaho",
+    "registration": "N247JP",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "208B",
+    "cfr_part": 135
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260811203572&key=0",
+   "date": "2026-08-09",
+   "tokens": 318
+  },
+  {
+   "id": "ntsb-ERA27LA006",
+   "document": "On October 7, 2026, at 1021 eastern daylight time, a Cessna 525 airplane, N600AL, was substantially damaged when it was involved in an accident near Bedford, Pennsylvania. One airline transport pilot sustained minor injuries, and the other airline transport pilot sustained serious injuries. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 positioning flight.\nThe flight crew reported that they arrived at the departure airport and the first officer completed a preflight inspection of the airplane. The crew reported that preflight, engine start, and taxi were uneventful. They continued that the airplane accelerated normally during the takeoff roll. The captain, who was the pilot flying, reported that during the takeoff roll the controls felt heavier than normal and as the airplane reached rotation speed it didn’t “fly itself off the ground.” He then attempted to rotate and reported that the nose bounced at least once. The first officer reported that, during the takeoff roll, the captain stated he couldn’t lift the nose. The captain continued that the resistance on the yoke increased as the speed of the airplane increased. The captain subsequently made the decision to abort the takeoff and applied the brakes. The first officer stated that he deployed the speed brakes when the captain called for the aborted takeoff. The airplane departed the runway surface, crossed a grassy area, went through the airport perimeter fence, and came to rest in a field across from the airport. The airplane sustained substantial damage to the fuselage, both wings, and was partially consumed by postaccident fire. \nThe airplane was retained for further examination.",
+   "answer": {
+    "event_date": "2026-10-07",
+    "city": "Bedford",
+    "state": "Pennsylvania",
+    "registration": "N600AL",
+    "aircraft_make": "Cessna",
+    "aircraft_model": "525",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20261007203962&key=0",
+   "date": "2026-10-07",
+   "tokens": 330
+  },
+  {
+   "id": "ntsb-WPR26LA236",
+   "document": "On June 25, 2026, about 1125 mountain standard time, a Beech S35, N6040F, sustained substantial damage when it was involved in an accident near Dome, Arizona. The pilot and three passengers were not injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight.\nThe pilot reported that he departed Eagle Roost Airport (27AZ), Aguila, Arizona, for a cross-country flight to Yuma Marine Corps Air Station/Yuma International Airport (YNK), Yuma, Arizona. According to the pilot, about 15 nm northeast of YNK the engine began to run rough, so he enriched the mixture to smooth out the engine. The pilot then decided to perform a precautionary landing and landed the airplane on a dirt road with the landing gear retracted. Shortly after touchdown, the airplane veered right off the road and came to rest upright in a ditch. Subsequently, the right wing was substantially damaged. \nThe airplane was recovered to a secure facility for further examination.",
+   "answer": {
+    "event_date": "2026-06-25",
+    "city": "Dome",
+    "state": "Arizona",
+    "registration": "N6040F",
+    "aircraft_make": "Beech",
+    "aircraft_model": "S35",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260630203282&key=0",
+   "date": "2026-06-25",
+   "tokens": 217
+  },
+  {
+   "id": "ntsb-WPR26FA257",
+   "document": "On July 14, 2026, sometime between 1252 and 1356 CDT, a Luscombe 8A, N1164K, was substantially damaged when it crashed in a field near Canton, Texas. The pilot, who was the sole occupant, was fatally injured. The airplane was operated as a Title 14 Code of Federal Regulations Part 91 personal flight. \n\nThe flight had originated from the pilot’s private airstrip where the airplane was hangared, which was oriented north to south. A farmer discovered the airplane wreckage about 800 ft northwest of the private airstrip, at about 1356. \n\nThere were no eyewitnesses to the accident. The pilot sent a text message to a friend at about 1252, which was his last known communication. Additionally, a nearby resident reported hearing what sounded like an engine “winding up” for a few seconds, followed by less than a second of silence, then a “boom” sound. He stated that he heard the sound within the general timeframe of the accident, but he was unable to identify the specific time.\n\nThe accident pilot purchased the airplane in December 2025. His wife told investigators that the pilot flew the airplane frequently and that they felt it did not produce sufficient take-off performance for them to fly together. She said he usually flew it in the morning or evening and had not flown the airplane much in high-temperature conditions. When she returned home from an appointment at around 1400, she observed the windsock located at the north end of the runway, which indicated the wind was from the north. She noted that the wind had been coming from the south earlier in the day. She said that the pilot typically took off to the south because the prevailing winds were generally from that direction, but on the day of the accident she believed he must have taken off to the north.\n\n\nFigure 1: Overhead map view of accident location\n\nThe airplane impacted a field in a steep, nose-down attitude about 800 feet northwest of the northern end of the private airstrip. The longitudinal axis of the fuselage was oriented on a heading of about 349° magnetic and exhibited fore-aft crushing. All major structures and components of the airplane were located within the immediate wreckage area. Pieces of windscreen plexiglass were scattered forward and left of the primary wreckage, within about a 30-ft diameter. Disturbance of the surface soil was limited to the area located immediately under the wreckage.\n\n\nFigure 2: Photo of airplane wreckage at accident scene\n\nThe right wing was displaced aft and the left wing was displaced forward. Compression wrinkling was observed along the top skin of the left wing along with forward bending at the wing root leading edge. The right wing was damaged at the outboard leading edge and the aft spar had separated at the fuselage. Both the left and right ailerons remained attached to their respective wings. The empennage remained intact and attached to the aft fuselage. Both elevators and the rudder also remained attached. The elevator trim tab was connected to the left elevator and articulated freely by hand. The upper fuselage had collapsed into the cabin.\n\nThe propeller remained attached to the engine crank flange. One blade was intact and exhibited no chordwise scratches or damage. The second blade was fractured and splintered near the blade root with aft bending.",
+   "answer": {
+    "event_date": "2026-07-14",
+    "city": "Canton",
+    "state": "Texas",
+    "registration": "N1164K",
+    "aircraft_make": "Luscombe",
+    "aircraft_model": "8A",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260714203392&key=0",
+   "date": "2026-07-14",
+   "tokens": 685
+  },
+  {
+   "id": "ntsb-ERA27FA004",
+   "document": "On October 06, 2026, at about 1653 eastern daylight time, a Hughes 269B, N9390F, was substantially damaged when it was involved in an accident near Lahmansville, West Virginia. The pilot was fatally injured. The helicopter was operated as a Title 14 Code of Federal Regulations Part 91 personal flight. \nA witness reported that the pilot performed an extensive preflight inspection and engine runup check. The helicopter lifted off at 1645 and departed from runway 06 of the private airstrip. The helicopter entered the right traffic pattern and completed two low approaches down the runway. During the third upwind climb, the witness observed that the helicopter appeared to ascend at a lower rate and entered a slight descent as it transitioned to downwind. Shortly afterward, the witness lost sight of the helicopter due to the terrain.\nAnother witness performing an agricultural operation about 1/2 mile southeast of the airport reported that helicopter overflew his property during the first two passes, as it transitioned from downwind to the base leg of the traffic pattern. During the third pass, the helicopter performed a 180° turn at an altitude of about 150 ft above ground level and maneuvered to a field about 1/4 mile northeast of his location. He observed the helicopter’s tailboom make a “quick wag” as it appeared to enter a hover, followed by a high rate of descent in an upright position. The witness noted that he did not hear the engine or see the impact due to operating equipment and terrain. \nOne witness reported the helicopter’s engine sound was “loud and of consistent tone.” Another witness reported the engine as having a “slight misfire” as it flew over his property. \nThe accident site was located about 1/2 mile east of the private airstrip in about a 9° sloped grass field adjacent to a roadway. The debris path was about 124 ft in length and oriented on a magnetic heading of 060°at an elevation of 1,050 ft. There was an odor of fuel present, and the grass surrounding the main wreckage exhibited fuel blight. \nGround impressions consistent with the impact of the tailrotor and skids revealed the helicopter impacted the ground in about a 17° nose-up attitude and came to rest on its right side about 15 ft from the point of impact and oriented on a magnetic heading of 136°. A soil depression observed between the linear skid impressions contained residual engine oil and fragments of the engine oil sump. All components of the helicopter were accounted for at the accident site. \nThe tailboom was separated from the fuselage. The two tailrotor blades were undamaged and remained attached to the hub, with no anomalies noted to their pitch change links or swashplate. No anomalies were noted to the tailrotor gearbox during hand rotation of the rotor blades, and oil was visible in the sight glass. The tailrotor driveshaft was separated from impact forces about 19 inches from its drive pulley coupler and deformed upward about 3 inches from the tailrotor gearbox. The drive shaft exhibited torsional deformation between 37 to 50 inches from the tailrotor gearbox. The tailrotor pitch-change remained attached to its mounts and impact separated about 10 inches from the fuselage bellcrank. \nThe lower fuselage was crushed upward and the canopy was fragmented. The pilot’s four-point restraint was latched, and its inertia real was locked with the webbing separated from impact forces. The restraint’s lower outboard attached point was pulled from the fuselage. The pilot’s seat frame was deformed downward and fractured. The fuel control was in the ON position, and the magneto switch was on BOTH. The electric fuel pump was ON, and the mixture control was partially leaned. The rotor clutch switch was engaged and in the locked position. The battery and generator switches were noted in the ON positions. \nContinuity of the cyclic and collective controls were established from the cockpit controls to the main rotor head. Control continuity was established from the cockpit antitorque pedals to the bellcrank and through impact separated control tube to the tailrotor blades. Continuity of the throttle cable was confirmed from the collective to the impact fractured bellcrank assembly. The collective’s throttle control friction was engaged and could not be released by hand. There was no impact damage noted to the collective control.\nThe main rotor gearbox housing remained attached to the bottom of the main rotor mast and to the center frame. The gearbox lower housing was fractured from impact forces and oil was present in the assembly. The main gearbox rotated freely, and continuity was established from the drive pulley to the rotor head. The lower drive pulley was partially separated from its support structure, and its input shaft remained engaged in the pulley and attached to the engine. The drive belts were intact and partially separated from the pulleys. The freewheeling (one-way) sprag clutch operated correctly and its supporting structure was fractured from impact forces. The sprag clutch actuator cable remained attached to the sprag clutch and the linear actuator. \nThe three main rotor blades were secured to their respective grips, which remained attached to the main rotor head and mast. The red rotor blade was relatively straight with slight skin buckling observed, and its trim attach point pulled inward. The blue rotor blade was bent downward about 9 inches from its attach point and downward deformation about mid-span with light chord-wise abrasion noted to its outboard area. The yellow rotor blade was bent downward about 9 inches from its attached point and exhibited skin buckling and chord-wise abrasion at its outboard area. A material consistent to that of a body filler was observed on the lower blade skin’s outboard area. Sections of the filler were separated and were not located at the accident site. The damage noted to the rotor blades were consistent with low rotor rpm at ground contact.\nThe fuel tank was breached at its outboard manufactured seam and a semicircle impression with linear transfer marks consistent with impact from the main rotor drive pulley and belts was observed to its inboard area. The fuel cap remained attached to its receptacle, and vent and pick-up screen were clear of debris. Fuel line continuity was established from the fuel servo to the fuel tank through impact fractured fuel lines. Fuel was observed in the gascolator, and its filter was clear of debris. The electric fuel pump was determined to be functional during field test with a power source. \nThe engine remained attached to its mounts and exhibited impact damage to upper crankcase area. The oil sump was fragmented, and the induction air filter was crushed. The oil pump suction screen and pressure filter media were clear of debris. The exhaust and induction tubes were crushed. The fuel and oil lines remained attached to their respective attachments. The engine driven fuel pump exhibited impact damage and fuel was observed within the pump. The fuel servo was impacted separated from the engine. The throttle was observed in the closed/idle position, and the control cable rod end was fractured from the servo. The mixture was observed in the rich position, and its control cable was pulled from its fuel servo attachment. Fuel was observed in the servo, and its fuel inlet screen was clear of debris. Impact damage was noted to the fuel injector lines, and the injectors were clear of debris. \nBoth magnetos remained attached to the engine and produced spark from their ignition towers during rotation of their drive gears. The sparkplug electrodes were intact and exhibited normal wear and coloration. \nInitial rotation of the crankshaft beyond about 90° was unsuccessful. Disassembly of the engine revealed impact deformation noted to the crankcase precluded camshaft rotation. There were no preaccident anomalies noted to the crankshaft, main bearings, or oil system. The connecting rods remained attached to their respective crank pins and rotated freely. The interior of the cylinders, pistons, rings, and valves were unremarkable. \nThe wreckage was retained for further examination.",
+   "answer": {
+    "event_date": "2026-10-06",
+    "city": "Lahmansville",
+    "state": "West Virginia",
+    "registration": "N9390F",
+    "aircraft_make": "Hughes",
+    "aircraft_model": "269B",
+    "cfr_part": 91
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20261006203951&key=0",
+   "date": "2026-10-06",
+   "tokens": 1631
+  },
+  {
+   "id": "ntsb-CEN26LA290",
+   "document": "On August 14, 2026, about 1459 central daylight time, a Gulfstream Aerospace G-IV airplane, N406JS, was substantially damaged when it was involved in an accident near St. Louis, Missouri. The three crew members and 7 passengers were not injured. The airplane was operated as a Title 14 Code of Federal Regulations part 135 on-demand air taxi flight.\nAccording to the crew, they received a STEER BY WIRE FAIL Crew Alerting System (CAS) message before departure from Eagle County Regional Airport (EGE), Eagle, Colorado. They completed the appropriate checklist and the message cleared. While on approach to Runway 8R at Spirit of St. Louis Airport (SUS), St. Louis Missouri, after lowering the landing gear, the crew again received a STEER BY WIRE FAIL CAS message. The crew completed the checklist; however, the message did not clear.\nThe airplane landed on the runway and as the nose wheel contacted the runway it began to shimmy. The nose landing gear (NLG) separated from the airplane followed by a collapse of the left main landing gear. The airplane veered left into the grass and came to rest upright. During the accident sequence, the airplane sustained damage to the lower fuselage and left wing.\nAccording to the pilot, during the preflight inspection, the airport ground crew was unable to install the pip pin that goes into the NLG torque link that is used to engage and disengage the scissor link with the Nose Wheel Steering actuator for the NLG. The pilot was able to install the NLG pip pin which has a secondary safety pin that is normally installed into the pip pin to help ensure it remains engaged. The pilot reported that he forgot to install the secondary safety pin.\nPostaccident examination of the runway and surrounding grass areas found several items of debris. The NLG pip pin, which is normally seated in the NLG torque link, was found separated from the NLG with three ball locks remaining as seen in figure 1. The NLG pip pin normally has four ball locks; the missing ball lock and the NLG upper scissor link could not be located. Examination of the NLG revealed that the safety pin was found intact in the open position and with the separated NLG still attached to its lanyard cord as seen in figure 2.\n\nFigure 1. Nose landing gear pip pin.\n\n\nFigure 2. Nose Landing Gear with open safety pin and torque link depicted.\nThe airplane was equipped with a cockpit voice recorder and flight data recorder, which were removed and sent to the National Transportation Safety Board Vehicle Recorders Laboratory in Washington, DC, for download. The wreckage was retained for further examination.",
+   "answer": {
+    "event_date": "2026-08-14",
+    "city": "St. Louis",
+    "state": "Missouri",
+    "registration": "N406JS",
+    "aircraft_make": "Gulfstream Aerospace",
+    "aircraft_model": "G-IV",
+    "cfr_part": 135
+   },
+   "url": "https://www.ntsb.gov/Pages/brief.aspx/brief.aspx?ev_id=20260817203593&key=0",
+   "date": "2026-08-14",
+   "tokens": 551
+  }
+ ]
+}

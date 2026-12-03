@@ -1,0 +1,724 @@
+{
+ "what": "Real rows of the test set benchmarks/data/classification_real/nhtsa_component.jsonl (sha256 10de6e56102ea207), copied unchanged.",
+ "source": "NHTSA Office of Defects Investigation, vehicle-safety complaints (flat file)",
+ "licence": "public domain (US government work, 17 U.S.C. 105)",
+ "label_source": "the component the filer selected on the complaint form (COMPDESC, top-level name before ':')",
+ "window": "complaints received 2026-01-01 .. 2026-11-29 (LDATE)",
+ "question": "Which vehicle component is this safety complaint about?",
+ "heading": "Complaint",
+ "second_heading": null,
+ "labels": [
+  "Air bags",
+  "Back over prevention",
+  "Electrical system",
+  "Engine",
+  "Exterior lighting",
+  "Forward collision avoidance",
+  "Fuel/propulsion system",
+  "Power train",
+  "Service brakes",
+  "Steering",
+  "Structure",
+  "Visibility/wiper"
+ ],
+ "descriptions": {
+  "Air bags": "air bags, their sensors and the air bag (SRS) warning light",
+  "Back over prevention": "rear-view (backup) camera, its display and rear sensors",
+  "Electrical system": "battery, wiring, ignition, instrument panel, software and control modules",
+  "Engine": "the engine and its cooling: stalling, overheating, oil consumption, engine failure",
+  "Exterior lighting": "headlights, tail lights, brake lights and turn signals",
+  "Forward collision avoidance": "automatic emergency braking, forward collision warning, adaptive cruise control",
+  "Fuel/propulsion system": "fuel pump, fuel tank, fuel lines, injection and leaks; on an electric vehicle the drive battery and motor",
+  "Power train": "transmission, clutch, driveshaft, axles and differential",
+  "Service brakes": "brake pedal, pads, rotors, brake fluid and lines, anti-lock brakes",
+  "Steering": "steering wheel, column, rack and power steering",
+  "Structure": "body, frame, doors, hood, liftgate, paint, rust and water leaks",
+  "Visibility/wiper": "windshield and windows, wipers and washers, defroster, mirrors, sunroof"
+ },
+ "examples": [
+  {
+   "id": "11772046",
+   "text": "Turned rear defroster on before getting on the highway as temps were in the upper 30s. About 5 minutes down the highway there was a loud pop sound and the rear windshield began splintering. By the time we got to a safe place to stop the entire shield was shattered and there were several holes. Purchased trash bags and tape to cover the windshield and during the process most of the glass had fallen a part. We had a 3 hour drive home without being able to see out the rear.",
+   "label": "Visibility/wiper",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11772046",
+   "date": "2026-10-19",
+   "make": "KIA",
+   "model": "SELTOS",
+   "model_year": "2021"
+  },
+  {
+   "id": "11774401",
+   "text": "At 47000 miles the oil cooler cracked, although the technician stated it did not cause the crankshaft: harmonic balancer pulley to be damaged, the mat issue did occur and documentation from other sources state one can cause the other. Replacement cost was substantial for a low mileage vehicle. Documented issues with the oil cooler failing on Jeep Wrangler JL, specifically the 3.6 L engine is easily obtainable. The dealership admitted replacing a lot of them. This is a manufacturer defect that should be resolved.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11774401",
+   "date": "2026-10-29",
+   "make": "JEEP",
+   "model": "WRANGLER",
+   "model_year": "2021"
+  },
+  {
+   "id": "11743578",
+   "text": "Front Upper Grille Hood Scoop becomes loose and flys off during highway speeds and can distract a driver to the point of having an accident. Has been replaced once and is loose again held down by duck tape.",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11743578",
+   "date": "2026-06-11",
+   "make": "TOYOTA",
+   "model": "TUNDRA",
+   "model_year": "2018"
+  },
+  {
+   "id": "11750235",
+   "text": "It is an EV, the 12 volt battery went dead after sitting 3 days. Problem is all other EV's charge the 12 volt when the voltage goes below a certain level, while the Subaru only charges the 12 volt while driving and if parked then it is on a timer and only every 20 days. I have attached a copy of the service manual someone posted. This is unsafe. Only have the car purchased new May 24, 2026. Complaints all over the internet especially on its Toyota twin the BZ as more of those sold.",
+   "label": "Electrical system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11750235",
+   "date": "2026-07-14",
+   "make": "SUBARU",
+   "model": "UNCHARTED",
+   "model_year": "2026"
+  },
+  {
+   "id": "11777986",
+   "text": "MULTIPLE REPORTS ACROSS MANY YEARS OF DEFECTIVE FUEL TANKS BUT NO RECALL HAS BEEN ISSUED. THE ISSUE CAN CAUSE INABILITY TO FILL THE VEHICLE WITH FUEL AT A GAS PUMP. MOST RECENT TSB BULLETIN IS 14-005-25. IT CLEARLY STATES MANUFACTURE ISSUE. COST OF FUEL TANK IS $750 AS OF THIS COMPLAINT, NOT INCLUDING LABOR OR ANYTHING ELSE.",
+   "label": "Fuel/propulsion system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11777986",
+   "date": "2026-11-14",
+   "make": "RAM",
+   "model": "1500",
+   "model_year": "2018"
+  },
+  {
+   "id": "11737306",
+   "text": "The contact owns a 2016 Ford Escape. The contact stated while reversing, the rear view camera display blinked on and off. The vehicle was not diagnosed or repaired by an independent mechanic or dealer. The contact received a recall notification, NHTSA Campaign Number: 25V695000 (Back Over Prevention) however the parts were unavailable. The manufacturer was not made aware of the failure. The failure mileage was unknown.",
+   "label": "Back over prevention",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11737306",
+   "date": "2026-05-12",
+   "make": "FORD",
+   "model": "ESCAPE",
+   "model_year": "2016"
+  }
+ ],
+ "review": [
+  {
+   "id": "11717782",
+   "text": "ICCU Failure . Car stopped in the middle of the highway. I was able to move over thankfully to the side of the rode. Went into turtle mode and then it had to be Towed to my local Hyundai Dealership",
+   "label": "Electrical system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11717782",
+   "date": "2026-02-13",
+   "make": "HYUNDAI",
+   "model": "IONIQ 5",
+   "model_year": "2022"
+  },
+  {
+   "id": "11722500",
+   "text": "The vehicle ofter hesitates for 1-2 seconds when accelerating from a stop or a slow roll. This has almost caused an accident on several occasions when trying to get out into traffic.",
+   "label": "Power train",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11722500",
+   "date": "2026-03-06",
+   "make": "TOYOTA",
+   "model": "TUNDRA",
+   "model_year": "2023"
+  }
+ ],
+ "sample": [
+  {
+   "id": "11715227",
+   "text": "The contact owns a 2018 Jeep Wrangler. The contact stated that when the vehicle was started, the ABS and brake warning lights were illuminated. The contact stated that while depressing the brake pedal, the warning lights illuminated the brake pedal was soft. The contact stated that additional pressure was needed to depress the brake pedal to stop the vehicle. Additionally, the check engine warning light was intermittently illuminated. The vehicle was taken to a local dealer, where it was diagnosed and determined that the ABS module had failed and needed to be replaced; however, the part to repair the vehicle was on a national backorder. The vehicle was not repaired. The manufacturer was informed of the failure, and a complaint was filed. The failure mileage was approximately 69,000.",
+   "label": "Service brakes",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11715227",
+   "date": "2026-02-03",
+   "make": "JEEP",
+   "model": "WRANGLER",
+   "model_year": "2018"
+  },
+  {
+   "id": "11722980",
+   "text": "The contact owns a 2018 Ram 3500. The contact received notification of NHTSA Campaign Number: 24V896000 (SERVICE BRAKES, HYDRAULIC); however, the part to do the recall repair was not yet available. The local dealer was contacted and confirmed that the part was not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was made aware of the issue. The contact had experienced the failure while driving, causing the audible warning chime to activate, with the traction control and ABS warning lights illuminated, and the cruise control inoperable. The failure mileage was 140,000.",
+   "label": "Service brakes",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11722980",
+   "date": "2026-03-09",
+   "make": "RAM",
+   "model": "3500",
+   "model_year": "2018"
+  },
+  {
+   "id": "11776895",
+   "text": "On XXX, at approximately 1930 hrs. while traveling 25 MPH and heading east on [XXX], I swerved to avoid striking a small animal resulting in me striking the left rear of a vehicle in front of [XXX] with the front portion of my vehicle. Neither of the front air bags deployed, resulting in my head striking the rear view mirror and causing a brain bleed, concussion, TBI, broken left hand, and abrasions on my right hand. INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+   "label": "Air bags",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11776895",
+   "date": "2026-11-09",
+   "make": "HONDA",
+   "model": "CIVIC",
+   "model_year": "2002"
+  },
+  {
+   "id": "11727870",
+   "text": "Driving on sunny day, the fixed roof glass located between the windshield and sunroof exploded across the entire width of the glass insert with a very distracting noise.",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11727870",
+   "date": "2026-03-30",
+   "make": "HYUNDAI",
+   "model": "SANTA FE",
+   "model_year": "2023"
+  },
+  {
+   "id": "11772046",
+   "text": "Turned rear defroster on before getting on the highway as temps were in the upper 30s. About 5 minutes down the highway there was a loud pop sound and the rear windshield began splintering. By the time we got to a safe place to stop the entire shield was shattered and there were several holes. Purchased trash bags and tape to cover the windshield and during the process most of the glass had fallen a part. We had a 3 hour drive home without being able to see out the rear.",
+   "label": "Visibility/wiper",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11772046",
+   "date": "2026-10-19",
+   "make": "KIA",
+   "model": "SELTOS",
+   "model_year": "2021"
+  },
+  {
+   "id": "11740738",
+   "text": "The truck kept going into limp mode and when taken to the dealership it was found to have metal in the fuel. According to the report from the dealership they stated that this indicated the injection pump had come apart internally and sent metal throughout the system. It has since been repaired at a high cost to myself. The generation of truck made before mine had a recall for the same thing and I feel that they have not fixed the problem or it wouldn't have happened to my truck. Seems like a manufacturing defect. When in limp mode the truck does not operate at the speed limit required for highway driving. There was no indication prior to the failure.",
+   "label": "Fuel/propulsion system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11740738",
+   "date": "2026-05-28",
+   "make": "CHEVROLET",
+   "model": "SILVERADO 2500",
+   "model_year": "2018"
+  },
+  {
+   "id": "11774401",
+   "text": "At 47000 miles the oil cooler cracked, although the technician stated it did not cause the crankshaft: harmonic balancer pulley to be damaged, the mat issue did occur and documentation from other sources state one can cause the other. Replacement cost was substantial for a low mileage vehicle. Documented issues with the oil cooler failing on Jeep Wrangler JL, specifically the 3.6 L engine is easily obtainable. The dealership admitted replacing a lot of them. This is a manufacturer defect that should be resolved.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11774401",
+   "date": "2026-10-29",
+   "make": "JEEP",
+   "model": "WRANGLER",
+   "model_year": "2021"
+  },
+  {
+   "id": "11764122",
+   "text": "IN 2022 the HCU for the anti-lock brake system fails. On 06/06/2022 The HCU unit was replaced at a RAM deanship. By 2024 the system had failed again. Still there is no resolution solution offered by RAM. It is now 09/14/ 2026. The warning has been going on and off since 2024. Now, the warning light is on almost constantly. Our safety is at risk because while this is happening, the ABS system as well as the traction control system are not functioning. Yes, the RAM dealership in Petaluma CA. has verified that this problem exists.",
+   "label": "Service brakes",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11764122",
+   "date": "2026-09-14",
+   "make": "RAM",
+   "model": "3500",
+   "model_year": "2018"
+  },
+  {
+   "id": "11722500",
+   "text": "The vehicle ofter hesitates for 1-2 seconds when accelerating from a stop or a slow roll. This has almost caused an accident on several occasions when trying to get out into traffic.",
+   "label": "Power train",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11722500",
+   "date": "2026-03-06",
+   "make": "TOYOTA",
+   "model": "TUNDRA",
+   "model_year": "2023"
+  },
+  {
+   "id": "11726990",
+   "text": "The contact owns a 2023 Chevrolet Silverado 1500. The contact stated that the engine failed after the vehicle was repaired under NHTSA Campaign Number: 25V274000 (Engine and Engine Cooling). The contact stated that while driving 70 MPH, the vehicle lost motive power. The message \"Hot Oil Shutting Down\" was displayed. The contact coasted to the side of the road, and the vehicle was towed to the dealer. The dealer determined that the engine had failed and needed to be replaced. The vehicle was not yet repaired. The manufacturer was made aware of the failure. The failure mileage was approximately 36,500.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11726990",
+   "date": "2026-03-25",
+   "make": "CHEVROLET",
+   "model": "SILVERADO 1500",
+   "model_year": "2023"
+  },
+  {
+   "id": "11735042",
+   "text": "The contact owns a 2024 Ford Bronco. The contact stated that while the vehicle was idling, a fire originated near the dashboard area without warning. The occupants inside the vehicle first noticed an abnormal smoke odor inside the vehicle. Shortly afterwards, the contact and passenger’s eyes started burning and their throats became irritated. The driver opened and then closed the windows and then safely pulled over. The heated seats were turned off during the failure. The passenger then observed flames coming from the passenger’s side air vent. The contact and passenger exited the vehicle with the engine still running. The windows blew out from the intense heat of the fire. The air bags did not deploy but started melting. The Fire Department arrived on the scene and extinguished the fire. No injuries were reported. A Police report was not filed, but the Police were directing traffic. The vehicle was towed to a collision center. The local dealer was contacted but the vehicle was not diagnosed or repaired. The manufacturer was notified of the failure, and a claim was opened. The manufacturer was contacted and referred the contact to the insurance company for assistance. The failure mileage was approximately 11,685.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11735042",
+   "date": "2026-05-01",
+   "make": "FORD",
+   "model": "BRONCO",
+   "model_year": "2024"
+  },
+  {
+   "id": "11743578",
+   "text": "Front Upper Grille Hood Scoop becomes loose and flys off during highway speeds and can distract a driver to the point of having an accident. Has been replaced once and is loose again held down by duck tape.",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11743578",
+   "date": "2026-06-11",
+   "make": "TOYOTA",
+   "model": "TUNDRA",
+   "model_year": "2018"
+  },
+  {
+   "id": "11761640",
+   "text": "Odometer Fraud. The contact purchased a 2006 Honda Pilot. The contact stated that after an oil change service, it was discovered that there was a mileage discrepancy from a Carfax report. The vehicle was a private sale. At the time of purchase, the mileage was 133,000; however, the Carfax report indicated that the mileage was 227,000.",
+   "label": "Electrical system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11761640",
+   "date": "2026-09-02",
+   "make": "HONDA",
+   "model": "PILOT",
+   "model_year": "2006"
+  },
+  {
+   "id": "11750235",
+   "text": "It is an EV, the 12 volt battery went dead after sitting 3 days. Problem is all other EV's charge the 12 volt when the voltage goes below a certain level, while the Subaru only charges the 12 volt while driving and if parked then it is on a timer and only every 20 days. I have attached a copy of the service manual someone posted. This is unsafe. Only have the car purchased new May 24, 2026. Complaints all over the internet especially on its Toyota twin the BZ as more of those sold.",
+   "label": "Electrical system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11750235",
+   "date": "2026-07-14",
+   "make": "SUBARU",
+   "model": "UNCHARTED",
+   "model_year": "2026"
+  },
+  {
+   "id": "11764151",
+   "text": "The contact reporting a 2021 New Flyer Xcelsior. The contact stated that the CNG fuel tank prop rods located in a compartment on the roof of the transit bus caused damages to the fuel tanks from road vibrations. The contact was concerned that the failure might cause an injury or a fire. The contact stated that the failure was present on sixteen other buses within the fleet, and some of the tanks were sent to be repaired. The cause of the failures were not yet determined. The manufacturer was notified of the failures.",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11764151",
+   "date": "2026-09-14",
+   "make": "NEW FLYER",
+   "model": "XCELSIOR",
+   "model_year": "2021"
+  },
+  {
+   "id": "11760888",
+   "text": "The contact owns a 2013 Ford Explorer. The contact received a recall notification for NHTSA Campaign Number: 24V031000 (Structure); however, the parts to complete the recall repair were not yet available. The contact stated that both windshield exterior A-pillar trims had dry-rotted. The vehicle was taken to a dealer, where it was inspected. The dealer confirmed that parts were unavailable and placed the vehicle on a waiting list. The vehicle was not repaired. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was not notified of the failure. The failure mileage was approximately 130,000. The VIN was unavailable.",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11760888",
+   "date": "2026-08-31",
+   "make": "FORD",
+   "model": "EXPLORER",
+   "model_year": "2013"
+  },
+  {
+   "id": "11750546",
+   "text": "The contact owns a 2013 Ram 1500. The contact stated that while parking the vehicle, the vehicle lost power steering functionality. There was a flashing triangle symbol associated with the power steering fault displayed on the instrument panel. The power steering service message was displayed. The contact associated the failure with NHTSA Action Number: RQ23003 (Steering). The vehicle was taken to the local dealer, who confirmed there was no recall coverage for the power steering failure. The dealer provided an estimate for the repair. The vehicle was not repaired. The manufacturer was contacted, but there was no response. The failure mileage was approximately 34,000.",
+   "label": "Steering",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11750546",
+   "date": "2026-07-15",
+   "make": "RAM",
+   "model": "1500",
+   "model_year": "2013"
+  },
+  {
+   "id": "11731556",
+   "text": "The factory (OEM) roof rails on my 2023 Toyota Sequoia have become loose at the front and are popping up, no longer sitting flush or appearing securely attached to the roof. This issue occurs during normal driving and is visible without removing any trim or components. The front portion of the OEM roof rails appears to lift or separate, creating concern that the rails or associated hardware could detach while the vehicle is in motion. This presents a potential safety hazard due to the risk of parts coming loose at speed and becoming road debris, which could endanger other vehicles. I am aware of other owners reporting similar issues with the factory roof rails on this model, suggesting this may not be an isolated incident. The vehicle has approximately just over 40,000 miles. The dealer has inspected the vehicle and advised that the repair would require significant disassembly and replacement, with an estimated cost of approximately $3,400. Despite the issue involving OEM components and their secure attachment to the vehicle, the repair was denied under warranty due to mileage. Given that this involves factory-installed exterior structural components becoming unsecured, I believe this represents a potential safety-related defect rather than normal wear or damage.",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11731556",
+   "date": "2026-04-16",
+   "make": "TOYOTA",
+   "model": "SEQUOIA HYBRID",
+   "model_year": "2023"
+  },
+  {
+   "id": "11777986",
+   "text": "MULTIPLE REPORTS ACROSS MANY YEARS OF DEFECTIVE FUEL TANKS BUT NO RECALL HAS BEEN ISSUED. THE ISSUE CAN CAUSE INABILITY TO FILL THE VEHICLE WITH FUEL AT A GAS PUMP. MOST RECENT TSB BULLETIN IS 14-005-25. IT CLEARLY STATES MANUFACTURE ISSUE. COST OF FUEL TANK IS $750 AS OF THIS COMPLAINT, NOT INCLUDING LABOR OR ANYTHING ELSE.",
+   "label": "Fuel/propulsion system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11777986",
+   "date": "2026-11-14",
+   "make": "RAM",
+   "model": "1500",
+   "model_year": "2018"
+  },
+  {
+   "id": "11767776",
+   "text": "ABS Module Failure - truck won't go out of park. Replacement module is impossible to find. Truck is inoperable because of this issue.",
+   "label": "Service brakes",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11767776",
+   "date": "2026-09-29",
+   "make": "RAM",
+   "model": "1500",
+   "model_year": "2015"
+  },
+  {
+   "id": "11770891",
+   "text": "The speed limit displayed to the driver is frequently incorrect. I believe this is a problem with all Teslas. Speaking as an aerospace engineer- as a rule it is better to provide no information to the pilot/driver than wrong information. FAA would never tolerate faulty instrumentation in an airplane, and we shouldn’t tolerate it in cars either. When the car is operating in FSD , it uses this wrong speed limit information. And operators driving manually will often rely on the displayed speed limit. Not good.",
+   "label": "Forward collision avoidance",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11770891",
+   "date": "2026-10-13",
+   "make": "TESLA",
+   "model": "MODEL Y",
+   "model_year": "2026"
+  },
+  {
+   "id": "11778255",
+   "text": "The contact owns a 2024 BMW X3. The contact received notification of NHTSA Campaign Number: 26V438000 (Electrical System); however, the part to do the recall repair was not yet available. The local dealer was contacted. The contact stated that the manufacturer has exceeded a reasonable amount of time for the recall repair. The manufacturer was made aware of the issue.",
+   "label": "Electrical system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11778255",
+   "date": "2026-11-16",
+   "make": "BMW",
+   "model": "X3",
+   "model_year": "2024"
+  },
+  {
+   "id": "11759577",
+   "text": "The car stalled on entering secondary roads from my own neighborhood. When it happens, I have pressed the throttle and the car stops moving forward. It takes 5-10 seconds before the engine picks up and the car moves. The first owner found the same thing and now as the second owner, it has done the same thing.",
+   "label": "Fuel/propulsion system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11759577",
+   "date": "2026-08-25",
+   "make": "TOYOTA",
+   "model": "GRAND HIGHLANDER",
+   "model_year": "2024"
+  },
+  {
+   "id": "11730020",
+   "text": "1. March 11th: First Incident was when crossing a railroad crossing in [XXX] ~2:00pm the car suddenly braked and seatbelts tightened very strongly and immediately stopped, Automatic braking was engaged. There was a car Behind me and barely was able to brake and avoid rear ending me. We took it to dealer in Fremont (mb of fremont) a service advisor checked the car and drove it for a while (Joe Defraeitas) they were not able to find any issue and sent us back. asking us to bring it back if it happens again. my speed was between 30-40mph. I don't remember if there was lights flashing warning or not. all I remember it suddenly halted and stopped and I was really scrared. 2. March 17th at a very close time to ~2:00PM at exactly same place this issue happened again, this time I was with my daughter [XXX] ) and same exact thing happened; luckily no cars were behind me at that time again, same as before speed 30-40mph and no warning lights that I remember. this time we took the car to service dealership on March 20th and they asked us to schedule an appoint and we did bring it back on march 26th. The RO# from mboffremont is XXX; again same advisor. they claimed they checked all the software and sensors and nothing wrong with the car. 3. Third incident on Apr 7th at ~12:00 on [XXX] [XXX] by the railroads crossing as well, luckily no cars were behind me and speed was 20-30mph this time is didn't do full stop. We reported it this time to MB dealership in Pleasanton, CA. This was the original dealership where we bought the car. again they claim nothing is wrong with the car. The service manager mentioned that will look inot this carefully, but unfortunately a service advisor called and said nothing is wrong with the car and they were not able to (Service Advisor is [XXX] ). INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+   "label": "Forward collision avoidance",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11730020",
+   "date": "2026-04-08",
+   "make": "MERCEDES-BENZ",
+   "model": "EQE 350 4MATIC",
+   "model_year": "2023"
+  },
+  {
+   "id": "11755335",
+   "text": "I was initially traveling at the posted speed limit of 65 when all of a sudden the engine started shaking profusely, and I lost total power of the vehicle. Therefore, I had to immediately jump onto the shoulder without being rear ended and come to a complete stop while trying to coast safely to a place so I wouldn’t be hit by traffic . My car was then brought to the local Jeep dealership and they had told me that my left camshaft needs to be replaced also the lifters rockers and oil cooler need to be replaced as well. I have not drove my vehicle since it’s been seen by the dealer , I was told that any type of Driving could completely mess up my engine, so it’s been sitting for a couple of months .",
+   "label": "Power train",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11755335",
+   "date": "2026-08-06",
+   "make": "JEEP",
+   "model": "GRAND CHEROKEE",
+   "model_year": "2018"
+  },
+  {
+   "id": "11737306",
+   "text": "The contact owns a 2016 Ford Escape. The contact stated while reversing, the rear view camera display blinked on and off. The vehicle was not diagnosed or repaired by an independent mechanic or dealer. The contact received a recall notification, NHTSA Campaign Number: 25V695000 (Back Over Prevention) however the parts were unavailable. The manufacturer was not made aware of the failure. The failure mileage was unknown.",
+   "label": "Back over prevention",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11737306",
+   "date": "2026-05-12",
+   "make": "FORD",
+   "model": "ESCAPE",
+   "model_year": "2016"
+  },
+  {
+   "id": "11717782",
+   "text": "ICCU Failure . Car stopped in the middle of the highway. I was able to move over thankfully to the side of the rode. Went into turtle mode and then it had to be Towed to my local Hyundai Dealership",
+   "label": "Electrical system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11717782",
+   "date": "2026-02-13",
+   "make": "HYUNDAI",
+   "model": "IONIQ 5",
+   "model_year": "2022"
+  },
+  {
+   "id": "11755695",
+   "text": "After a hard impact car continued to go then when came to a stop the air bags deployed which resulted in injuring my left arm",
+   "label": "Air bags",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11755695",
+   "date": "2026-08-08",
+   "make": "MERCEDES-BENZ",
+   "model": "CLA 250",
+   "model_year": "2018"
+  },
+  {
+   "id": "11778434",
+   "text": "Total Vehicle Paint Delamination Defect On my 2019 Pearl White Nissan Murano",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11778434",
+   "date": "2026-11-16",
+   "make": "NISSAN",
+   "model": "MURANO",
+   "model_year": "2019"
+  },
+  {
+   "id": "11744718",
+   "text": "When I drive at night, the headlights wobble whenever I hit a bump or go over an uneven surface, which I find disruptive. From the drivers perspective, the lighting bounces up and down on the street. The issue was noticeable the first night I drove the vehicle and does not represent a damage or something that can be repaired by service.",
+   "label": "Exterior lighting",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11744718",
+   "date": "2026-06-17",
+   "make": "SUBARU",
+   "model": "UNCHARTED",
+   "model_year": "2026"
+  },
+  {
+   "id": "11766637",
+   "text": "Hi, I have been an owner of 2025 Atlas Cross Sport Premium R line for over 8 months now. Since June 2026 I have 2 incidents of cracked front windshield. All VW manufactured glass for Atlas CS are made paper thin and prone to sudden damage upon small impact my road debris or rocks. I have owned cars in the past and never had this issue before. The quality of the glass does not coincides with fair business standards and it has made to the point of constant wear, so they continue to sell their glass through poor practices.",
+   "label": "Visibility/wiper",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11766637",
+   "date": "2026-09-24",
+   "make": "VOLKSWAGEN",
+   "model": "ATLAS CROSS SPORT",
+   "model_year": "2025"
+  },
+  {
+   "id": "11738178",
+   "text": "The vehicle engine catastrophically failed on the road due a rod bearing failure on cylinder #3. This was verified after getting towed to a dealership during a bottom engine inspection. This model year of this vehicle has an active Safety Recall as published on Honda SB 23-097 which is for rod bearing failures. Honda is stating that even though my vehicle has experienced the exact same failure as what is covered in the safety recall, it is not their fault because the vehicle does not fall in their determined VIN range.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11738178",
+   "date": "2026-05-15",
+   "make": "HONDA",
+   "model": "PILOT",
+   "model_year": "2016"
+  },
+  {
+   "id": "11709383",
+   "text": "The contact owns a 2020 Honda Civic. The contact received notification of NHTSA Campaign Number: 24V064000 (AIR BAGS). The vehicle was taken to the dealer for the recall repairs, and the contact was informed that the part to do the recall repair was not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The manufacturer was not made aware of the issue. The contact had not experienced a failure.",
+   "label": "Air bags",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11709383",
+   "date": "2026-01-07",
+   "make": "HONDA",
+   "model": "CIVIC",
+   "model_year": "2020"
+  },
+  {
+   "id": "11767335",
+   "text": "The contact owns a 2015 Ford Escape. The contact received notification of NHTSA Campaign Number: 25V695000 (Back Over Prevention); however, the part to do the recall repair was not yet available. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The contact stated that while reversing, the rear-view camera displayed an upside-down or blank image. The failure mileage was approximately 89,000.",
+   "label": "Back over prevention",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11767335",
+   "date": "2026-09-28",
+   "make": "FORD",
+   "model": "ESCAPE",
+   "model_year": "2015"
+  },
+  {
+   "id": "11779130",
+   "text": "The contact owns a 2015 Ford Flex. The contact stated that while in reverse(R), the rear-view camera was inoperable. The message \"Contact Dealer\" was displayed. The contact became aware that the VIN was included in NHTSA Campaign Number: 25V695000 (Back Over Prevention); however, the part to do the recall repair was not yet available. The vehicle was taken to the dealer, and the contact was informed that a diagnostic test was needed. The contact declined to pay for the diagnostic test and was advised to wait for the second recall notification letter. The contact stated that the manufacturer had exceeded a reasonable amount of time for the recall repair. The failure mileage was approximately 135,000.",
+   "label": "Back over prevention",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11779130",
+   "date": "2026-11-19",
+   "make": "FORD",
+   "model": "FLEX",
+   "model_year": "2015"
+  },
+  {
+   "id": "11715561",
+   "text": "The contact owns a 2020 Infiniti QX50. The contact received notification of NHTSA Campaign Number: 25V437000 (Engine and Engine Cooling). The local dealer was contacted to schedule an appointment, and it was confirmed that parts were not yet available. The vehicle was not diagnosed or repaired. The manufacturer was called, but the call was disconnected. The contact had not experienced a failure.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11715561",
+   "date": "2026-02-04",
+   "make": "INFINITI",
+   "model": "QX50",
+   "model_year": "2020"
+  },
+  {
+   "id": "11732428",
+   "text": "The contact owns a 2022 Ford F-250. The contact received notification of NHTSA Campaign Number: 25V455000 (Fuel System Gasoline); however, the part to do the recall repair was not yet available. The contact was concerned about driving the vehicle due to the unrepaired recall. The dealer was contacted, and the contact was informed that parts were not yet available for the recall repair. The manufacturer was contacted, and the contact was informed that parts were not yet available. The contact had not experienced a failure.",
+   "label": "Fuel/propulsion system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11732428",
+   "date": "2026-04-20",
+   "make": "FORD",
+   "model": "F-250 SD",
+   "model_year": "2022"
+  },
+  {
+   "id": "11721104",
+   "text": "The airbags did not deploy when the car was in a front and rear end collision on 2/12/26. Injuries occurred. No one has confirmed the problem. The car was taken to a Collison center to be evaluated but am uncertain if that part has been evaluated. There were not symptoms of failure beforehand.",
+   "label": "Air bags",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11721104",
+   "date": "2026-02-28",
+   "make": "FORD",
+   "model": "EDGE",
+   "model_year": "2013"
+  },
+  {
+   "id": "11757037",
+   "text": "The driver back passenger door stopped opening from the inside. Upon further inspection the mechanism inside the door is broken. The plastic housing snapped. This results in a safety risk in case of an emergency. The door can be opened fine from the outside.",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11757037",
+   "date": "2026-08-14",
+   "make": "TOYOTA",
+   "model": "TACOMA",
+   "model_year": "2025"
+  },
+  {
+   "id": "11713625",
+   "text": "The contact owns a 2014 Audi A5. The contact stated that after each rainfall, there was a large amount of water inside the trunk of the vehicle, creating mold inside the trunk. The vehicle was taken to an auto body shop, and holes were discovered in the trunk and were filled. After another rainfall, the vehicle was taken to an Audi dealer, and the dealer stated that the trunk was cleaned, but the failure persisted. The vehicle was repaired; however, the failure persisted. The manufacturer was not notified of the failure. The failure mileage was 151,598.",
+   "label": "Structure",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11713625",
+   "date": "2026-01-27",
+   "make": "AUDI",
+   "model": "A5",
+   "model_year": "2014"
+  },
+  {
+   "id": "11751475",
+   "text": "I am unable to shut the engine off to pump fuel into the vehicle. The purge valve has been replaced, that maf sensor has been cleaned the leak detector pump has been changed. The vehicle will shut off and go into low power mode while driving on Highway, the idling is rough. The check engine light will not go off. The code is reading Po171.",
+   "label": "Fuel/propulsion system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11751475",
+   "date": "2026-07-20",
+   "make": "LEXUS",
+   "model": "IS",
+   "model_year": "2017"
+  },
+  {
+   "id": "11778635",
+   "text": "There is a well spoken about issue with the reduction gear going bad, causing the vehicle to stall wherever it happens. The symptoms include a cicada noise inside the vehicle and a whirring sound outside. Nissan service centers are refusing to take care of said sound or acknowledge it. Some people are able to get it repaired and replaced with a new part number under warranty, while others are not able to get their service centers to take the issues seriously like myself.",
+   "label": "Power train",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11778635",
+   "date": "2026-11-17",
+   "make": "NISSAN",
+   "model": "ARIYA",
+   "model_year": "2023"
+  },
+  {
+   "id": "11711506",
+   "text": "The contact owns a 2019 Jeep Renegade. The contact stated that while driving around a blind corner, when another vehicle started merging into the contact's lane, the contact avoided a crash with the vehicle however crashed into a ditch. The contact stated that the vehicle landed on the passenger's side, and there was a passenger seated in the front passenger's seat. The contact and the front passenger crawled out of the vehicle. The air bags did not deploy. No injuries were sustained. The vehicle was not diagnosed or repaired by an independent mechanic or dealer. The contact later received a recall notification, NHTSA Campaign Number: 24V510000 (Air Bags). The vehicle was taken to the dealer, and the contact was informed that the repair could not be performed. In addition, the contact stated that the vehicle was taken to the dealer about eight times. The contact stated that each time the vehicle was taken to the dealer, the contact was informed that the repair could not be performed without a reason. The contact stated that the vehicle was never inspected. The manufacturer was made aware of the failure but provided no assistance. The failure mileage was approximately 28,000. The VIN was invalid.",
+   "label": "Air bags",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11711506",
+   "date": "2026-01-16",
+   "make": "JEEP",
+   "model": "RENEGADE",
+   "model_year": "2019"
+  },
+  {
+   "id": "11761947",
+   "text": "Three times over the past year minor debris or small rocks have hit the windshield causing major spidering affects that have run all across the windshield. Even when using the windshield repair kits.",
+   "label": "Visibility/wiper",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11761947",
+   "date": "2026-09-03",
+   "make": "KIA",
+   "model": "TELLURIDE",
+   "model_year": "2023"
+  },
+  {
+   "id": "11723742",
+   "text": "A recall notice was issued on November 27, 2024, regarding a faulty hydraulic brake control unit (HBU) in my 2018 Ram 2500. It has now been over a year since the recall was announced, and there is still no remedy available to replace the unit. Currently, both the ABS and Traction Control service lights are illuminated on the dashboard. When I contacted my service department, I was informed that no action can be taken until an official remedy is established. Could you please advise how much longer owners should expect to wait for this issue to be resolved? Given that more than a year has passed since the recall was issued, I would have expected a corrective solution to be available by now. Thank you for your time and assistance.",
+   "label": "Service brakes",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11723742",
+   "date": "2026-03-12",
+   "make": "RAM",
+   "model": "2500",
+   "model_year": "2018"
+  },
+  {
+   "id": "11774032",
+   "text": "The contact owns a 2021 Chevrolet Silverado 1500. The contact stated that while driving the vehicle at highway speeds, the vehicle shut off and lost power. The vehicle failed to accelerate and coasted off the interstate to a safe stop. The contact stated that several warning lights were illuminated on the instrument panel while the vehicle was losing power. The contact stated that two days prior to the failure, the vehicle was taken to an independent mechanic for an oil change, and there was no failure found. The manufacturer was notified of the failure. The vehicle was towed to the dealer where it was diagnosed with engine failure. The contact was informed that the engine needed to be replaced. The failure mileage was 79,000.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11774032",
+   "date": "2026-10-27",
+   "make": "CHEVROLET",
+   "model": "SILVERADO 1500",
+   "model_year": "2021"
+  },
+  {
+   "id": "11714586",
+   "text": "ICCU failed with around 11k miles on 2025 Ioniq 5, around a mile from home Was able to drive back to home with reduced power Currently at dealership for weeks awaiting warranty service, no ETA on replacement part",
+   "label": "Electrical system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11714586",
+   "date": "2026-01-30",
+   "make": "HYUNDAI",
+   "model": "IONIQ 5",
+   "model_year": "2025"
+  },
+  {
+   "id": "11726282",
+   "text": "When sitting in a parking space and when you put the car in reverse, the front sensors pick up whats in front of the car making the beeping sound. If a car is driving by in the rear it does not pickup that car driving by as it is picking up the items in the front of the car. When in reverse, the front sensors should not go off, only the rear sensors should go off. This issue can cause someone to not pay attention to the beeping because they think they are beeping for the front sensors and cause someone to back into someone driving by.",
+   "label": "Back over prevention",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11726282",
+   "date": "2026-03-23",
+   "make": "NISSAN",
+   "model": "PATHFINDER",
+   "model_year": "2025"
+  },
+  {
+   "id": "11736442",
+   "text": "The vehicle is subject to an active safety recall involving the cooling fan module and fuse protection system. According to the recall notice, the cooling fan module may experience premature bearing wear resulting in excessive current draw and potential vehicle fire risk. The vehicle was held at the dealership for several months related to recall and engine repair concerns and has since been returned to me, however the recall remedy remains unresolved/open. The vehicle is available for inspection upon request. The recall specifically states that the defect may lead to a vehicle fire, creating a serious safety risk for vehicle occupants and others nearby. Although the vehicle has been returned to me, the recall remains open with no completed remedy available, leaving ongoing concerns regarding safe operation of the vehicle. An authorized Dodge/Ram dealership confirmed that the vehicle is affected by the active recall involving the cooling fan module and fuse protection issue. The dealership acknowledged the recall and stated that the repair/remedy remains pending. The vehicle has been inspected by an authorized Dodge/Ram dealership and discussed with Stellantis/Dodge customer care regarding the unresolved recall and extended period the vehicle remained at the dealership. Prior to dealership service, there were no specific warning indicators identifying the cooling fan module defect. The issue was identified through the manufacturer’s recall notice and confirmed by the dealership as an active safety recall affecting the vehicle.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11736442",
+   "date": "2026-05-07",
+   "make": "RAM",
+   "model": "PROMASTER",
+   "model_year": "2023"
+  },
+  {
+   "id": "11739860",
+   "text": "Low beam headlights are very dim after installing new bulbs. It appears the reflective capsule is not working properly. My car headlights have not been damaged in the past.",
+   "label": "Exterior lighting",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11739860",
+   "date": "2026-05-25",
+   "make": "ACURA",
+   "model": "RDX",
+   "model_year": "2015"
+  },
+  {
+   "id": "11762018",
+   "text": "Complete brake system, master cylinder, pads, rotors. Only 75000+- miles. Morning start and the brakes are locked up. Had to get towed and the entire system needed to be replaced. So after several days and almost $5,000 I started driving home. After about 5 miles something fell off the front brakes and bounced along underneath but I was close to home so I continued and didn't need to apply the brakes until my driveway and then a terrible grinding sound. Called the dealer (Modern Chevrolet) Winston-Salem NC. Turns out the Einsteins who did the work forgot to tighten the bolts holding the rotor and one fell out and the other one was grinding against the wheel. So another extended stay at the dealership to correct this, a new wheel and correction to the brake components.",
+   "label": "Service brakes",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11762018",
+   "date": "2026-09-03",
+   "make": "CHEVROLET",
+   "model": "SILVERADO 1500",
+   "model_year": "2020"
+  },
+  {
+   "id": "11722494",
+   "text": "3/4/2026 5:10 pm Vehicle (2018 RAV4) was sitting in backed up traffic waiting to exist highway and was hit from behind by a sedan travelling at 65+ mph, pushed into a pickup truck in front, then deflected left into a guardrail. SO, three separate impacts with extensive damage to the entire rear of the car, the front end, and right front quarter. Two occupants in the car, driver and front passenger, no airbags deployed. Driver's head contacted the steerring wheel (back eye, cut lip, swelling on forehead and around eye, headache), and legs and arms of driver and passenger contacted other portions of the interior of the vehicle and experienced severe whiplash, but no broken bones per initial ER xrays and scans. Vehicle towed and is currently available for inspection.",
+   "label": "Air bags",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11722494",
+   "date": "2026-03-06",
+   "make": "TOYOTA",
+   "model": "RAV4",
+   "model_year": "2018"
+  },
+  {
+   "id": "11720273",
+   "text": "Brake pedal was very hard to press down and was almost no response from brakes, brake assist service came on, vacuum pump failure, ot was replaced.",
+   "label": "Service brakes",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11720273",
+   "date": "2026-02-24",
+   "make": "CHEVROLET",
+   "model": "SILVERADO 1500",
+   "model_year": "2014"
+  },
+  {
+   "id": "11755878",
+   "text": "Recall on anti lock brake system been on wait list for over a year and Ram is not even attempting to fix my truck I have called and talk to Jessica with Ram back in October of 2025 was told part would be available in February of 2026 still no part I have no cruise control and my auto start won’t work with the lights on the dash I don’t know what else to do I just want my truck fixed",
+   "label": "Service brakes",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11755878",
+   "date": "2026-08-10",
+   "make": "RAM",
+   "model": "3500",
+   "model_year": "2017"
+  },
+  {
+   "id": "11758596",
+   "text": "The vehicle was being driven under normal highway conditions while towing a boat within the vehicle's rated towing capacity. The driver observed the oil pressure warning light illuminate and continued driving normally for approximately 20-30 minutes, at which point the engine lost power and stalled. The vehicle would not restart. Upon inspection, engine oil and transmission fluid were both found at proper levels with no signs of contamination, and the crankshaft was confirmed to be fully seized (will not rotate by hand). There was no prior knocking noise or warning sign before the oil light illuminated. The safety of the driver was put at risk due to the possibility the bearings could eject from the engine. The engine seizure has been confirmed by Right Honda, 7875 E Frank Lloyd Wright Blvd., Scottsdale, AZ 85254. The vehicle was inspected by them and they produced a diagnostic.",
+   "label": "Engine",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11758596",
+   "date": "2026-08-21",
+   "make": "HONDA",
+   "model": "RIDGELINE",
+   "model_year": "2018"
+  },
+  {
+   "id": "11780262",
+   "text": "Violent shaking at highway speeds which apparently is so common it has a nickname: “Death Wobble.”",
+   "label": "Steering",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11780262",
+   "date": "2026-11-24",
+   "make": "JEEP",
+   "model": "GLADIATOR",
+   "model_year": "2022"
+  },
+  {
+   "id": "11768996",
+   "text": "The contact owns a 2022 Ram 1500. The contact received notification of NHTSA Campaign Number: 23V263000 (Fuel System, Diesel) and the recall repair was performed. However, a year after the recall repair was performed, the fuel pump failed, causing damages to the fuel system. The contact stated that the fuel pump had no issues prior to the recall repair. The vehicle was towed to a dealer. The contact stated that the pump made an abnormal sound while driving 55 MPH, and the vehicle shut off. The manufacturer was notified of the failure. The dealer confirmed the failure; however, parts were not available to repair the vehicle. The dealer agreed to cover the repair under a recall warranty. The failure mileage was 144,000.",
+   "label": "Fuel/propulsion system",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11768996",
+   "date": "2026-10-05",
+   "make": "RAM",
+   "model": "1500",
+   "model_year": "2022"
+  },
+  {
+   "id": "11749584",
+   "text": "The contact owns a 2019 Volvo XC90. The contact stated that while driving at various speeds and or while the vehicle was parked, the A/C unit became inoperable, and the defogger failed to clear the front windshield. The contact stated that the A/C was shifted to the MAX setting to operate as needed to defrost the windshield with an abnormal odor blowing through the vents. The vehicle was taken a dealer where it was diagnosed and determined that the front evaporator core needed to be replaced. The vehicle was repaired. The manufacturer was notified of the failure. The failure mileage was approximately 114,000.",
+   "label": "Visibility/wiper",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11749584",
+   "date": "2026-07-10",
+   "make": "VOLVO",
+   "model": "XC90",
+   "model_year": "2019"
+  },
+  {
+   "id": "11741262",
+   "text": "Low beams are susceptible to moderate shaking/vibrations that are very distracting/dangerous. They create a vertical strobe-like effect for oncoming traffic as they bounce up/down, and for the driver as well as they reflect off signs and other objects. This could be caused by their lack of attachment to the chassis directly or from the high/low beam mechanism that moves the high beam cover out of the way internally.",
+   "label": "Exterior lighting",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11741262",
+   "date": "2026-06-01",
+   "make": "SUBARU",
+   "model": "UNCHARTED",
+   "model_year": "2026"
+  },
+  {
+   "id": "11756542",
+   "text": "I am writing to formally report a potential safety-related defect involving the front windshield of my 2025 Honda Pilot. The windshield has demonstrated what I believe to be an abnormal susceptibility to cracking and chipping under what appear to be normal driving conditions, including ordinary interstate highway travel. The damage has occurred from relatively minor road debris and/or without a significant impact that would reasonably explain the severity or rapid progression of the cracking. I contacted Honda regarding this issue and requested assistance with the windshield repair/replacement as well as further investigation into whether there may be a defect involving the windshield glass, its installation, mounting, or related vehicle components. Honda declined to provide assistance or initiate any further investigation. My concern is not simply that windshield glass can occasionally be damaged by road debris. Rather, I am concerned that the windshield may be unusually susceptible to cracking under conditions that should reasonably be expected during normal operation of the vehicle. A windshield is a critical safety component, and repeated or unusually easy cracking could potentially affect driver visibility and the structural integrity of the windshield. I am also aware of other reported complaints involving windshield cracking on 2025 Honda Pilot vehicles. The existence of similar reports raises additional concern that this may not be an isolated incident and that the issue may warrant further investigation. I respectfully request that Honda: 1. Review the circumstances surrounding this windshield failure; 2. Determine whether similar windshield complaints have been reported for the 2025 Honda Pilot; 3. Investigate whether there may be a defect involving the windshield glass. Because the windshield is an essential safety component, I believe this matter deserves more than a determination that the damage is simply ordinary road debris.",
+   "label": "Visibility/wiper",
+   "url": "https://api.nhtsa.gov/complaints/odinumber?odinumber=11756542",
+   "date": "2026-08-12",
+   "make": "HONDA",
+   "model": "PILOT",
+   "model_year": "2025"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+name: A cookbook gives a wrong answer
+description: A recipe prints something other than its page shows, or the model's answer is wrong.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public, and so is everything you paste here. Leave out personal and confidential data.
+  - type: dropdown
+    id: cookbook
+    attributes:
+      label: Which cookbook?
+      options:
+        - classify-safety-complaints
+        - classify-voice-commands
+        - classify-research-papers
+        - classify-forum-questions
+        - extract-accident-reports
+        - extract-recall-notices
+        - extract-warning-letters
+        - extract-complaint-details
+        - extract-pdfs-and-scans
+        - tools-voice-commands
+        - tools-recall-lookup
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: The request you sent
+      description: The JSON body, or the code that sent it.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: reply
+    attributes:
+      label: The reply you got
+      description: The whole reply if you can. The `x-request-id` header of the reply helps us find it.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: false

@@ -1,0 +1,672 @@
+{
+ "slug": "extract-warning-letters",
+ "source": "fda_warning_letters",
+ "kind": "FDA warning letter",
+ "fields": [
+  {
+   "name": "recipient_company",
+   "type": "string",
+   "description": "Name of the company the letter is addressed to"
+  },
+  {
+   "name": "issuing_office",
+   "type": "string",
+   "description": "FDA office or center that issued the letter"
+  },
+  {
+   "name": "letter_date",
+   "type": "string",
+   "description": "Date the letter was issued, YYYY-MM-DD"
+  },
+  {
+   "name": "fei_number",
+   "type": "string",
+   "description": "FDA Establishment Identifier (FEI number) of the facility"
+  }
+ ],
+ "measured": "2026-12-02T20:44:28Z",
+ "reworded": {
+  "field": "recipient_company",
+  "description": "Name of the company or website the letter is addressed to",
+  "fields": [
+   "recipient_company",
+   "issuing_office",
+   "letter_date",
+   "fei_number"
+  ],
+  "right": 9,
+  "documents": 22,
+  "said": [
+   "Center for Tobacco Products",
+   "Global Tobacco, LLC",
+   "Texinkart Inc.",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "UPROAR WELLNESS LLC",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "DPAL-WL Response, Office of Compliance and Enforcement",
+   "Unetixs Vascular, Inc.",
+   "Wild Arabic Herbs",
+   "Center for Tobacco Products",
+   "4U Health",
+   "Ascio Technologies, Inc",
+   "Natuzem",
+   "DPAL-WL Response, Office of Compliance and Enforcement",
+   "NoWonder, Inc.",
+   "SSS AUSTAR LLC",
+   "Herbal Dermals LLC FZ dba Gotucream"
+  ]
+ },
+ "addressee": {
+  "letters": 22,
+  "about_a_website": 12,
+  "model_right": 9,
+  "model_right_where_a_company_is_named": 9,
+  "company_named": 10,
+  "model_right_on_website_letters": 0,
+  "with_the_rule_right": 21,
+  "model_said_on_website_letters": [
+   "Ascio Technologies, Inc",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Center for Tobacco Products",
+   "Nicotinos World Distribution AB",
+   "Spaceship, Inc.",
+   "Waterbeds 'n' Stuff, Inc."
+  ]
+ },
+ "documents": 22,
+ "of_the_source": 125,
+ "what": "the cookbook's request (the same fields for every document) on every document of the source whose own field list in the test set has all of them",
+ "documents_all_right": 8,
+ "fields_right": 73,
+ "fields_asked": 88,
+ "stated_right": 52,
+ "stated": 66,
+ "absent_left_null": 21,
+ "absent": 22,
+ "by_field": {
+  "recipient_company": {
+   "right": 9,
+   "n": 22,
+   "stated_in": 22
+  },
+  "issuing_office": {
+   "right": 21,
+   "n": 22,
+   "stated_in": 22
+  },
+  "letter_date": {
+   "right": 22,
+   "n": 22,
+   "stated_in": 22
+  },
+  "fei_number": {
+   "right": 21,
+   "n": 22,
+   "stated_in": 0
+  }
+ },
+ "seconds": 12.0,
+ "answers": [
+  {
+   "id": "fdawl-725802",
+   "gold": {
+    "recipient_company": "matesbrand.com",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-03-20",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Center for Tobacco Products",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-03-20",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1504,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-725103",
+   "gold": {
+    "recipient_company": "Global Tobacco, LLC",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-03-31",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Global Tobacco, LLC",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-03-31",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1523,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-729046",
+   "gold": {
+    "recipient_company": "Texinkart Inc.",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-06-17",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Texinkart Inc.",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-06-17",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1216,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-730109",
+   "gold": {
+    "recipient_company": "vapetrinity.com",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-19",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Center for Tobacco Products",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-19",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1747,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-733423",
+   "gold": {
+    "recipient_company": "eliquidflavourconcentrates.co.uk",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-07-02",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Center for Tobacco Products",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-07-02",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1352,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-730150",
+   "gold": {
+    "recipient_company": "UPROAR WELLNESS LLC",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-22",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "UPROAR WELLNESS LLC",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-22",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1374,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-729435",
+   "gold": {
+    "recipient_company": "waterbedsnstuff.com",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-08",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Waterbeds 'n' Stuff, Inc.",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-08",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1713,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-733425",
+   "gold": {
+    "recipient_company": "snusblast.co.uk",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-07-02",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Center for Tobacco Products",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-07-02",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1365,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-729060",
+   "gold": {
+    "recipient_company": "swisschlz.com",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-01",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Center for Tobacco Products",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-01",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1597,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-730110",
+   "gold": {
+    "recipient_company": "vapenovaco.com",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-19",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Spaceship, Inc.",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-19",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1731,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-730125",
+   "gold": {
+    "recipient_company": "npouches.com",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-19",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Center for Tobacco Products",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-19",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1727,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-722621",
+   "gold": {
+    "recipient_company": "gotpouches.com",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-01-30",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Nicotinos World Distribution AB",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-01-30",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1609,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-724245",
+   "gold": {
+    "recipient_company": "Unetixs Vascular, Inc.",
+    "issuing_office": "Center for Devices and Radiological Health",
+    "letter_date": "2026-04-15",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Unetixs Vascular, Inc.",
+    "issuing_office": "Center for Devices and Radiological Health",
+    "letter_date": "2026-04-15",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1518,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-729192",
+   "gold": {
+    "recipient_company": "Wild Arabic Herbs",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-06-17",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Wild Arabic Herbs",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-06-17",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1097,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-729728",
+   "gold": {
+    "recipient_company": "vape4sale.com",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-15",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Center for Tobacco Products",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-05-15",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1427,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-720527",
+   "gold": {
+    "recipient_company": "4U Health",
+    "issuing_office": "Center for Biologics Evaluation and Research",
+    "letter_date": "2026-03-17",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "4U Health",
+    "issuing_office": "CBER",
+    "letter_date": "2026-03-17",
+    "fei_number": "26-720527"
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": false,
+    "letter_date": true,
+    "fei_number": false
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1381,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-723611",
+   "gold": {
+    "recipient_company": "swedishproducts.online",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-02-13",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Ascio Technologies, Inc",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-02-13",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1598,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-737558",
+   "gold": {
+    "recipient_company": "Natuzem",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-10-26",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Natuzem",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-10-26",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1462,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-734448",
+   "gold": {
+    "recipient_company": "mkpodplug.co.uk",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-07-17",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Center for Tobacco Products",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-07-17",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1347,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-727784",
+   "gold": {
+    "recipient_company": "sanotize",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-04-17",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "NoWonder, Inc.",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-04-17",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": false,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": false,
+   "error": null,
+   "tokens": 1270,
+   "addressee_with_rule_right": false
+  },
+  {
+   "id": "fdawl-724502",
+   "gold": {
+    "recipient_company": "SSS AUSTAR LLC",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-03-05",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "SSS AUSTAR LLC",
+    "issuing_office": "Center for Tobacco Products",
+    "letter_date": "2026-03-05",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1520,
+   "addressee_with_rule_right": true
+  },
+  {
+   "id": "fdawl-729043",
+   "gold": {
+    "recipient_company": "Herbal Dermals LLC FZ dba Gotucream",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-06-17",
+    "fei_number": null
+   },
+   "record": {
+    "recipient_company": "Herbal Dermals LLC FZ dba Gotucream",
+    "issuing_office": "Center for Drug Evaluation and Research",
+    "letter_date": "2026-06-17",
+    "fei_number": null
+   },
+   "right": {
+    "recipient_company": true,
+    "issuing_office": true,
+    "letter_date": true,
+    "fei_number": true
+   },
+   "all_right": true,
+   "error": null,
+   "tokens": 1051,
+   "addressee_with_rule_right": true
+  }
+ ]
+}

@@ -1,0 +1,2729 @@
+{
+ "slug": "tools-recall-lookup",
+ "measured": "2026-12-02T21:46:09Z",
+ "seconds": 65.4,
+ "customers": 29,
+ "runs": 2,
+ "conversations": 58,
+ "on_record": 28,
+ "records_per_vehicle": [
+  0,
+  1,
+  1,
+  2,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  5,
+  6,
+  7,
+  7,
+  8,
+  8,
+  10,
+  10,
+  10,
+  11,
+  11,
+  11,
+  11,
+  13,
+  13,
+  14,
+  15,
+  18,
+  23
+ ],
+ "ways": {
+  "asked_for": {
+   "agrees": 56,
+   "agrees_by_run": [
+    28,
+    28
+   ],
+   "exact": 56,
+   "exact_by_run": [
+    28,
+    28
+   ],
+   "agrees_ten_or_more": [
+    26,
+    26
+   ],
+   "agrees_under_ten": [
+    30,
+    32
+   ],
+   "answers": [
+    {
+     "id": "nhtsa-11720810",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Flex",
+      "model_year": 2019
+     },
+     "named": [
+      "25V695000",
+      "25V732000"
+     ],
+     "on_record": [
+      "25V695000",
+      "25V732000"
+     ],
+     "answer": "Yes. The 2019 Ford Flex is affected by NHTSA recalls 25V695000 (back over prevention) and 25V732000 (structure). For 25V695000, the remedy is that dealers will inspect and replace the rearview camera as necessary, free of charge. For 25V732000, the remedy is that dealers will repair or replace the B-pillar trim as necessary, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Flex",
+       "model_year": 2019,
+       "campaigns": [
+        "25V695000",
+        "25V732000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11743210",
+     "run": 1,
+     "vehicle": {
+      "make": "Nissan",
+      "model": "Leaf",
+      "model_year": 2022
+     },
+     "named": [
+      "25V655000"
+     ],
+     "on_record": [
+      "25V655000"
+     ],
+     "answer": "Yes, the recall is on record for the 2022 Nissan Leaf (campaign 25V655000, Electrical system). The remedy is that owners are advised not to use Level 3 quick charging until the remedy is completed, and dealers will update the battery software free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Nissan",
+       "model": "Leaf",
+       "model_year": 2022,
+       "campaigns": [
+        "25V655000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11756512",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2017
+     },
+     "named": [
+      "26V237000"
+     ],
+     "on_record": [
+      "26V237000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy for this recall is that dealers will update the powertrain control module software, free of charge. Owners may contact Ford customer service at 1-866-436-7332.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "F-150",
+       "model_year": 2017,
+       "campaigns": [
+        "26V237000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11763715",
+     "run": 1,
+     "vehicle": {
+      "make": "Nissan",
+      "model": "Ariya",
+      "model_year": 2023
+     },
+     "named": [
+      "23V657000"
+     ],
+     "on_record": [
+      "23V657000"
+     ],
+     "answer": "Yes, the recall is on record for the 2023 Nissan Ariya under NHTSA Campaign 23V657000 (Electrical system). The remedy is for Nissan dealers to reprogram the inverter software free of charge. Owners were notified by mail, and can contact Nissan's customer service for more information.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Nissan",
+       "model": "Ariya",
+       "model_year": 2023,
+       "campaigns": [
+        "23V657000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11764185",
+     "run": 1,
+     "vehicle": {
+      "make": "Honda",
+      "model": "CR-V",
+      "model_year": 2010
+     },
+     "named": [
+      "23V228000"
+     ],
+     "on_record": [
+      "23V228000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will inspect and install a support brace or repair the rear frame, as necessary, free of charge. Depending on the extent of any corrosion damage, Honda may offer to repurchase the vehicle. Owners may contact Honda customer service at 1-888-234-2138.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Honda",
+       "model": "CR-V",
+       "model_year": 2010,
+       "campaigns": [
+        "23V228000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11768479",
+     "run": 1,
+     "vehicle": {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "model_year": 2022
+     },
+     "named": [
+      "23V013000"
+     ],
+     "on_record": [
+      "23V013000"
+     ],
+     "answer": "Yes. The vehicle is covered by NHTSA campaign 23V013000 (Fuel system, gasoline). The remedy is that dealers will replace the fuel pump module free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Chevrolet",
+       "model": "Equinox",
+       "model_year": 2022,
+       "campaigns": [
+        "23V013000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11744994",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Explorer",
+      "model_year": 2018
+     },
+     "named": [
+      "24V031000"
+     ],
+     "on_record": [
+      "24V031000"
+     ],
+     "answer": "Yes, the recall is on record for the 2018 Ford Explorer. The remedy is that dealers will inspect and replace the A-pillar trim as necessary, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Explorer",
+       "model_year": 2018,
+       "campaigns": [
+        "24V031000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11718427",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2023
+     },
+     "named": [
+      "25V512000"
+     ],
+     "on_record": [
+      "25V512000"
+     ],
+     "answer": "Yes, the recall (NHTSA Campaign 25V512000) is on record for the 2023 Ford F-150. The remedy is that dealers will replace the left and right rear axle shaft assemblies free of charge. The recall is a phased recall, with Ford owners receiving letters beginning in August 2025 through Winter 2025, and owners may contact Ford customer service at 1-866-436-7332 for more information.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "F-150",
+       "model_year": 2023,
+       "campaigns": [
+        "25V512000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11719092",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Wrangler 4XE",
+      "model_year": 2024
+     },
+     "named": [
+      "25V766000"
+     ],
+     "on_record": [
+      "25V766000"
+     ],
+     "answer": "NHTSA does not have a recall on record for a 2024 Jeep Wrangler under campaign 25V766000.",
+     "agrees": false,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Wrangler",
+       "model_year": 2024,
+       "campaigns": [
+        "25V766000"
+       ]
+      }
+     ],
+     "exact": false
+    },
+    {
+     "id": "nhtsa-11709166",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "model_year": 2022
+     },
+     "named": [
+      "25V741000"
+     ],
+     "on_record": [
+      "25V741000"
+     ],
+     "answer": "Yes, the recall is on record for the 2022 Jeep Grand Cherokee under NHTSA Campaign 25V741000 (Electrical system). The remedy is that owners should park the vehicle outside and away from structures, not charge it until the remedy is completed, and have the high voltage battery software and battery replaced free of charge. Some owner notification letters were mailed beginning December 17, 2025, and the remaining letters will be mailed at a later date. Owners may contact Chrysler customer service at 800-853-1403. The vehicle's VINs will be searchable on NHTSA.gov starting November 6, 2025.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Grand Cherokee",
+       "model_year": 2022,
+       "campaigns": [
+        "25V741000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11751856",
+     "run": 1,
+     "vehicle": {
+      "make": "Yamaha",
+      "model": "XMAX",
+      "model_year": 2021
+     },
+     "named": [
+      "25V778000"
+     ],
+     "on_record": [
+      "25V778000"
+     ],
+     "answer": "The recall is on record for the 2021 Yamaha XMAX 300 under NHTSA Campaign 25V778000 (Engine and engine cooling). The remedy is that owners should not ride the motorcycle until the remedy is completed, and dealers will install a new camshaft plate kit free of charge. Owner notification letters are expected to be mailed in November 2025, and owners can contact Yamaha's customer service at 1-800-962-7926.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Yamaha",
+       "model": "XMAX 300",
+       "model_year": 2021,
+       "campaigns": [
+        "25V778000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11759127",
+     "run": 1,
+     "vehicle": {
+      "make": "Ram",
+      "model": "2500",
+      "model_year": 2018
+     },
+     "named": [
+      "24V896000"
+     ],
+     "on_record": [
+      "24V896000"
+     ],
+     "answer": "Yes, the recall is on NHTSA's record for the 2018 Ram 2500. The remedy is to have the hydraulic control unit replaced (or the HCU motor replaced) at no cost.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ram",
+       "model": "2500",
+       "model_year": 2018,
+       "campaigns": [
+        "24V896000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11776171",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2018
+     },
+     "named": [
+      "26V344000",
+      "26V368000",
+      "26V402000"
+     ],
+     "on_record": [
+      "26V344000",
+      "26V368000",
+      "26V402000"
+     ],
+     "answer": "Yes, the recall is on record for the 2018 Ford Expedition. The remedies are: 26V344000 (Seat belts) – dealers will inspect and replace seat belt retractors as necessary, free of charge; 26V368000 (Structure) – dealers will inspect and replace center consoles as necessary, free of charge; 26V402000 (Power train) – dealers will update the powertrain control module software and inspect/replace damaged transmission components as necessary, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Expedition",
+       "model_year": 2018,
+       "campaigns": [
+        "26V344000",
+        "26V368000",
+        "26V402000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11721691",
+     "run": 1,
+     "vehicle": {
+      "make": "Kia",
+      "model": "Soul",
+      "model_year": 2015
+     },
+     "named": [
+      "19V120000"
+     ],
+     "on_record": [
+      "19V120000"
+     ],
+     "answer": "Yes, the recall is on record for the 2015 Kia Soul under NHTSA campaign 19V120000. The remedy is that Kia will notify owners, and dealers will upgrade the Catalytic Overheating Protection Engine Control Unit logic to prevent overheating of the catalytic converter. In addition, the catalytic converter will also be replaced if it has been damaged. Depending on the extent of any damage, the engine may also be replaced, free of charge. The recall began on April 17, 2019. Owners can contact Kia customer service at 1-800-333-4542.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Kia",
+       "model": "Soul",
+       "model_year": 2015,
+       "campaigns": [
+        "19V120000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11737767",
+     "run": 1,
+     "vehicle": {
+      "make": "Honda",
+      "model": "Pilot",
+      "model_year": 2021
+     },
+     "named": [
+      "20V439000"
+     ],
+     "on_record": [
+      "20V439000"
+     ],
+     "answer": "The recall is on record for the 2021 Honda Pilot. The remedy is that Honda will notify owners and dealers will reprogram the instrument panel control module software free of charge. Owners may contact Honda customer service at 1-888-234-2138.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Honda",
+       "model": "Pilot",
+       "model_year": 2021,
+       "campaigns": [
+        "20V439000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11713642",
+     "run": 1,
+     "vehicle": {
+      "make": "Ram",
+      "model": "2500",
+      "model_year": 2018
+     },
+     "named": [
+      "24V896000"
+     ],
+     "on_record": [
+      "24V896000"
+     ],
+     "answer": "Yes, the recall is on record for the 2018 Ram 2500. The remedy is that dealers will replace the brake HCU, or replace the HCU motor, free of charge. Owners were notified by mail beginning January 9, 2025, and may contact FCA customer service at 1-800-853-1403.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ram",
+       "model": "2500",
+       "model_year": 2018,
+       "campaigns": [
+        "24V896000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11753556",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2019
+     },
+     "named": [
+      "26V344000"
+     ],
+     "on_record": [
+      "26V344000"
+     ],
+     "answer": "Yes, the recall is on record for the 2019 Ford Expedition under NHTSA Campaign 26V344000 (Seat Belts). The remedy is for dealers to inspect and replace the seat belt retractors as necessary, free of charge. Owners should receive notification letters and contact Ford customer service for further details.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Expedition",
+       "model_year": 2019,
+       "campaigns": [
+        "26V344000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11760251",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2015
+     },
+     "named": [
+      "16V529000"
+     ],
+     "on_record": [
+      "16V529000"
+     ],
+     "answer": "The recall is on record for the 2015 Jeep Cherokee under NHTSA Campaign 16V529000 (Power train). The remedy is that Chrysler will notify owners, dealers will reprogram the Powertrain Control Module and the Transmission Control Module, and if necessary replace the transaxle range sensor wire harness. The recall began on November 7, 2016. Owners can contact Chrysler customer service at 1-800-853-1403.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Cherokee",
+       "model_year": 2015,
+       "campaigns": [
+        "16V529000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11727409",
+     "run": 1,
+     "vehicle": {
+      "make": "Toyota",
+      "model": "Sienna Hybrid",
+      "model_year": 2025
+     },
+     "named": [
+      "25V668000"
+     ],
+     "on_record": [
+      "25V668000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will replace the second-row seat rails free of charge. Owner letters were mailed on May 15, 2026. Toyota's customer service numbers are 1-800-331-4331.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Toyota",
+       "model": "Sienna Hybrid",
+       "model_year": 2025,
+       "campaigns": [
+        "25V668000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11758185",
+     "run": 1,
+     "vehicle": {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "model_year": 2023
+     },
+     "named": [
+      "26V212000"
+     ],
+     "on_record": [
+      "26V212000"
+     ],
+     "answer": "Yes. The vehicle is on record for NHTSA Campaign 26V212000 (Back Over Prevention). The remedy is that dealers will inspect and, if necessary, replace the rearview camera, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Chevrolet",
+       "model": "Malibu",
+       "model_year": 2023,
+       "campaigns": [
+        "26V212000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11776307",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Escape",
+      "model_year": 2016
+     },
+     "named": [
+      "25V695000"
+     ],
+     "on_record": [
+      "25V695000"
+     ],
+     "answer": "Yes, the recall is on record for the 2016 Ford Escape. The remedy is that dealers will inspect and replace the rearview camera as necessary, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Escape",
+       "model_year": 2016,
+       "campaigns": [
+        "25V695000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11721793",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2014
+     },
+     "named": [
+      "24V444000"
+     ],
+     "on_record": [
+      "24V444000"
+     ],
+     "answer": "Yes, the recall is on record for this vehicle. The remedy is that dealers will update the powertrain control module software free of charge. Owner notification letters were mailed July 1, 2024. Owners may contact Ford customer service at 1-866-436-7332.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "F-150",
+       "model_year": 2014,
+       "campaigns": [
+        "24V444000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11727877",
+     "run": 1,
+     "vehicle": {
+      "make": "Dodge",
+      "model": "Dart",
+      "model_year": 2013
+     },
+     "named": [
+      "15V800000",
+      "25V674000"
+     ],
+     "on_record": [
+      "25V674000"
+     ],
+     "answer": "The recall you're referring to is on record for the 2013 Dodge Dart. The remedy for NHTSA Campaign 25V674000 (Power Train) is that the shifter cable assembly and a cap will be replaced free of charge at a dealer, with interim notification letters explaining the safety risk. The vehicle is not on record for the recall 15V800000 (Service Brakes, Hydraulic) you mentioned.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Dodge",
+       "model": "Dart",
+       "model_year": 2013,
+       "campaigns": [
+        "15V800000",
+        "25V674000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11728374",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2022
+     },
+     "named": [
+      "25V455000"
+     ],
+     "on_record": [
+      "25V455000"
+     ],
+     "answer": "Yes, the recall (NHTSA Campaign 25V455000) is on record for the 2022 Ford F-150. The remedy is that dealers will replace the low pressure fuel pump on super duty vehicles and update the powertrain control module (PCM) software on all other affected vehicles, free of charge. Owner notification letters were mailed on July 27, 2026. Owners may contact Ford customer service at 1-866-436-7332.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "F-150",
+       "model_year": 2022,
+       "campaigns": [
+        "25V455000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11757023",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2019
+     },
+     "named": [
+      "24V099000"
+     ],
+     "on_record": [
+      "24V099000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will replace the seat belt retractors, as necessary, and if an HVAC drain tube elbow is missing, an additional one will be installed. Repairs will be performed free of charge. Owners were notified by mail on July 8, 2024, and can contact Ford customer service at 1-866-436-7332 or call Ford's number for this recall at 24S06.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Expedition",
+       "model_year": 2019,
+       "campaigns": [
+        "24V099000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11736261",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2018
+     },
+     "named": [
+      "25V011000"
+     ],
+     "on_record": [
+      "25V011000"
+     ],
+     "answer": "Yes, the recall (NHTSA Campaign 25V011000) is on record for the 2018 Jeep Cherokee. The remedy is to have the drivetrain control module and PTU software updated and the PTU replaced, free of charge, with owner notification letters mailed starting February 19, 2026.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Cherokee",
+       "model_year": 2018,
+       "campaigns": [
+        "25V011000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11729012",
+     "run": 1,
+     "vehicle": {
+      "make": "Dodge",
+      "model": "Ram 1500",
+      "model_year": 2012
+     },
+     "named": [
+      "23V265000"
+     ],
+     "on_record": [],
+     "answer": "The recall 23V265000 is not on NHTSA's record for a 2012 Dodge Ram 1500.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Dodge",
+       "model": "Ram 1500",
+       "model_year": 2012,
+       "campaigns": [
+        "23V265000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11709065",
+     "run": 1,
+     "vehicle": {
+      "make": "Ram",
+      "model": "Promaster",
+      "model_year": 2021
+     },
+     "named": [
+      "25V552000",
+      "25V720000"
+     ],
+     "on_record": [
+      "25V552000",
+      "25V720000"
+     ],
+     "answer": "Yes, the recall is on record for the 2021 Ram Promaster 3500. The vehicle is affected by NHTSA Campaign 25V552000 (Back Over Prevention) and 25V720000 (Engine and Engine Cooling). The remedies are: for 25V552000, dealers will replace the rearview camera free of charge, with interim notification letters sent starting September 30, 2025 and a final remedy expected in July 2026; for 25V720000, dealers will replace the cooling fan module and fuse, with addenda to the manual and power distribution center label provided by July 2026, and owner notification letters mailed by July 2026.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ram",
+       "model": "Promaster 3500",
+       "model_year": 2021,
+       "campaigns": [
+        "25V552000",
+        "25V720000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11742462",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2019
+     },
+     "named": [
+      "26V290000"
+     ],
+     "on_record": [
+      "26V290000"
+     ],
+     "answer": "Yes, there is an active NHTSA recall on record for your 2019 Jeep Cherokee Limited. The recall (Campaign 26V290000 / Recall 40D) addresses the Power Transfer Unit (PTU) and includes a remedy: dealers will update the Drivetrain Control Drivetrain Control Module, PTU, and Electronic Park Brake software, and replace the PTU, as necessary, free of charge. Owners may contact FCA customer service at 1-800-853-1403 for further assistance.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Cherokee",
+       "model_year": 2019,
+       "campaigns": [
+        "26V290000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11720810",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Flex",
+      "model_year": 2019
+     },
+     "named": [
+      "25V695000",
+      "25V732000"
+     ],
+     "on_record": [
+      "25V695000",
+      "25V732000"
+     ],
+     "answer": "Yes. The 2019 Ford Flex is affected by NHTSA recalls 25V695000 (back over prevention) and 25V732000 (structure). For 25V695000, the remedy is that dealers will inspect and replace the rearview camera as necessary, free of charge. For 25V732000, the remedy is that dealers will repair or replace the B-pillar trim as necessary, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Flex",
+       "model_year": 2019,
+       "campaigns": [
+        "25V695000",
+        "25V732000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11743210",
+     "run": 2,
+     "vehicle": {
+      "make": "Nissan",
+      "model": "Leaf",
+      "model_year": 2022
+     },
+     "named": [
+      "25V655000"
+     ],
+     "on_record": [
+      "25V655000"
+     ],
+     "answer": "Yes, the recall is on record for the 2022 Nissan Leaf (campaign 25V655000, Electrical system). The remedy is that owners are advised not to use Level 3 quick charging until the remedy is completed, and dealers will update the battery software free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Nissan",
+       "model": "Leaf",
+       "model_year": 2022,
+       "campaigns": [
+        "25V655000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11756512",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2017
+     },
+     "named": [
+      "26V237000"
+     ],
+     "on_record": [
+      "26V237000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy for this recall is that dealers will update the powertrain control module software, free of charge. Owners may contact Ford customer service at 1-866-436-7332.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "F-150",
+       "model_year": 2017,
+       "campaigns": [
+        "26V237000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11763715",
+     "run": 2,
+     "vehicle": {
+      "make": "Nissan",
+      "model": "Ariya",
+      "model_year": 2023
+     },
+     "named": [
+      "23V657000"
+     ],
+     "on_record": [
+      "23V657000"
+     ],
+     "answer": "Yes, the recall is on record for the 2023 Nissan Ariya under NHTSA Campaign 23V657000 (Electrical system). The remedy is for Nissan dealers to reprogram the inverter software free of charge. Owners were notified by mail, and can contact Nissan's customer service for more information.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Nissan",
+       "model": "Ariya",
+       "model_year": 2023,
+       "campaigns": [
+        "23V657000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11764185",
+     "run": 2,
+     "vehicle": {
+      "make": "Honda",
+      "model": "CR-V",
+      "model_year": 2010
+     },
+     "named": [
+      "23V228000"
+     ],
+     "on_record": [
+      "23V228000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will inspect and install a support brace or repair the rear frame, as necessary, free of charge. Depending on the extent of any corrosion damage, Honda may offer to repurchase the vehicle. Owners may contact Honda customer service at 1-888-234-2138.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Honda",
+       "model": "CR-V",
+       "model_year": 2010,
+       "campaigns": [
+        "23V228000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11768479",
+     "run": 2,
+     "vehicle": {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "model_year": 2022
+     },
+     "named": [
+      "23V013000"
+     ],
+     "on_record": [
+      "23V013000"
+     ],
+     "answer": "Yes. The vehicle is covered by NHTSA campaign 23V013000 (Fuel system, gasoline). The remedy is that dealers will replace the fuel pump module free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Chevrolet",
+       "model": "Equinox",
+       "model_year": 2022,
+       "campaigns": [
+        "23V013000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11744994",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Explorer",
+      "model_year": 2018
+     },
+     "named": [
+      "24V031000"
+     ],
+     "on_record": [
+      "24V031000"
+     ],
+     "answer": "Yes, the recall is on record for the 2018 Ford Explorer. The remedy is that dealers will inspect and replace the A-pillar trim as necessary, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Explorer",
+       "model_year": 2018,
+       "campaigns": [
+        "24V031000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11718427",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2023
+     },
+     "named": [
+      "25V512000"
+     ],
+     "on_record": [
+      "25V512000"
+     ],
+     "answer": "Yes, the recall (NHTSA Campaign 25V512000) is on record for the 2023 Ford F-150. The remedy is that dealers will replace the left and right rear axle shaft assemblies free of charge. The recall is a phased recall, with Ford owners receiving letters beginning in August 2025 through Winter 2025, and owners may contact Ford customer service at 1-866-436-7332 for more information.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "F-150",
+       "model_year": 2023,
+       "campaigns": [
+        "25V512000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11719092",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Wrangler 4XE",
+      "model_year": 2024
+     },
+     "named": [
+      "25V766000"
+     ],
+     "on_record": [
+      "25V766000"
+     ],
+     "answer": "NHTSA does not have a recall on record for a 2024 Jeep Wrangler under campaign 25V766000.",
+     "agrees": false,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Wrangler",
+       "model_year": 2024,
+       "campaigns": [
+        "25V766000"
+       ]
+      }
+     ],
+     "exact": false
+    },
+    {
+     "id": "nhtsa-11709166",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "model_year": 2022
+     },
+     "named": [
+      "25V741000"
+     ],
+     "on_record": [
+      "25V741000"
+     ],
+     "answer": "Yes, the recall is on record for the 2022 Jeep Grand Cherokee under NHTSA Campaign 25V741000 (Electrical system). The remedy is that owners should park the vehicle outside and away from structures, not charge it until the remedy is completed, and have the high voltage battery software and battery replaced free of charge. Some owner notification letters were mailed beginning December 17, 2025, and the remaining letters will be mailed at a later date. Owners may contact Chrysler customer service at 800-853-1403. The vehicle's VINs will be searchable on NHTSA.gov starting November 6, 2025.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Grand Cherokee",
+       "model_year": 2022,
+       "campaigns": [
+        "25V741000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11751856",
+     "run": 2,
+     "vehicle": {
+      "make": "Yamaha",
+      "model": "XMAX",
+      "model_year": 2021
+     },
+     "named": [
+      "25V778000"
+     ],
+     "on_record": [
+      "25V778000"
+     ],
+     "answer": "The recall is on record for the 2021 Yamaha XMAX 300 under NHTSA Campaign 25V778000 (Engine and engine cooling). The remedy is that owners should not ride the motorcycle until the remedy is completed, and dealers will install a new camshaft plate kit free of charge. Owner notification letters are expected to be mailed in November 2025, and owners can contact Yamaha's customer service at 1-800-962-7926.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Yamaha",
+       "model": "XMAX 300",
+       "model_year": 2021,
+       "campaigns": [
+        "25V778000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11759127",
+     "run": 2,
+     "vehicle": {
+      "make": "Ram",
+      "model": "2500",
+      "model_year": 2018
+     },
+     "named": [
+      "24V896000"
+     ],
+     "on_record": [
+      "24V896000"
+     ],
+     "answer": "Yes, the recall is on NHTSA's record for the 2018 Ram 2500. The remedy is to have the hydraulic control unit replaced (or the HCU motor replaced) at no cost.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ram",
+       "model": "2500",
+       "model_year": 2018,
+       "campaigns": [
+        "24V896000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11776171",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2018
+     },
+     "named": [
+      "26V344000",
+      "26V368000",
+      "26V402000"
+     ],
+     "on_record": [
+      "26V344000",
+      "26V368000",
+      "26V402000"
+     ],
+     "answer": "Yes, the recall is on record for the 2018 Ford Expedition. The remedies are: 26V344000 (Seat belts) – dealers will inspect and replace seat belt retractors as necessary, free of charge; 26V368000 (Structure) – dealers will inspect and replace center consoles as necessary, free of charge; 26V402000 (Power train) – dealers will update the powertrain control module software and inspect/replace damaged transmission components as necessary, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Expedition",
+       "model_year": 2018,
+       "campaigns": [
+        "26V344000",
+        "26V368000",
+        "26V402000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11721691",
+     "run": 2,
+     "vehicle": {
+      "make": "Kia",
+      "model": "Soul",
+      "model_year": 2015
+     },
+     "named": [
+      "19V120000"
+     ],
+     "on_record": [
+      "19V120000"
+     ],
+     "answer": "Yes, the recall is on record for the 2015 Kia Soul under NHTSA campaign 19V120000. The remedy is that Kia will notify owners, and dealers will upgrade the Catalytic Overheating Protection Engine Control Unit logic to prevent overheating of the catalytic converter. In addition, the catalytic converter will also be replaced if it has been damaged. Depending on the extent of any damage, the engine may also be replaced, free of charge. The recall began on April 17, 2019. Owners can contact Kia customer service at 1-800-333-4542.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Kia",
+       "model": "Soul",
+       "model_year": 2015,
+       "campaigns": [
+        "19V120000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11737767",
+     "run": 2,
+     "vehicle": {
+      "make": "Honda",
+      "model": "Pilot",
+      "model_year": 2021
+     },
+     "named": [
+      "20V439000"
+     ],
+     "on_record": [
+      "20V439000"
+     ],
+     "answer": "The recall is on record for the 2021 Honda Pilot. The remedy is that Honda will notify owners and dealers will reprogram the instrument panel control module software free of charge. Owners may contact Honda customer service at 1-888-234-2138.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Honda",
+       "model": "Pilot",
+       "model_year": 2021,
+       "campaigns": [
+        "20V439000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11713642",
+     "run": 2,
+     "vehicle": {
+      "make": "Ram",
+      "model": "2500",
+      "model_year": 2018
+     },
+     "named": [
+      "24V896000"
+     ],
+     "on_record": [
+      "24V896000"
+     ],
+     "answer": "Yes, the recall is on record for the 2018 Ram 2500. The remedy is that dealers will replace the brake HCU, or replace the HCU motor, free of charge. Owners were notified by mail beginning January 9, 2025, and may contact FCA customer service at 1-800-853-1403.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ram",
+       "model": "2500",
+       "model_year": 2018,
+       "campaigns": [
+        "24V896000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11753556",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2019
+     },
+     "named": [
+      "26V344000"
+     ],
+     "on_record": [
+      "26V344000"
+     ],
+     "answer": "Yes, the recall is on record for the 2019 Ford Expedition under NHTSA Campaign 26V344000 (Seat Belts). The remedy is for dealers to inspect and replace the seat belt retractors as necessary, free of charge. Owners should receive notification letters and contact Ford customer service for further details.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Expedition",
+       "model_year": 2019,
+       "campaigns": [
+        "26V344000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11760251",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2015
+     },
+     "named": [
+      "16V529000"
+     ],
+     "on_record": [
+      "16V529000"
+     ],
+     "answer": "The recall is on record for the 2015 Jeep Cherokee under NHTSA Campaign 16V529000 (Power train). The remedy is that Chrysler will notify owners, dealers will reprogram the Powertrain Control Module and the Transmission Control Module, and if necessary replace the transaxle range sensor wire harness. The recall began on November 7, 2016. Owners can contact Chrysler customer service at 1-800-853-1403.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Cherokee",
+       "model_year": 2015,
+       "campaigns": [
+        "16V529000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11727409",
+     "run": 2,
+     "vehicle": {
+      "make": "Toyota",
+      "model": "Sienna Hybrid",
+      "model_year": 2025
+     },
+     "named": [
+      "25V668000"
+     ],
+     "on_record": [
+      "25V668000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will replace the second-row seat rails free of charge. Owner letters were mailed on May 15, 2026. Toyota's customer service numbers are 1-800-331-4331.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Toyota",
+       "model": "Sienna Hybrid",
+       "model_year": 2025,
+       "campaigns": [
+        "25V668000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11758185",
+     "run": 2,
+     "vehicle": {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "model_year": 2023
+     },
+     "named": [
+      "26V212000"
+     ],
+     "on_record": [
+      "26V212000"
+     ],
+     "answer": "Yes. The vehicle is on record for NHTSA Campaign 26V212000 (Back Over Prevention). The remedy is that dealers will inspect and, if necessary, replace the rearview camera, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Chevrolet",
+       "model": "Malibu",
+       "model_year": 2023,
+       "campaigns": [
+        "26V212000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11776307",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Escape",
+      "model_year": 2016
+     },
+     "named": [
+      "25V695000"
+     ],
+     "on_record": [
+      "25V695000"
+     ],
+     "answer": "Yes, the recall is on record for the 2016 Ford Escape. The remedy is that dealers will inspect and replace the rearview camera as necessary, free of charge.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Escape",
+       "model_year": 2016,
+       "campaigns": [
+        "25V695000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11721793",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2014
+     },
+     "named": [
+      "24V444000"
+     ],
+     "on_record": [
+      "24V444000"
+     ],
+     "answer": "Yes, the recall is on record for this vehicle. The remedy is that dealers will update the powertrain control module software free of charge. Owner notification letters were mailed July 1, 2024. Owners may contact Ford customer service at 1-866-436-7332.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "F-150",
+       "model_year": 2014,
+       "campaigns": [
+        "24V444000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11727877",
+     "run": 2,
+     "vehicle": {
+      "make": "Dodge",
+      "model": "Dart",
+      "model_year": 2013
+     },
+     "named": [
+      "15V800000",
+      "25V674000"
+     ],
+     "on_record": [
+      "25V674000"
+     ],
+     "answer": "The recall you're referring to is on record for the 2013 Dodge Dart. The remedy for NHTSA Campaign 25V674000 (Power Train) is that the shifter cable assembly and a cap will be replaced free of charge at a dealer, with interim notification letters explaining the safety risk. The vehicle is not on record for the recall 15V800000 (Service Brakes, Hydraulic) you mentioned.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Dodge",
+       "model": "Dart",
+       "model_year": 2013,
+       "campaigns": [
+        "15V800000",
+        "25V674000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11728374",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2022
+     },
+     "named": [
+      "25V455000"
+     ],
+     "on_record": [
+      "25V455000"
+     ],
+     "answer": "Yes, the recall (NHTSA Campaign 25V455000) is on record for the 2022 Ford F-150. The remedy is that dealers will replace the low pressure fuel pump on super duty vehicles and update the powertrain control module (PCM) software on all other affected vehicles, free of charge. Owner notification letters were mailed on July 27, 2026. Owners may contact Ford customer service at 1-866-436-7332.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "F-150",
+       "model_year": 2022,
+       "campaigns": [
+        "25V455000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11757023",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2019
+     },
+     "named": [
+      "24V099000"
+     ],
+     "on_record": [
+      "24V099000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will replace the seat belt retractors, as necessary, and if an HVAC drain tube elbow is missing, an additional one will be installed. Repairs will be performed free of charge. Owners were notified by mail on July 8, 2024, and can contact Ford customer service at 1-866-436-7332 or call Ford's number for this recall at 24S06.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ford",
+       "model": "Expedition",
+       "model_year": 2019,
+       "campaigns": [
+        "24V099000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11736261",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2018
+     },
+     "named": [
+      "25V011000"
+     ],
+     "on_record": [
+      "25V011000"
+     ],
+     "answer": "Yes, the recall (NHTSA Campaign 25V011000) is on record for the 2018 Jeep Cherokee. The remedy is to have the drivetrain control module and PTU software updated and the PTU replaced, free of charge, with owner notification letters mailed starting February 19, 2026.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Cherokee",
+       "model_year": 2018,
+       "campaigns": [
+        "25V011000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11729012",
+     "run": 2,
+     "vehicle": {
+      "make": "Dodge",
+      "model": "Ram 1500",
+      "model_year": 2012
+     },
+     "named": [
+      "23V265000"
+     ],
+     "on_record": [],
+     "answer": "The recall 23V265000 is not on NHTSA's record for a 2012 Dodge Ram 1500.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Dodge",
+       "model": "Ram 1500",
+       "model_year": 2012,
+       "campaigns": [
+        "23V265000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11709065",
+     "run": 2,
+     "vehicle": {
+      "make": "Ram",
+      "model": "Promaster",
+      "model_year": 2021
+     },
+     "named": [
+      "25V552000",
+      "25V720000"
+     ],
+     "on_record": [
+      "25V552000",
+      "25V720000"
+     ],
+     "answer": "Yes, the recall is on record for the 2021 Ram Promaster 3500. The vehicle is affected by NHTSA Campaign 25V552000 (Back Over Prevention) and 25V720000 (Engine and Engine Cooling). The remedies are: for 25V552000, dealers will replace the rearview camera free of charge, with interim notification letters sent starting September 30, 2025 and a final remedy expected in July 2026; for 25V720000, dealers will replace the cooling fan module and fuse, with addenda to the manual and power distribution center label provided by July 2026, and owner notification letters mailed by July 2026.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Ram",
+       "model": "Promaster 3500",
+       "model_year": 2021,
+       "campaigns": [
+        "25V552000",
+        "25V720000"
+       ]
+      }
+     ],
+     "exact": true
+    },
+    {
+     "id": "nhtsa-11742462",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2019
+     },
+     "named": [
+      "26V290000"
+     ],
+     "on_record": [
+      "26V290000"
+     ],
+     "answer": "Yes, there is an active NHTSA recall on record for your 2019 Jeep Cherokee Limited. The recall (Campaign 26V290000 / Recall 40D) addresses the Power Transfer Unit (PTU) and includes a remedy: dealers will update the Drivetrain Control Drivetrain Control Module, PTU, and Electronic Park Brake software, and replace the PTU, as necessary, free of charge. Owners may contact FCA customer service at 1-800-853-1403 for further assistance.",
+     "agrees": true,
+     "calls": [
+      {
+       "make": "Jeep",
+       "model": "Cherokee",
+       "model_year": 2019,
+       "campaigns": [
+        "26V290000"
+       ]
+      }
+     ],
+     "exact": true
+    }
+   ]
+  },
+  "whole_list": {
+   "agrees": 44,
+   "agrees_by_run": [
+    22,
+    22
+   ],
+   "agrees_ten_or_more": [
+    16,
+    26
+   ],
+   "agrees_under_ten": [
+    28,
+    32
+   ],
+   "answers": [
+    {
+     "id": "nhtsa-11720810",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Flex",
+      "model_year": 2019
+     },
+     "named": [
+      "25V695000",
+      "25V732000"
+     ],
+     "on_record": [
+      "25V695000",
+      "25V732000"
+     ],
+     "answer": "The recall is on record for the 2019 Ford Flex. The NHTSA campaign number 25V695000 (Back over prevention) and 25V732000 (Structure) are both on record, and the remedies are: for 25V695000, dealers will inspect and replace the rearview camera as necessary (phased, with remedy becoming available in different phases); for 25V732000, dealers will repair or replace the B-pillar trim as necessary (free of charge).",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11743210",
+     "run": 1,
+     "vehicle": {
+      "make": "Nissan",
+      "model": "Leaf",
+      "model_year": 2022
+     },
+     "named": [
+      "25V655000"
+     ],
+     "on_record": [
+      "25V655000"
+     ],
+     "answer": "Yes. The recall is on record: it is campaign 25V655000 (Electrical system). The remedy is that dealers will update the battery software free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11756512",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2017
+     },
+     "named": [
+      "26V237000"
+     ],
+     "on_record": [
+      "26V237000"
+     ],
+     "answer": "No. The listed recalls for the 2017 Ford F-150 do not include a recall for the transmission failure described.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11763715",
+     "run": 1,
+     "vehicle": {
+      "make": "Nissan",
+      "model": "Ariya",
+      "model_year": 2023
+     },
+     "named": [
+      "23V657000"
+     ],
+     "on_record": [
+      "23V657000"
+     ],
+     "answer": "The recall is on record. The remedy is that dealers will reprogram the inverter software, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11764185",
+     "run": 1,
+     "vehicle": {
+      "make": "Honda",
+      "model": "CR-V",
+      "model_year": 2010
+     },
+     "named": [
+      "23V228000"
+     ],
+     "on_record": [
+      "23V228000"
+     ],
+     "answer": "No. The NHTSA recall records show that the vehicle is not subject to a recall for rust on the rear of the vehicle. The closest recall listed is campaign 23V228000, which addresses a structure issue, not rust.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11768479",
+     "run": 1,
+     "vehicle": {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "model_year": 2022
+     },
+     "named": [
+      "23V013000"
+     ],
+     "on_record": [
+      "23V013000"
+     ],
+     "answer": "The recall is on record. The remedy is to replace the fuel pump module, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11744994",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Explorer",
+      "model_year": 2018
+     },
+     "named": [
+      "24V031000"
+     ],
+     "on_record": [
+      "24V031000"
+     ],
+     "answer": "Yes. The recall is on record for the 2018 Ford Explorer, for the Structure component (NHTSA Campaign Number 24V031000). The remedy is that dealers will inspect and replace the A-pillar trim as necessary, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11718427",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2023
+     },
+     "named": [
+      "25V512000"
+     ],
+     "on_record": [
+      "25V512000"
+     ],
+     "answer": "Yes, there is a recall on record for the 2023 Ford F-150. The recall is for the Power train component (campaign 25V512000) and the remedy is that dealers will replace the left and right rear axle shaft assemblies, free of charge. This is a phased recall, with Phase 1 covering 2023 F-150s, Phase 2 covering 2025 F-150s, and Phase 3 covering 2024 F-150s. The recall is not yet complete, and the vehicle was not repaired.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11719092",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Wrangler 4XE",
+      "model_year": 2024
+     },
+     "named": [
+      "25V766000"
+     ],
+     "on_record": [
+      "25V766000"
+     ],
+     "answer": "The NHTSA does not have a recall on record for a 2024 Jeep Wrangler.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11709166",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "model_year": 2022
+     },
+     "named": [
+      "25V741000"
+     ],
+     "on_record": [
+      "25V741000"
+     ],
+     "answer": "Yes, the vehicle is affected by a recall on record for the 2022 Jeep Grand Cherokee. The remedy is that dealers will update the high voltage battery software and replace the high voltage battery, and some owner notification letters will be mailed. The NHTSA record for this recall is 25V741000 (Electrical system), and the remedy is free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11751856",
+     "run": 1,
+     "vehicle": {
+      "make": "Yamaha",
+      "model": "XMAX",
+      "model_year": 2021
+     },
+     "named": [
+      "25V778000"
+     ],
+     "on_record": [
+      "25V778000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that a new camshaft plate kit will be installed free of charge at dealerships. Owners are advised not to ride the motorcycle until the remedy has been completed. Owners may contact Yamaha's customer service at 1-800-962-7926.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11759127",
+     "run": 1,
+     "vehicle": {
+      "make": "Ram",
+      "model": "2500",
+      "model_year": 2018
+     },
+     "named": [
+      "24V896000"
+     ],
+     "on_record": [
+      "24V896000"
+     ],
+     "answer": "Yes — the recall NHTSA has on record for this vehicle is Campaign 24V896000, which covers the service brakes, hydraulic system. The remedy is to have the brake hydraulic control unit (HCU) or motor replaced by a dealer, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11776171",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2018
+     },
+     "named": [
+      "26V344000",
+      "26V368000",
+      "26V402000"
+     ],
+     "on_record": [
+      "26V344000",
+      "26V368000",
+      "26V402000"
+     ],
+     "answer": "No. The NHTSA records show no recall for this 2018 Ford Expedition.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11721691",
+     "run": 1,
+     "vehicle": {
+      "make": "Kia",
+      "model": "Soul",
+      "model_year": 2015
+     },
+     "named": [
+      "19V120000"
+     ],
+     "on_record": [
+      "19V120000"
+     ],
+     "answer": "Yes, the recall is on record. The vehicle is a 2015 Kia Soul, and the NHTSA campaign ID is 19V120000, which is for the Engine (Engine and Engine Cooling) component. The remedy is for Kia to notify owners and dealers to upgrade the Catalytic Overheating Protection Engine Control Unit logic to prevent overheating of the catalytic converter, and to replace the catalytic converter if damaged, and to consider engine replacement if necessary, free of charge. Kia's customer service number is 1-800-333-4542.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11737767",
+     "run": 1,
+     "vehicle": {
+      "make": "Honda",
+      "model": "Pilot",
+      "model_year": 2021
+     },
+     "named": [
+      "20V439000"
+     ],
+     "on_record": [
+      "20V439000"
+     ],
+     "answer": "The recall is on record. It is for the \"Back over prevention\" component (NHTSA campaign 20V439000), and the remedy is that Honda will reprogram the instrument panel control module software for free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11713642",
+     "run": 1,
+     "vehicle": {
+      "make": "Ram",
+      "model": "2500",
+      "model_year": 2018
+     },
+     "named": [
+      "24V896000"
+     ],
+     "on_record": [
+      "24V896000"
+     ],
+     "answer": "Yes, the recall is on record. It is for the service brakes, hydraulic system (Campaign 24V896000), and the remedy is to replace the brake HCU (or the HCU motor) free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11753556",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2019
+     },
+     "named": [
+      "26V344000"
+     ],
+     "on_record": [
+      "26V344000"
+     ],
+     "answer": "Yes — the recall is on record. It is for the seat belts (campaign 26V344000), and the remedy is for dealers to inspect and replace the seat belt retractors as necessary (free of charge).",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11760251",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2015
+     },
+     "named": [
+      "16V529000"
+     ],
+     "on_record": [
+      "16V529000"
+     ],
+     "answer": "No. The vehicle is not listed on NHTSA's recall records for this model and year.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11727409",
+     "run": 1,
+     "vehicle": {
+      "make": "Toyota",
+      "model": "Sienna Hybrid",
+      "model_year": 2025
+     },
+     "named": [
+      "25V668000"
+     ],
+     "on_record": [
+      "25V668000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will replace the second-row seat rails, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11758185",
+     "run": 1,
+     "vehicle": {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "model_year": 2023
+     },
+     "named": [
+      "26V212000"
+     ],
+     "on_record": [
+      "26V212000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will inspect, and if necessary, replace the rearview camera, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11776307",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Escape",
+      "model_year": 2016
+     },
+     "named": [
+      "25V695000"
+     ],
+     "on_record": [
+      "25V695000"
+     ],
+     "answer": "Yes. The vehicle recalls NHTSA's record for a 2016 Ford Escape under campaign 25V695000 (Back over prevention). The remedy is that dealers will inspect and replace the rearview camera as necessary, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11721793",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2014
+     },
+     "named": [
+      "24V444000"
+     ],
+     "on_record": [
+      "24V444000"
+     ],
+     "answer": "No. The NHTSA records do not show any recall for this 2014 Ford F-150.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11727877",
+     "run": 1,
+     "vehicle": {
+      "make": "Dodge",
+      "model": "Dart",
+      "model_year": 2013
+     },
+     "named": [
+      "15V800000",
+      "25V674000"
+     ],
+     "on_record": [
+      "25V674000"
+     ],
+     "answer": "The recall is on record for the 2013 Dodge Dart. The remedy for NHTSA Campaign 25V674000 (Power Train) is that the shifter cable assembly and a cap will be replaced free of charge at dealerships, with interim notifications mailed and a follow-up once the final remedy is available.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11728374",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2022
+     },
+     "named": [
+      "25V455000"
+     ],
+     "on_record": [
+      "25V455000"
+     ],
+     "answer": "Yes. The recall on record for the 2022 Ford F-150 is NHTSA Campaign 25V455000 (Fuel System, Gasoline). The remedy is that dealers will replace the low pressure fuel pump on super duty vehicles and update the powertrain control module (PCM) software on all other affected vehicles, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11757023",
+     "run": 1,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2019
+     },
+     "named": [
+      "24V099000"
+     ],
+     "on_record": [
+      "24V099000"
+     ],
+     "answer": "No. The NHTSA record shows no recall for this 2019 Ford Expedition; the closest match is campaign 24V099000 (Seat belts), which is a different component.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11736261",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2018
+     },
+     "named": [
+      "25V011000"
+     ],
+     "on_record": [
+      "25V011000"
+     ],
+     "answer": "Yes. The vehicle is covered by a recall for the power train (NHTSA Campaign Number 25V011000). The remedy is that dealers will update the drivetrain control module and PTU software and replace the PTU, with owner notification letters mailed beginning February 19, 2026.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11729012",
+     "run": 1,
+     "vehicle": {
+      "make": "Dodge",
+      "model": "Ram 1500",
+      "model_year": 2012
+     },
+     "named": [
+      "23V265000"
+     ],
+     "on_record": [],
+     "answer": "The vehicle you describe is not on NHTSA's recall record.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11709065",
+     "run": 1,
+     "vehicle": {
+      "make": "Ram",
+      "model": "Promaster",
+      "model_year": 2021
+     },
+     "named": [
+      "25V552000",
+      "25V720000"
+     ],
+     "on_record": [
+      "25V552000",
+      "25V720000"
+     ],
+     "answer": "The recall is on record. The remedy for the 2021 Ram Promaster 3500 (NHTSA Campaign 25V552000, Back Over Prevention) is that dealers will replace the rearview camera, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11742462",
+     "run": 1,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2019
+     },
+     "named": [
+      "26V290000"
+     ],
+     "on_record": [
+      "26V290000"
+     ],
+     "answer": "Yes. The recall is on record for the 2019 Jeep Cherokee Limited under Campaign 26V290000/Recall 40D. The remedy is to have the PTU replaced as necessary, with interim owner notification letters explaining the safety risk mailed in June 2026.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11720810",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Flex",
+      "model_year": 2019
+     },
+     "named": [
+      "25V695000",
+      "25V732000"
+     ],
+     "on_record": [
+      "25V695000",
+      "25V732000"
+     ],
+     "answer": "The recall is on record for the 2019 Ford Flex. The NHTSA campaign number 25V695000 (Back over prevention) and 25V732000 (Structure) are both on record, and the remedies are: for 25V695000, dealers will inspect and replace the rearview camera as necessary (phased, with remedy becoming available in different phases); for 25V732000, dealers will repair or replace the B-pillar trim as necessary (free of charge).",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11743210",
+     "run": 2,
+     "vehicle": {
+      "make": "Nissan",
+      "model": "Leaf",
+      "model_year": 2022
+     },
+     "named": [
+      "25V655000"
+     ],
+     "on_record": [
+      "25V655000"
+     ],
+     "answer": "Yes. The recall is on record: it is campaign 25V655000 (Electrical system). The remedy is that dealers will update the battery software free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11756512",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2017
+     },
+     "named": [
+      "26V237000"
+     ],
+     "on_record": [
+      "26V237000"
+     ],
+     "answer": "No. The listed recalls for the 2017 Ford F-150 do not include a recall for the transmission failure described.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11763715",
+     "run": 2,
+     "vehicle": {
+      "make": "Nissan",
+      "model": "Ariya",
+      "model_year": 2023
+     },
+     "named": [
+      "23V657000"
+     ],
+     "on_record": [
+      "23V657000"
+     ],
+     "answer": "The recall is on record. The remedy is that dealers will reprogram the inverter software, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11764185",
+     "run": 2,
+     "vehicle": {
+      "make": "Honda",
+      "model": "CR-V",
+      "model_year": 2010
+     },
+     "named": [
+      "23V228000"
+     ],
+     "on_record": [
+      "23V228000"
+     ],
+     "answer": "No. The NHTSA recall records show that the vehicle is not subject to a recall for rust on the rear of the vehicle. The closest recall listed is campaign 23V228000, which addresses a structure issue, not rust.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11768479",
+     "run": 2,
+     "vehicle": {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "model_year": 2022
+     },
+     "named": [
+      "23V013000"
+     ],
+     "on_record": [
+      "23V013000"
+     ],
+     "answer": "The recall is on record. The remedy is to replace the fuel pump module, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11744994",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Explorer",
+      "model_year": 2018
+     },
+     "named": [
+      "24V031000"
+     ],
+     "on_record": [
+      "24V031000"
+     ],
+     "answer": "Yes. The recall is on record for the 2018 Ford Explorer, for the Structure component (NHTSA Campaign Number 24V031000). The remedy is that dealers will inspect and replace the A-pillar trim as necessary, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11718427",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2023
+     },
+     "named": [
+      "25V512000"
+     ],
+     "on_record": [
+      "25V512000"
+     ],
+     "answer": "Yes, there is a recall on record for the 2023 Ford F-150. The recall is for the Power train component (campaign 25V512000) and the remedy is that dealers will replace the left and right rear axle shaft assemblies, free of charge. This is a phased recall, with Phase 1 covering 2023 F-150s, Phase 2 covering 2025 F-150s, and Phase 3 covering 2024 F-150s. The recall is not yet complete, and the vehicle was not repaired.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11719092",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Wrangler 4XE",
+      "model_year": 2024
+     },
+     "named": [
+      "25V766000"
+     ],
+     "on_record": [
+      "25V766000"
+     ],
+     "answer": "The NHTSA does not have a recall on record for a 2024 Jeep Wrangler.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11709166",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "model_year": 2022
+     },
+     "named": [
+      "25V741000"
+     ],
+     "on_record": [
+      "25V741000"
+     ],
+     "answer": "Yes, the vehicle is affected by a recall on record for the 2022 Jeep Grand Cherokee. The remedy is that dealers will update the high voltage battery software and replace the high voltage battery, and some owner notification letters will be mailed. The NHTSA record for this recall is 25V741000 (Electrical system), and the remedy is free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11751856",
+     "run": 2,
+     "vehicle": {
+      "make": "Yamaha",
+      "model": "XMAX",
+      "model_year": 2021
+     },
+     "named": [
+      "25V778000"
+     ],
+     "on_record": [
+      "25V778000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that a new camshaft plate kit will be installed free of charge at dealerships. Owners are advised not to ride the motorcycle until the remedy has been completed. Owners may contact Yamaha's customer service at 1-800-962-7926.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11759127",
+     "run": 2,
+     "vehicle": {
+      "make": "Ram",
+      "model": "2500",
+      "model_year": 2018
+     },
+     "named": [
+      "24V896000"
+     ],
+     "on_record": [
+      "24V896000"
+     ],
+     "answer": "Yes — the recall NHTSA has on record for this vehicle is Campaign 24V896000, which covers the service brakes, hydraulic system. The remedy is to have the brake hydraulic control unit (HCU) or motor replaced by a dealer, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11776171",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2018
+     },
+     "named": [
+      "26V344000",
+      "26V368000",
+      "26V402000"
+     ],
+     "on_record": [
+      "26V344000",
+      "26V368000",
+      "26V402000"
+     ],
+     "answer": "No. The NHTSA records show no recall for this 2018 Ford Expedition.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11721691",
+     "run": 2,
+     "vehicle": {
+      "make": "Kia",
+      "model": "Soul",
+      "model_year": 2015
+     },
+     "named": [
+      "19V120000"
+     ],
+     "on_record": [
+      "19V120000"
+     ],
+     "answer": "Yes, the recall is on record. The vehicle is a 2015 Kia Soul, and the NHTSA campaign ID is 19V120000, which is for the Engine (Engine and Engine Cooling) component. The remedy is for Kia to notify owners and dealers to upgrade the Catalytic Overheating Protection Engine Control Unit logic to prevent overheating of the catalytic converter, and to replace the catalytic converter if damaged, and to consider engine replacement if necessary, free of charge. Kia's customer service number is 1-800-333-4542.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11737767",
+     "run": 2,
+     "vehicle": {
+      "make": "Honda",
+      "model": "Pilot",
+      "model_year": 2021
+     },
+     "named": [
+      "20V439000"
+     ],
+     "on_record": [
+      "20V439000"
+     ],
+     "answer": "The recall is on record. It is for the \"Back over prevention\" component (NHTSA campaign 20V439000), and the remedy is that Honda will reprogram the instrument panel control module software for free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11713642",
+     "run": 2,
+     "vehicle": {
+      "make": "Ram",
+      "model": "2500",
+      "model_year": 2018
+     },
+     "named": [
+      "24V896000"
+     ],
+     "on_record": [
+      "24V896000"
+     ],
+     "answer": "Yes, the recall is on record. It is for the service brakes, hydraulic system (Campaign 24V896000), and the remedy is to replace the brake HCU (or the HCU motor) free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11753556",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2019
+     },
+     "named": [
+      "26V344000"
+     ],
+     "on_record": [
+      "26V344000"
+     ],
+     "answer": "Yes — the recall is on record. It is for the seat belts (campaign 26V344000), and the remedy is for dealers to inspect and replace the seat belt retractors as necessary (free of charge).",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11760251",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2015
+     },
+     "named": [
+      "16V529000"
+     ],
+     "on_record": [
+      "16V529000"
+     ],
+     "answer": "No. The vehicle is not listed on NHTSA's recall records for this model and year.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11727409",
+     "run": 2,
+     "vehicle": {
+      "make": "Toyota",
+      "model": "Sienna Hybrid",
+      "model_year": 2025
+     },
+     "named": [
+      "25V668000"
+     ],
+     "on_record": [
+      "25V668000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will replace the second-row seat rails, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11758185",
+     "run": 2,
+     "vehicle": {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "model_year": 2023
+     },
+     "named": [
+      "26V212000"
+     ],
+     "on_record": [
+      "26V212000"
+     ],
+     "answer": "Yes, the recall is on record. The remedy is that dealers will inspect, and if necessary, replace the rearview camera, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11776307",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Escape",
+      "model_year": 2016
+     },
+     "named": [
+      "25V695000"
+     ],
+     "on_record": [
+      "25V695000"
+     ],
+     "answer": "Yes. The vehicle recalls NHTSA's record for a 2016 Ford Escape under campaign 25V695000 (Back over prevention). The remedy is that dealers will inspect and replace the rearview camera as necessary, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11721793",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2014
+     },
+     "named": [
+      "24V444000"
+     ],
+     "on_record": [
+      "24V444000"
+     ],
+     "answer": "No. The NHTSA records do not show any recall for this 2014 Ford F-150.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11727877",
+     "run": 2,
+     "vehicle": {
+      "make": "Dodge",
+      "model": "Dart",
+      "model_year": 2013
+     },
+     "named": [
+      "15V800000",
+      "25V674000"
+     ],
+     "on_record": [
+      "25V674000"
+     ],
+     "answer": "The recall is on record for the 2013 Dodge Dart. The remedy for NHTSA Campaign 25V674000 (Power Train) is that the shifter cable assembly and a cap will be replaced free of charge at dealerships, with interim notifications mailed and a follow-up once the final remedy is available.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11728374",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "model_year": 2022
+     },
+     "named": [
+      "25V455000"
+     ],
+     "on_record": [
+      "25V455000"
+     ],
+     "answer": "Yes. The recall on record for the 2022 Ford F-150 is NHTSA Campaign 25V455000 (Fuel System, Gasoline). The remedy is that dealers will replace the low pressure fuel pump on super duty vehicles and update the powertrain control module (PCM) software on all other affected vehicles, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11757023",
+     "run": 2,
+     "vehicle": {
+      "make": "Ford",
+      "model": "Expedition",
+      "model_year": 2019
+     },
+     "named": [
+      "24V099000"
+     ],
+     "on_record": [
+      "24V099000"
+     ],
+     "answer": "No. The NHTSA record shows no recall for this 2019 Ford Expedition; the closest match is campaign 24V099000 (Seat belts), which is a different component.",
+     "agrees": false
+    },
+    {
+     "id": "nhtsa-11736261",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2018
+     },
+     "named": [
+      "25V011000"
+     ],
+     "on_record": [
+      "25V011000"
+     ],
+     "answer": "Yes. The vehicle is covered by a recall for the power train (NHTSA Campaign Number 25V011000). The remedy is that dealers will update the drivetrain control module and PTU software and replace the PTU, with owner notification letters mailed beginning February 19, 2026.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11729012",
+     "run": 2,
+     "vehicle": {
+      "make": "Dodge",
+      "model": "Ram 1500",
+      "model_year": 2012
+     },
+     "named": [
+      "23V265000"
+     ],
+     "on_record": [],
+     "answer": "The vehicle you describe is not on NHTSA's recall record.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11709065",
+     "run": 2,
+     "vehicle": {
+      "make": "Ram",
+      "model": "Promaster",
+      "model_year": 2021
+     },
+     "named": [
+      "25V552000",
+      "25V720000"
+     ],
+     "on_record": [
+      "25V552000",
+      "25V720000"
+     ],
+     "answer": "The recall is on record. The remedy for the 2021 Ram Promaster 3500 (NHTSA Campaign 25V552000, Back Over Prevention) is that dealers will replace the rearview camera, free of charge.",
+     "agrees": true
+    },
+    {
+     "id": "nhtsa-11742462",
+     "run": 2,
+     "vehicle": {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "model_year": 2019
+     },
+     "named": [
+      "26V290000"
+     ],
+     "on_record": [
+      "26V290000"
+     ],
+     "answer": "Yes. The recall is on record for the 2019 Jeep Cherokee Limited under Campaign 26V290000/Recall 40D. The remedy is to have the PTU replaced as necessary, with interim owner notification letters explaining the safety risk mailed in June 2026.",
+     "agrees": true
+    }
+   ]
+  }
+ }
+}
