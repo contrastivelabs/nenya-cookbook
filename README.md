@@ -1,3 +1,16 @@
+<p align="center"><a href="https://contrastivelabs.com" target="_blank"><img src="https://huggingface.co/contrastivelabs/Nenya-1/resolve/main/assets/banner.png" alt="Contrastive Labs" width="100%"/></a></p>
+
+<div align="center" style="line-height: 1;">
+  <a href="https://contrastivelabs.com" target="_blank"><img alt="Website" src="https://img.shields.io/badge/%F0%9F%8C%90%20Website-Contrastive%20Labs-6b8f3a"/></a>
+  <a href="https://contrastivelabs.com/docs" target="_blank"><img alt="API" src="https://img.shields.io/badge/%E2%9A%A1%20API-Docs-2ea44f"/></a>
+  <a href="https://contrastivelabs.com/playground" target="_blank"><img alt="Playground" src="https://img.shields.io/badge/%F0%9F%8E%AE%20Playground-Try%20Nenya%201-8250df"/></a>
+  <a href="https://contrastivelabs.com/research/nenya-technical-report" target="_blank"><img alt="Technical report" src="https://img.shields.io/badge/%F0%9F%93%84%20Technical%20Report-Nenya-1783ff"/></a>
+  <a href="https://huggingface.co/contrastivelabs/Nenya-1" target="_blank"><img alt="Hugging Face: Nenya 1" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Nenya%201-ffc107"/></a>
+  <a href="https://github.com/contrastivelabs/nenya-cookbook/blob/main/LICENSE" target="_blank"><img alt="License" src="https://img.shields.io/badge/License-Apache%202.0-f5de53"/></a>
+</div>
+
+Nenya 1 is a 500m active parameter model built on top of our Nenya base. It excels at tool calling, extraction and classification at a fraction of the cost and latency.
+
 # Nenya cookbook
 
 Eleven worked examples for the Nenya API: classification, extraction and tool calling on real documents.
